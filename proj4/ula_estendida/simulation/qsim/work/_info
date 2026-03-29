@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\User\Documents\EA773_PROJS\proj4\ula_estendida\simulation\qsim
+vbus_ula
+Z1 !s100 _hc09glLATY3Z0Zn2RoZf2
+Z2 IL=[hW`UlSGnPJV2B:5F?o0
+Z3 V?L2U7J:TohZ9^N<N^:C@P3
+Z4 dC:\Users\User\Documents\EA773_PROJS\proj4\ula_estendida\simulation\qsim
+Z5 w1715449079
+Z6 8bus_ula.vo
+Z7 Fbus_ula.vo
+L0 31
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -work|work|bus_ula.vo|
+Z10 o-work work -O0
+!i10b 1
+!s85 0
+Z11 !s108 1715449081.984000
+Z12 !s107 bus_ula.vo|
+!s101 -O0
+vbus_ula_vlg_check_tst
+!i10b 1
+Z13 !s100 ADfCFj>DH>A`Kl>i[P7[T1
+Z14 IeGEPO8KP4;=3;7jeSjc4L0
+Z15 VjKH56``[1NZWnJ7m8?0j=2
+R4
+Z16 w1715449078
+Z17 8bus_ula.vt
+Z18 Fbus_ula.vt
+L0 83
+R8
+r1
+!s85 0
+31
+Z19 !s108 1715449083.639000
+Z20 !s107 bus_ula.vt|
+Z21 !s90 -work|work|bus_ula.vt|
+!s101 -O0
+R10
+vbus_ula_vlg_sample_tst
+!i10b 1
+Z22 !s100 >S9JYomZUMaG:fSJ0GY^J0
+Z23 IJQ9lV07bNa[I08kD`B8b11
+Z24 V6EI_b_hOa1eH<NU1CfPeG2
+R4
+R16
+R17
+R18
+L0 29
+R8
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R10
+vbus_ula_vlg_vec_tst
+!i10b 1
+Z25 !s100 KF:F4OHEkbKFz@[`7T20C2
+Z26 IZDC5XgANP5hV4`Jef:F:D2
+Z27 V;R:a^H3hZ21kCE]Y;1^0m3
+R4
+R16
+R17
+R18
+Z28 L0 847
+R8
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R10

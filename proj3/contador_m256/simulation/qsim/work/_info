@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\User\Documents\EA773_PROJS\proj3\contador_m256\simulation\qsim
+vbus_contador_m256
+Z1 !s100 znKnzifPEnTgPfdh^VWR?0
+Z2 IfiBHY8bEPEAYX:OKj94l23
+Z3 VRD8nMOjh@WH3hKabi3B@^1
+Z4 dC:\Users\User\Documents\EA773_PROJS\proj3\contador_m256\simulation\qsim
+Z5 w1714312678
+Z6 8bus_contador_m256.vo
+Z7 Fbus_contador_m256.vo
+L0 31
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -work|work|bus_contador_m256.vo|
+Z10 o-work work -O0
+!i10b 1
+!s85 0
+Z11 !s108 1714312679.377000
+Z12 !s107 bus_contador_m256.vo|
+!s101 -O0
+vbus_contador_m256_vlg_check_tst
+!i10b 1
+Z13 !s100 7B9E`Jz_blde5G[_IZ5b?0
+Z14 IQgOGWRRCb4Y@DSV^2Ezl?1
+Z15 V7<mWmgmXaJCSVNdkPfW=V1
+R4
+Z16 w1714312677
+Z17 8bus_contador_m256.vt
+Z18 Fbus_contador_m256.vt
+L0 65
+R8
+r1
+!s85 0
+31
+Z19 !s108 1714312679.634000
+Z20 !s107 bus_contador_m256.vt|
+Z21 !s90 -work|work|bus_contador_m256.vt|
+!s101 -O0
+R10
+vbus_contador_m256_vlg_sample_tst
+!i10b 1
+Z22 !s100 z^o^SFbY@oOGQ7h=eLWP]3
+Z23 IP][>IJW?ed:^aGGH:W4`f3
+Z24 VjiZTkH@g_e@ZBJcjo<Hz=1
+R4
+R16
+R17
+R18
+L0 29
+R8
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R10
+vbus_contador_m256_vlg_vec_tst
+!i10b 1
+!s100 jRXCOg>gRPbRO[B]mgLDN2
+In[<?OP;LO931QZcX<31JI2
+Z25 VPP]TVFhSP3cXH_K[[BJY_1
+R4
+R16
+R17
+R18
+Z26 L0 312
+R8
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R10

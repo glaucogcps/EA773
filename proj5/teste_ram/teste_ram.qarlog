@@ -1,0 +1,34 @@
+Quartus II Archive log --	/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/teste_ram/teste_ram.qarlog
+
+Archive:	/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/teste_ram/teste_ram.qar
+Date:		Mon May 13 16:20:54 2024
+Quartus II 32-bit		13.0.1 Build 232 06/12/2013 SP 1 SJ Web Edition
+
+	=========== Files Selected: ===========
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj3/Contador_padrao/contador_padrao.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj3/Registrador4bits/registrador_4bits.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj3/clear/clear.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj3/contador_base/contador_base.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj3/contador_m16/contador_m16.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj3/load/load.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj3/mux_contador/mux_contador.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj3/mux_simples/mux_simples.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj4/decodicador_7segs/bus_decodificador_7seg.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/celulas_ram/celulas_ram.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/decodificador4x16/decodificador_4x16.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/ram/ram.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/teste_ram/incremental_db/compiled_partitions/teste_ram.db_info
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/teste_ram/teste_ram.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/teste_ram/teste_ram.qpf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/teste_ram/teste_ram.qsf
+/opt/altera/13.0sp1/quartus/linux/assignment_defaults.qdf
+	======= Total: 17 files to archive =======
+
+	================ Status: ===============
+All files archived successfully.
+
+
+******* Archived project restoration attempt on Tue May 21 10:32:00 2024
+Source archive file:	C:/Users/User/Documents/EA773_PROJS/proj5/teste_ram/teste_ram.qar
+Archive was extracted into	C:/Users/User/Documents/EA773_PROJS/proj5/teste_ram/teste_ram_restored/
+		 - successfully.

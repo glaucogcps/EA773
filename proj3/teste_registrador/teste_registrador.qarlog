@@ -1,0 +1,17 @@
+Quartus II Archive log --	C:/Users/User/Documents/EA773_PROJS/teste_registrador.qarlog
+
+Archive:	C:/Users/User/Documents/EA773_PROJS/teste_registrador.qar
+Date:		Sun Apr 28 12:21:03 2024
+Quartus II 64-Bit		13.0.1 Build 232 06/12/2013 SP 1 SJ Web Edition
+
+	=========== Files Selected: ===========
+C:/Users/User/Documents/EA773_PROJS/proj3/Registrador4bits/registrador_4bits.bdf
+C:/Users/User/Documents/EA773_PROJS/proj3/teste_registrador/incremental_db/compiled_partitions/teste_registrador.db_info
+C:/Users/User/Documents/EA773_PROJS/proj3/teste_registrador/teste_registrador.bdf
+C:/Users/User/Documents/EA773_PROJS/proj3/teste_registrador/teste_registrador.qpf
+C:/Users/User/Documents/EA773_PROJS/proj3/teste_registrador/teste_registrador.qsf
+c:/altera/13.0sp1/quartus/bin64/assignment_defaults.qdf
+	======= Total: 6 files to archive =======
+
+	================ Status: ===============
+All files archived successfully.

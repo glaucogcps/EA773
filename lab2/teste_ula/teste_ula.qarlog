@@ -1,0 +1,23 @@
+Quartus II Archive log --	C:/Users/User/Documents/EA773_PROJS/Proj2/teste_ula/teste_ula.qarlog
+
+Archive:	C:/Users/User/Documents/EA773_PROJS/Proj2/teste_ula/teste_ula.qar
+Date:		Wed Apr 10 20:44:49 2024
+Quartus II 64-Bit		13.0.1 Build 232 06/12/2013 SP 1 SJ Web Edition
+
+	=========== Files Selected: ===========
+C:/Users/User/Documents/EA773_PROJS/Proj2/complementa/Complementa.bdf
+C:/Users/User/Documents/EA773_PROJS/Proj2/decodificador/decodificador_ULA.bdf
+C:/Users/User/Documents/EA773_PROJS/Proj2/meiosomador/meio_somador.bdf
+C:/Users/User/Documents/EA773_PROJS/Proj2/somador4bits/somador_4_bits.bdf
+C:/Users/User/Documents/EA773_PROJS/Proj2/somadorcompleto/somador_completo.bdf
+C:/Users/User/Documents/EA773_PROJS/Proj2/teste_ula/incremental_db/compiled_partitions/teste_ula.db_info
+C:/Users/User/Documents/EA773_PROJS/Proj2/teste_ula/teste_ula.bdf
+C:/Users/User/Documents/EA773_PROJS/Proj2/teste_ula/teste_ula.qpf
+C:/Users/User/Documents/EA773_PROJS/Proj2/teste_ula/teste_ula.qsf
+C:/Users/User/Documents/EA773_PROJS/Proj2/ula/ula.bdf
+C:/Users/User/Documents/EA773_PROJS/Proj2/zera/zera.bdf
+c:/altera/13.0sp1/quartus/bin64/assignment_defaults.qdf
+	======= Total: 12 files to archive =======
+
+	================ Status: ===============
+All files archived successfully.

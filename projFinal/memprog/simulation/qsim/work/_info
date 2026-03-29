@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\User\Documents\EA773_PROJS\projFinal\memprog\simulation\qsim
+vmemprog
+Z1 !s100 VWOoFkT7F;^<_NjB@=Jil0
+Z2 IUBXW1[D_aJcBZYRXCh^?C3
+Z3 VW6=06zU2iY;`]lgR:VU[R3
+Z4 dC:\Users\User\Documents\EA773_PROJS\projFinal\memprog\simulation\qsim
+Z5 w1718041812
+Z6 8memprog.vo
+Z7 Fmemprog.vo
+L0 31
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -work|work|memprog.vo|
+Z10 o-work work -O0
+!i10b 1
+!s85 0
+Z11 !s108 1718041814.393000
+Z12 !s107 memprog.vo|
+!s101 -O0
+vmemprog_vlg_check_tst
+!i10b 1
+!s100 aNl2ABHQedFL8FiEPec4m3
+ISb3jSH767IKlJC>eKY5NE0
+Z13 VmD[a6K7[lKcJ]kToWci@J2
+R4
+R5
+Z14 8memprog.vt
+Z15 Fmemprog.vt
+L0 61
+R8
+r1
+!s85 0
+31
+Z16 !s108 1718041814.615000
+Z17 !s107 memprog.vt|
+Z18 !s90 -work|work|memprog.vt|
+!s101 -O0
+R10
+vmemprog_vlg_sample_tst
+!i10b 1
+Z19 !s100 j3m_1Ff^_cl[S057>m^Gg2
+Z20 Im[_nDPZ9I;<_TKDW=JkZe3
+Z21 V1I^M@KGF6SU856<8:Ef=E3
+R4
+R5
+R14
+R15
+L0 29
+R8
+r1
+!s85 0
+31
+R16
+R17
+R18
+!s101 -O0
+R10
+vmemprog_vlg_vec_tst
+!i10b 1
+!s100 _H]@Rlo`UfmP4Yh>6foId0
+ImT=E;mHN;1;T6aS[H5Rjc3
+Z22 VN<=Zc9Z2l^INYe_Zblg1^2
+R4
+R5
+R14
+R15
+Z23 L0 281
+R8
+r1
+!s85 0
+31
+R16
+R17
+R18
+!s101 -O0
+R10

@@ -1,0 +1,5 @@
+set tool_name "ModelSim-Altera (VHDL)"
+set corner_file_list {
+	{{"Slow Model"} {teste_ula_estendida.vho teste_ula_estendida_vhd.sdo}}
+	{{"Fast Model"} {teste_ula_estendida_fast.vho teste_ula_estendida_vhd_fast.sdo}}
+}

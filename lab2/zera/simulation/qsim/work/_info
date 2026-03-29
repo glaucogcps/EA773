@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\User\Documents\EA773_PROJS\Proj2\zera\simulation\qsim
+vzera
+Z1 IQTEV78>d6QCF_HjGeZA3L2
+Z2 VV[S[DAi8H@BT[EMki2U9m3
+Z3 dC:\Users\User\Documents\EA773_PROJS\Proj2\zera\simulation\qsim
+Z4 w1712714566
+Z5 8zera.vo
+Z6 Fzera.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 !s90 -work|work|zera.vo|
+Z9 o-work work -O0
+!i10b 1
+Z10 !s100 7M[Bdn^QE3SUQPFVDa[501
+!s85 0
+Z11 !s108 1712714567.881000
+Z12 !s107 zera.vo|
+!s101 -O0
+vzera_vlg_check_tst
+!i10b 1
+Z13 !s100 [2Aegf[Oeo_gc0hae@Gg02
+Z14 I;gCP^KUb<HVoRc95E_^zC0
+Z15 VFU9FUN:X>JU0QnMHND?fb0
+R3
+Z16 w1712714565
+Z17 8zera.vt
+Z18 Fzera.vt
+L0 59
+R7
+r1
+!s85 0
+31
+Z19 !s108 1712714568.064000
+Z20 !s107 zera.vt|
+Z21 !s90 -work|work|zera.vt|
+!s101 -O0
+R9
+vzera_vlg_sample_tst
+!i10b 1
+Z22 !s100 TQYA5]NLQZ0^4AOjHWhfV2
+Z23 IF6BC=OJM@IO<dXEiDbTM71
+Z24 VJT`gdlc>5L;]_>n?cHGhV0
+R3
+R16
+R17
+R18
+L0 29
+R7
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R9
+vzera_vlg_vec_tst
+!i10b 1
+Z25 !s100 RCb[bm9lz;0M8U^kM88JQ0
+Z26 IN[C`f<49g?6iOd@XangdU3
+Z27 V=39K0gK<HeS3`Rj6ia9ni2
+R3
+R16
+R17
+R18
+Z28 L0 207
+R7
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R9

@@ -1,0 +1,17 @@
+vendor_name = ModelSim
+source_file = 1, C:/Users/User/Documents/EA773_PROJS/Proj2/decodificador/decodificador_ULA.bdf
+source_file = 1, C:/Users/User/Documents/EA773_PROJS/Proj2/decodificador/Waveform.vwf
+source_file = 1, C:/Users/User/Documents/EA773_PROJS/Proj2/decodificador/db/decodificador_ULA.cbx.xml
+design_name = decodificador_ULA
+instance = comp, \f[3]~I , f[3], decodificador_ULA, 1
+instance = comp, \f[1]~I , f[1], decodificador_ULA, 1
+instance = comp, \f[2]~I , f[2], decodificador_ULA, 1
+instance = comp, \f[0]~I , f[0], decodificador_ULA, 1
+instance = comp, \inst7~0 , inst7~0, decodificador_ULA, 1
+instance = comp, \ci~I , ci, decodificador_ULA, 1
+instance = comp, \inst8~0 , inst8~0, decodificador_ULA, 1
+instance = comp, \inst8~1 , inst8~1, decodificador_ULA, 1
+instance = comp, \cmpx~I , cmpx, decodificador_ULA, 1
+instance = comp, \zry~I , zry, decodificador_ULA, 1
+instance = comp, \cmpy~I , cmpy, decodificador_ULA, 1
+instance = comp, \cci~I , cci, decodificador_ULA, 1

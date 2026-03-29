@@ -1,0 +1,142 @@
+$comment
+	File created using the following command:
+		vcd file identificadorRA.msim.vcd -direction
+$end
+$date
+	Sat Mar 23 17:04:12 2024
+$end
+$version
+	ModelSim Version 10.1d
+$end
+$timescale
+	1ps
+$end
+$scope module identificadorRA_vlg_vec_tst $end
+$var reg 4 ! X [3:0] $end
+$var wire 1 " Z $end
+$var wire 1 # sampler $end
+$scope module i1 $end
+$var wire 1 $ gnd $end
+$var wire 1 % vcc $end
+$var wire 1 & unknown $end
+$var tri1 1 ' devclrn $end
+$var tri1 1 ( devpor $end
+$var tri1 1 ) devoe $end
+$var wire 1 * inst~0_combout $end
+$var wire 1 + X~combout [3] $end
+$var wire 1 , X~combout [2] $end
+$var wire 1 - X~combout [1] $end
+$var wire 1 . X~combout [0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b0 !
+x"
+x#
+0$
+1%
+x&
+1'
+1(
+1)
+x*
+0.
+0-
+0,
+z+
+$end
+#5556
+0*
+#9149
+1"
+#50000
+b1 !
+0#
+#50873
+1.
+#56429
+1*
+#60022
+0"
+#100000
+b11 !
+b10 !
+1#
+#100873
+1-
+0.
+#106429
+0*
+#110022
+1"
+#150000
+b11 !
+0#
+#150873
+1.
+#156429
+1*
+#160022
+0"
+#200000
+b111 !
+b101 !
+b100 !
+1#
+#200854
+1,
+#200873
+0-
+0.
+#206276
+0*
+#209869
+1"
+#250000
+b101 !
+0#
+#250873
+1.
+#300000
+b111 !
+b110 !
+1#
+#300873
+1-
+0.
+#306276
+1*
+#309869
+0"
+#350000
+b111 !
+0#
+#350873
+1.
+#400000
+b1111 !
+b1011 !
+b1001 !
+b1000 !
+1#
+#400854
+0,
+#400873
+0-
+0.
+#406429
+0*
+#410022
+1"
+#450000
+b1001 !
+0#
+#450873
+1.
+#456429
+1*
+#460022
+0"
+#500000

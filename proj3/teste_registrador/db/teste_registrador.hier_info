@@ -1,0 +1,35 @@
+|teste_registrador
+LEDR[0] <= registrador_4bits:inst.q[0]
+LEDR[1] <= registrador_4bits:inst.q[1]
+LEDR[2] <= registrador_4bits:inst.q[2]
+LEDR[3] <= registrador_4bits:inst.q[3]
+SW[0] => registrador_4bits:inst.x[0]
+SW[1] => registrador_4bits:inst.x[1]
+SW[2] => registrador_4bits:inst.x[2]
+SW[3] => registrador_4bits:inst.x[3]
+SW[4] => registrador_4bits:inst.LD
+SW[5] => registrador_4bits:inst.CLR
+KEY[0] => registrador_4bits:inst.CLK
+
+
+|teste_registrador|registrador_4bits:inst
+q[0] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+q[1] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+q[2] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+q[3] <= inst.DB_MAX_OUTPUT_PORT_TYPE
+CLK => inst.CLK
+CLK => inst1.CLK
+CLK => inst2.CLK
+CLK => inst3.CLK
+x[0] => inst29.IN0
+x[1] => inst11.IN0
+x[2] => inst27.IN0
+x[3] => inst9.IN0
+LD => inst9.IN1
+LD => inst16.IN0
+LD => inst27.IN1
+LD => inst11.IN1
+LD => inst29.IN1
+CLR => inst17.IN0
+
+

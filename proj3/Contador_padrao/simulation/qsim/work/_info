@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\User\Documents\EA773_PROJS\proj3\Contador_padrao\simulation\qsim
+vcontador_padrao
+Z1 Im20A];jgmVc<JV3nSzYSl0
+Z2 VlhiQRUMz?XeZiHPPgUG0m1
+Z3 dC:\Users\User\Documents\EA773_PROJS\proj3\Contador_padrao\simulation\qsim
+Z4 w1714252370
+Z5 8contador_padrao.vo
+Z6 Fcontador_padrao.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 o-work work -O0
+!i10b 1
+Z9 !s100 QaT[0aCg=>7B6K;5;>Z2f2
+!s85 0
+Z10 !s108 1714252371.734000
+Z11 !s107 contador_padrao.vo|
+Z12 !s90 -work|work|contador_padrao.vo|
+!s101 -O0
+vcontador_padrao_vlg_check_tst
+!i10b 1
+!s100 SF?`1O>6_e?4ad@_:6ZWU1
+IC34m7f7eTPmlLQW@`<10Z3
+Vab@XjhM?O4?fibWcm96m=0
+R3
+Z13 w1714252369
+Z14 8contador_padrao.vt
+Z15 Fcontador_padrao.vt
+L0 57
+R7
+r1
+!s85 0
+31
+Z16 !s108 1714252371.952000
+Z17 !s107 contador_padrao.vt|
+Z18 !s90 -work|work|contador_padrao.vt|
+!s101 -O0
+R8
+vcontador_padrao_vlg_sample_tst
+!i10b 1
+!s100 Zz?Q?zl7caJ<[^T>jG7=M3
+IHfnN76dP]i`NGcz^_aNa>3
+Vg4W9Wl48Sl9bR;0F0N=Wh2
+R3
+R13
+R14
+R15
+L0 29
+R7
+r1
+!s85 0
+31
+R16
+R17
+R18
+!s101 -O0
+R8
+vcontador_padrao_vlg_vec_tst
+!i10b 1
+!s100 AKEdfcI^9F3dchOYIkJ0D3
+IleRbYllEmUhDjcnHZ5PdD1
+VZBI;n@2lRkHN@;bZY]65:0
+R3
+R13
+R14
+R15
+L0 285
+R7
+r1
+!s85 0
+31
+R16
+R17
+R18
+!s101 -O0
+R8

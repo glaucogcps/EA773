@@ -1,0 +1,875 @@
+TimeQuest Timing Analyzer report for memdata
+Fri May 31 18:00:03 2024
+Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. TimeQuest Timing Analyzer Summary
+  3. Parallel Compilation
+  4. Clocks
+  5. Slow Model Fmax Summary
+  6. Slow Model Setup Summary
+  7. Slow Model Hold Summary
+  8. Slow Model Recovery Summary
+  9. Slow Model Removal Summary
+ 10. Slow Model Minimum Pulse Width Summary
+ 11. Slow Model Minimum Pulse Width: 'CLK'
+ 12. Setup Times
+ 13. Hold Times
+ 14. Clock to Output Times
+ 15. Minimum Clock to Output Times
+ 16. Propagation Delay
+ 17. Minimum Propagation Delay
+ 18. Fast Model Setup Summary
+ 19. Fast Model Hold Summary
+ 20. Fast Model Recovery Summary
+ 21. Fast Model Removal Summary
+ 22. Fast Model Minimum Pulse Width Summary
+ 23. Fast Model Minimum Pulse Width: 'CLK'
+ 24. Setup Times
+ 25. Hold Times
+ 26. Clock to Output Times
+ 27. Minimum Clock to Output Times
+ 28. Propagation Delay
+ 29. Minimum Propagation Delay
+ 30. Multicorner Timing Analysis Summary
+ 31. Setup Times
+ 32. Hold Times
+ 33. Clock to Output Times
+ 34. Minimum Clock to Output Times
+ 35. Progagation Delay
+ 36. Minimum Progagation Delay
+ 37. Clock Transfers
+ 38. Report TCCS
+ 39. Report RSKM
+ 40. Unconstrained Paths
+ 41. TimeQuest Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++----------------------------------------------------------------------------------------+
+; TimeQuest Timing Analyzer Summary                                                      ;
++--------------------+-------------------------------------------------------------------+
+; Quartus II Version ; Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition ;
+; Revision Name      ; memdata                                                           ;
+; Device Family      ; Cyclone II                                                        ;
+; Device Name        ; EP2C20F484C7                                                      ;
+; Timing Models      ; Final                                                             ;
+; Delay Model        ; Combined                                                          ;
+; Rise/Fall Delays   ; Unavailable                                                       ;
++--------------------+-------------------------------------------------------------------+
+
+
+Parallel compilation was disabled, but you have multiple processors available. Enable parallel compilation to reduce compilation time.
++-------------------------------------+
+; Parallel Compilation                ;
++----------------------------+--------+
+; Processors                 ; Number ;
++----------------------------+--------+
+; Number detected on machine ; 4      ;
+; Maximum allowed            ; 1      ;
++----------------------------+--------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clocks                                                                                                                                                                          ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+---------+
+; Clock Name ; Type ; Period ; Frequency  ; Rise  ; Fall  ; Duty Cycle ; Divide by ; Multiply by ; Phase ; Offset ; Edge List ; Edge Shift ; Inverted ; Master ; Source ; Targets ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+---------+
+; CLK        ; Base ; 1.000  ; 1000.0 MHz ; 0.000 ; 0.500 ;            ;           ;             ;       ;        ;           ;            ;          ;        ;        ; { CLK } ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+---------+
+
+
+---------------------------
+; Slow Model Fmax Summary ;
+---------------------------
+No paths to report.
+
+
+----------------------------
+; Slow Model Setup Summary ;
+----------------------------
+No paths to report.
+
+
+---------------------------
+; Slow Model Hold Summary ;
+---------------------------
+No paths to report.
+
+
+-------------------------------
+; Slow Model Recovery Summary ;
+-------------------------------
+No paths to report.
+
+
+------------------------------
+; Slow Model Removal Summary ;
+------------------------------
+No paths to report.
+
+
++----------------------------------------+
+; Slow Model Minimum Pulse Width Summary ;
++-------+--------+-----------------------+
+; Clock ; Slack  ; End Point TNS         ;
++-------+--------+-----------------------+
+; CLK   ; -1.631 ; -79.839               ;
++-------+--------+-----------------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Minimum Pulse Width: 'CLK'                                                                                             ;
++--------+--------------+----------------+------------------+-------+------------+--------------------------------------------------+
+; Slack  ; Actual Width ; Required Width ; Type             ; Clock ; Clock Edge ; Target                                           ;
++--------+--------------+----------------+------------------+-------+------------+--------------------------------------------------+
+; -1.631 ; 1.000        ; 2.631          ; Port Rate        ; CLK   ; Rise       ; CLK                                              ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst12|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst12|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst12|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst12|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst12|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst12|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst12|inst3 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst12|inst3 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst13|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst13|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst13|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst13|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst13|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst13|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst13|inst3 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst13|inst3 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst14|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst14|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst14|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst14|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst14|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst14|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst14|inst3 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst14|inst3 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst17|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst17|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst17|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst17|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst17|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst17|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst17|inst3 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst17|inst3 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst20|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst20|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst20|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst20|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst20|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst20|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst20|inst3 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst20|inst3 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst23|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst23|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst23|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst23|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst23|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst23|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst23|inst3 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst23|inst3 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst26|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst26|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst26|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst26|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst26|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst26|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst26|inst3 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst26|inst3 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst29|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst29|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst29|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst29|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst29|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst29|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst29|inst3 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst29|inst3 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst32|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst32|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst32|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst32|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst32|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst32|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst32|inst3 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst32|inst3 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst35|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst35|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst35|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst35|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst35|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst35|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst35|inst3 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst35|inst3 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst38|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst38|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst38|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst38|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst38|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst38|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst38|inst3 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst38|inst3 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst41|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst41|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst41|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst41|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst41|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst41|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst41|inst3 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst41|inst3 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst44|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst44|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst44|inst1 ;
++--------+--------------+----------------+------------------+-------+------------+--------------------------------------------------+
+
+
++-------------------------------------------------------------------------+
+; Setup Times                                                             ;
++-------------+------------+-------+-------+------------+-----------------+
+; Data Port   ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-------------+------------+-------+-------+------------+-----------------+
+; MR0W1       ; CLK        ; 7.098 ; 7.098 ; Rise       ; CLK             ;
+; SEL         ; CLK        ; 7.227 ; 7.227 ; Rise       ; CLK             ;
+; data_in[*]  ; CLK        ; 5.034 ; 5.034 ; Rise       ; CLK             ;
+;  data_in[0] ; CLK        ; 4.403 ; 4.403 ; Rise       ; CLK             ;
+;  data_in[1] ; CLK        ; 4.754 ; 4.754 ; Rise       ; CLK             ;
+;  data_in[2] ; CLK        ; 4.854 ; 4.854 ; Rise       ; CLK             ;
+;  data_in[3] ; CLK        ; 5.034 ; 5.034 ; Rise       ; CLK             ;
+; end_ram[*]  ; CLK        ; 7.222 ; 7.222 ; Rise       ; CLK             ;
+;  end_ram[0] ; CLK        ; 7.222 ; 7.222 ; Rise       ; CLK             ;
+;  end_ram[1] ; CLK        ; 7.085 ; 7.085 ; Rise       ; CLK             ;
+;  end_ram[2] ; CLK        ; 6.224 ; 6.224 ; Rise       ; CLK             ;
+;  end_ram[3] ; CLK        ; 6.135 ; 6.135 ; Rise       ; CLK             ;
++-------------+------------+-------+-------+------------+-----------------+
+
+
++---------------------------------------------------------------------------+
+; Hold Times                                                                ;
++-------------+------------+--------+--------+------------+-----------------+
+; Data Port   ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-------------+------------+--------+--------+------------+-----------------+
+; MR0W1       ; CLK        ; -5.690 ; -5.690 ; Rise       ; CLK             ;
+; SEL         ; CLK        ; -5.819 ; -5.819 ; Rise       ; CLK             ;
+; data_in[*]  ; CLK        ; -3.579 ; -3.579 ; Rise       ; CLK             ;
+;  data_in[0] ; CLK        ; -3.579 ; -3.579 ; Rise       ; CLK             ;
+;  data_in[1] ; CLK        ; -3.800 ; -3.800 ; Rise       ; CLK             ;
+;  data_in[2] ; CLK        ; -3.812 ; -3.812 ; Rise       ; CLK             ;
+;  data_in[3] ; CLK        ; -3.588 ; -3.588 ; Rise       ; CLK             ;
+; end_ram[*]  ; CLK        ; -4.599 ; -4.599 ; Rise       ; CLK             ;
+;  end_ram[0] ; CLK        ; -5.019 ; -5.019 ; Rise       ; CLK             ;
+;  end_ram[1] ; CLK        ; -5.431 ; -5.431 ; Rise       ; CLK             ;
+;  end_ram[2] ; CLK        ; -4.607 ; -4.607 ; Rise       ; CLK             ;
+;  end_ram[3] ; CLK        ; -4.599 ; -4.599 ; Rise       ; CLK             ;
++-------------+------------+--------+--------+------------+-----------------+
+
+
++----------------------------------------------------------------------------+
+; Clock to Output Times                                                      ;
++--------------+------------+--------+--------+------------+-----------------+
+; Data Port    ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++--------------+------------+--------+--------+------------+-----------------+
+; data_out[*]  ; CLK        ; 11.593 ; 11.593 ; Rise       ; CLK             ;
+;  data_out[0] ; CLK        ; 11.593 ; 11.593 ; Rise       ; CLK             ;
+;  data_out[1] ; CLK        ; 10.019 ; 10.019 ; Rise       ; CLK             ;
+;  data_out[2] ; CLK        ; 10.765 ; 10.765 ; Rise       ; CLK             ;
+;  data_out[3] ; CLK        ; 10.153 ; 10.153 ; Rise       ; CLK             ;
++--------------+------------+--------+--------+------------+-----------------+
+
+
++--------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                            ;
++--------------+------------+-------+-------+------------+-----------------+
+; Data Port    ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++--------------+------------+-------+-------+------------+-----------------+
+; data_out[*]  ; CLK        ; 8.139 ; 8.139 ; Rise       ; CLK             ;
+;  data_out[0] ; CLK        ; 8.962 ; 8.962 ; Rise       ; CLK             ;
+;  data_out[1] ; CLK        ; 8.143 ; 8.143 ; Rise       ; CLK             ;
+;  data_out[2] ; CLK        ; 8.761 ; 8.761 ; Rise       ; CLK             ;
+;  data_out[3] ; CLK        ; 8.139 ; 8.139 ; Rise       ; CLK             ;
++--------------+------------+-------+-------+------------+-----------------+
+
+
++--------------------------------------------------------------+
+; Propagation Delay                                            ;
++------------+-------------+--------+--------+--------+--------+
+; Input Port ; Output Port ; RR     ; RF     ; FR     ; FF     ;
++------------+-------------+--------+--------+--------+--------+
+; MR0W1      ; data_out[0] ; 17.135 ; 11.557 ; 11.557 ; 17.135 ;
+; MR0W1      ; data_out[1] ; 15.573 ; 11.320 ; 11.320 ; 15.573 ;
+; MR0W1      ; data_out[2] ; 15.992 ; 10.811 ; 10.811 ; 15.992 ;
+; MR0W1      ; data_out[3] ; 15.316 ; 11.361 ; 11.361 ; 15.316 ;
+; SEL        ; data_out[0] ; 11.687 ; 17.265 ; 17.265 ; 11.687 ;
+; SEL        ; data_out[1] ; 11.450 ; 15.703 ; 15.703 ; 11.450 ;
+; SEL        ; data_out[2] ; 10.941 ; 16.122 ; 16.122 ; 10.941 ;
+; SEL        ; data_out[3] ; 11.491 ; 15.446 ; 15.446 ; 11.491 ;
+; end_ram[0] ; data_out[0] ; 17.275 ; 16.936 ; 16.936 ; 17.275 ;
+; end_ram[0] ; data_out[1] ; 15.718 ; 15.374 ; 15.374 ; 15.718 ;
+; end_ram[0] ; data_out[2] ; 15.884 ; 15.694 ; 15.694 ; 15.884 ;
+; end_ram[0] ; data_out[3] ; 15.495 ; 15.179 ; 15.179 ; 15.495 ;
+; end_ram[1] ; data_out[0] ; 16.449 ; 17.138 ; 17.138 ; 16.449 ;
+; end_ram[1] ; data_out[1] ; 14.663 ; 15.581 ; 15.581 ; 14.663 ;
+; end_ram[1] ; data_out[2] ; 15.580 ; 15.920 ; 15.920 ; 15.580 ;
+; end_ram[1] ; data_out[3] ; 15.118 ; 15.358 ; 15.358 ; 15.118 ;
+; end_ram[2] ; data_out[0] ; 15.563 ; 15.688 ; 15.688 ; 15.563 ;
+; end_ram[2] ; data_out[1] ; 14.001 ; 14.191 ; 14.191 ; 14.001 ;
+; end_ram[2] ; data_out[2] ; 14.280 ; 15.787 ; 15.787 ; 14.280 ;
+; end_ram[2] ; data_out[3] ; 13.750 ; 14.980 ; 14.980 ; 13.750 ;
+; end_ram[3] ; data_out[0] ; 16.680 ; 15.304 ; 15.304 ; 16.680 ;
+; end_ram[3] ; data_out[1] ; 15.035 ; 14.102 ; 14.102 ; 15.035 ;
+; end_ram[3] ; data_out[2] ; 15.427 ; 15.698 ; 15.698 ; 15.427 ;
+; end_ram[3] ; data_out[3] ; 15.239 ; 14.891 ; 14.891 ; 15.239 ;
++------------+-------------+--------+--------+--------+--------+
+
+
++--------------------------------------------------------------+
+; Minimum Propagation Delay                                    ;
++------------+-------------+--------+--------+--------+--------+
+; Input Port ; Output Port ; RR     ; RF     ; FR     ; FF     ;
++------------+-------------+--------+--------+--------+--------+
+; MR0W1      ; data_out[0] ; 11.557 ; 11.557 ; 11.557 ; 11.557 ;
+; MR0W1      ; data_out[1] ; 11.320 ; 11.320 ; 11.320 ; 11.320 ;
+; MR0W1      ; data_out[2] ; 10.811 ; 10.811 ; 10.811 ; 10.811 ;
+; MR0W1      ; data_out[3] ; 11.361 ; 11.361 ; 11.361 ; 11.361 ;
+; SEL        ; data_out[0] ; 11.687 ; 11.687 ; 11.687 ; 11.687 ;
+; SEL        ; data_out[1] ; 11.450 ; 11.450 ; 11.450 ; 11.450 ;
+; SEL        ; data_out[2] ; 10.941 ; 10.941 ; 10.941 ; 10.941 ;
+; SEL        ; data_out[3] ; 11.491 ; 11.491 ; 11.491 ; 11.491 ;
+; end_ram[0] ; data_out[0] ; 14.142 ; 13.936 ; 13.936 ; 14.142 ;
+; end_ram[0] ; data_out[1] ; 13.825 ; 13.621 ; 13.621 ; 13.825 ;
+; end_ram[0] ; data_out[2] ; 14.579 ; 14.068 ; 14.068 ; 14.579 ;
+; end_ram[0] ; data_out[3] ; 14.092 ; 13.929 ; 13.929 ; 14.092 ;
+; end_ram[1] ; data_out[0] ; 14.672 ; 14.005 ; 14.005 ; 14.672 ;
+; end_ram[1] ; data_out[1] ; 13.290 ; 13.688 ; 13.688 ; 13.290 ;
+; end_ram[1] ; data_out[2] ; 13.272 ; 14.486 ; 14.486 ; 13.272 ;
+; end_ram[1] ; data_out[3] ; 13.133 ; 14.015 ; 14.015 ; 13.133 ;
+; end_ram[2] ; data_out[0] ; 13.697 ; 13.576 ; 13.576 ; 13.697 ;
+; end_ram[2] ; data_out[1] ; 13.018 ; 13.220 ; 13.220 ; 13.018 ;
+; end_ram[2] ; data_out[2] ; 13.639 ; 13.202 ; 13.202 ; 13.639 ;
+; end_ram[2] ; data_out[3] ; 12.403 ; 13.063 ; 13.063 ; 12.403 ;
+; end_ram[3] ; data_out[0] ; 14.571 ; 13.974 ; 13.974 ; 14.571 ;
+; end_ram[3] ; data_out[1] ; 13.188 ; 12.800 ; 12.800 ; 13.188 ;
+; end_ram[3] ; data_out[2] ; 13.356 ; 13.421 ; 13.421 ; 13.356 ;
+; end_ram[3] ; data_out[3] ; 13.031 ; 12.734 ; 12.734 ; 13.031 ;
++------------+-------------+--------+--------+--------+--------+
+
+
+----------------------------
+; Fast Model Setup Summary ;
+----------------------------
+No paths to report.
+
+
+---------------------------
+; Fast Model Hold Summary ;
+---------------------------
+No paths to report.
+
+
+-------------------------------
+; Fast Model Recovery Summary ;
+-------------------------------
+No paths to report.
+
+
+------------------------------
+; Fast Model Removal Summary ;
+------------------------------
+No paths to report.
+
+
++----------------------------------------+
+; Fast Model Minimum Pulse Width Summary ;
++-------+--------+-----------------------+
+; Clock ; Slack  ; End Point TNS         ;
++-------+--------+-----------------------+
+; CLK   ; -1.380 ; -65.380               ;
++-------+--------+-----------------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Minimum Pulse Width: 'CLK'                                                                                             ;
++--------+--------------+----------------+------------------+-------+------------+--------------------------------------------------+
+; Slack  ; Actual Width ; Required Width ; Type             ; Clock ; Clock Edge ; Target                                           ;
++--------+--------------+----------------+------------------+-------+------------+--------------------------------------------------+
+; -1.380 ; 1.000        ; 2.380          ; Port Rate        ; CLK   ; Rise       ; CLK                                              ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst12|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst12|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst12|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst12|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst12|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst12|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst12|inst3 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst12|inst3 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst13|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst13|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst13|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst13|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst13|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst13|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst13|inst3 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst13|inst3 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst14|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst14|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst14|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst14|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst14|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst14|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst14|inst3 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst14|inst3 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst17|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst17|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst17|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst17|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst17|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst17|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst17|inst3 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst17|inst3 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst20|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst20|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst20|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst20|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst20|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst20|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst20|inst3 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst20|inst3 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst23|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst23|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst23|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst23|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst23|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst23|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst23|inst3 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst23|inst3 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst26|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst26|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst26|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst26|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst26|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst26|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst26|inst3 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst26|inst3 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst29|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst29|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst29|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst29|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst29|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst29|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst29|inst3 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst29|inst3 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst32|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst32|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst32|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst32|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst32|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst32|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst32|inst3 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst32|inst3 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst35|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst35|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst35|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst35|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst35|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst35|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst35|inst3 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst35|inst3 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst38|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst38|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst38|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst38|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst38|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst38|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst38|inst3 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst38|inst3 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst41|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst41|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst41|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst41|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst41|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst41|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst41|inst3 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst41|inst3 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst44|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst44|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; CLK   ; Rise       ; celulas_ram:inst2|registrador_4bits:inst44|inst1 ;
++--------+--------------+----------------+------------------+-------+------------+--------------------------------------------------+
+
+
++-------------------------------------------------------------------------+
+; Setup Times                                                             ;
++-------------+------------+-------+-------+------------+-----------------+
+; Data Port   ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-------------+------------+-------+-------+------------+-----------------+
+; MR0W1       ; CLK        ; 3.052 ; 3.052 ; Rise       ; CLK             ;
+; SEL         ; CLK        ; 3.134 ; 3.134 ; Rise       ; CLK             ;
+; data_in[*]  ; CLK        ; 2.271 ; 2.271 ; Rise       ; CLK             ;
+;  data_in[0] ; CLK        ; 2.039 ; 2.039 ; Rise       ; CLK             ;
+;  data_in[1] ; CLK        ; 2.149 ; 2.149 ; Rise       ; CLK             ;
+;  data_in[2] ; CLK        ; 2.181 ; 2.181 ; Rise       ; CLK             ;
+;  data_in[3] ; CLK        ; 2.271 ; 2.271 ; Rise       ; CLK             ;
+; end_ram[*]  ; CLK        ; 3.122 ; 3.122 ; Rise       ; CLK             ;
+;  end_ram[0] ; CLK        ; 3.122 ; 3.122 ; Rise       ; CLK             ;
+;  end_ram[1] ; CLK        ; 3.074 ; 3.074 ; Rise       ; CLK             ;
+;  end_ram[2] ; CLK        ; 2.770 ; 2.770 ; Rise       ; CLK             ;
+;  end_ram[3] ; CLK        ; 2.751 ; 2.751 ; Rise       ; CLK             ;
++-------------+------------+-------+-------+------------+-----------------+
+
+
++---------------------------------------------------------------------------+
+; Hold Times                                                                ;
++-------------+------------+--------+--------+------------+-----------------+
+; Data Port   ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-------------+------------+--------+--------+------------+-----------------+
+; MR0W1       ; CLK        ; -2.505 ; -2.505 ; Rise       ; CLK             ;
+; SEL         ; CLK        ; -2.587 ; -2.587 ; Rise       ; CLK             ;
+; data_in[*]  ; CLK        ; -1.639 ; -1.639 ; Rise       ; CLK             ;
+;  data_in[0] ; CLK        ; -1.639 ; -1.639 ; Rise       ; CLK             ;
+;  data_in[1] ; CLK        ; -1.740 ; -1.740 ; Rise       ; CLK             ;
+;  data_in[2] ; CLK        ; -1.735 ; -1.735 ; Rise       ; CLK             ;
+;  data_in[3] ; CLK        ; -1.650 ; -1.650 ; Rise       ; CLK             ;
+; end_ram[*]  ; CLK        ; -2.125 ; -2.125 ; Rise       ; CLK             ;
+;  end_ram[0] ; CLK        ; -2.251 ; -2.251 ; Rise       ; CLK             ;
+;  end_ram[1] ; CLK        ; -2.377 ; -2.377 ; Rise       ; CLK             ;
+;  end_ram[2] ; CLK        ; -2.144 ; -2.144 ; Rise       ; CLK             ;
+;  end_ram[3] ; CLK        ; -2.125 ; -2.125 ; Rise       ; CLK             ;
++-------------+------------+--------+--------+------------+-----------------+
+
+
++--------------------------------------------------------------------------+
+; Clock to Output Times                                                    ;
++--------------+------------+-------+-------+------------+-----------------+
+; Data Port    ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++--------------+------------+-------+-------+------------+-----------------+
+; data_out[*]  ; CLK        ; 5.567 ; 5.567 ; Rise       ; CLK             ;
+;  data_out[0] ; CLK        ; 5.567 ; 5.567 ; Rise       ; CLK             ;
+;  data_out[1] ; CLK        ; 4.875 ; 4.875 ; Rise       ; CLK             ;
+;  data_out[2] ; CLK        ; 5.148 ; 5.148 ; Rise       ; CLK             ;
+;  data_out[3] ; CLK        ; 4.898 ; 4.898 ; Rise       ; CLK             ;
++--------------+------------+-------+-------+------------+-----------------+
+
+
++--------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                            ;
++--------------+------------+-------+-------+------------+-----------------+
+; Data Port    ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++--------------+------------+-------+-------+------------+-----------------+
+; data_out[*]  ; CLK        ; 4.182 ; 4.182 ; Rise       ; CLK             ;
+;  data_out[0] ; CLK        ; 4.600 ; 4.600 ; Rise       ; CLK             ;
+;  data_out[1] ; CLK        ; 4.192 ; 4.192 ; Rise       ; CLK             ;
+;  data_out[2] ; CLK        ; 4.438 ; 4.438 ; Rise       ; CLK             ;
+;  data_out[3] ; CLK        ; 4.182 ; 4.182 ; Rise       ; CLK             ;
++--------------+------------+-------+-------+------------+-----------------+
+
+
++----------------------------------------------------------+
+; Propagation Delay                                        ;
++------------+-------------+-------+-------+-------+-------+
+; Input Port ; Output Port ; RR    ; RF    ; FR    ; FF    ;
++------------+-------------+-------+-------+-------+-------+
+; MR0W1      ; data_out[0] ; 7.870 ; 5.770 ; 5.770 ; 7.870 ;
+; MR0W1      ; data_out[1] ; 7.201 ; 5.570 ; 5.570 ; 7.201 ;
+; MR0W1      ; data_out[2] ; 7.361 ; 5.408 ; 5.408 ; 7.361 ;
+; MR0W1      ; data_out[3] ; 7.073 ; 5.597 ; 5.597 ; 7.073 ;
+; SEL        ; data_out[0] ; 5.884 ; 7.984 ; 7.984 ; 5.884 ;
+; SEL        ; data_out[1] ; 5.684 ; 7.315 ; 7.315 ; 5.684 ;
+; SEL        ; data_out[2] ; 5.522 ; 7.475 ; 7.475 ; 5.522 ;
+; SEL        ; data_out[3] ; 5.711 ; 7.187 ; 7.187 ; 5.711 ;
+; end_ram[0] ; data_out[0] ; 7.948 ; 7.830 ; 7.830 ; 7.948 ;
+; end_ram[0] ; data_out[1] ; 7.283 ; 7.161 ; 7.161 ; 7.283 ;
+; end_ram[0] ; data_out[2] ; 7.329 ; 7.275 ; 7.275 ; 7.329 ;
+; end_ram[0] ; data_out[3] ; 7.147 ; 7.057 ; 7.057 ; 7.147 ;
+; end_ram[1] ; data_out[0] ; 7.577 ; 7.900 ; 7.900 ; 7.577 ;
+; end_ram[1] ; data_out[1] ; 6.812 ; 7.235 ; 7.235 ; 6.812 ;
+; end_ram[1] ; data_out[2] ; 7.214 ; 7.350 ; 7.350 ; 7.214 ;
+; end_ram[1] ; data_out[3] ; 6.993 ; 7.099 ; 7.099 ; 6.993 ;
+; end_ram[2] ; data_out[0] ; 7.312 ; 7.389 ; 7.389 ; 7.312 ;
+; end_ram[2] ; data_out[1] ; 6.643 ; 6.728 ; 6.728 ; 6.643 ;
+; end_ram[2] ; data_out[2] ; 6.742 ; 7.345 ; 7.345 ; 6.742 ;
+; end_ram[2] ; data_out[3] ; 6.515 ; 7.043 ; 7.043 ; 6.515 ;
+; end_ram[3] ; data_out[0] ; 7.751 ; 7.202 ; 7.202 ; 7.751 ;
+; end_ram[3] ; data_out[1] ; 7.060 ; 6.710 ; 6.710 ; 7.060 ;
+; end_ram[3] ; data_out[2] ; 7.160 ; 7.327 ; 7.327 ; 7.160 ;
+; end_ram[3] ; data_out[3] ; 7.086 ; 7.025 ; 7.025 ; 7.086 ;
++------------+-------------+-------+-------+-------+-------+
+
+
++----------------------------------------------------------+
+; Minimum Propagation Delay                                ;
++------------+-------------+-------+-------+-------+-------+
+; Input Port ; Output Port ; RR    ; RF    ; FR    ; FF    ;
++------------+-------------+-------+-------+-------+-------+
+; MR0W1      ; data_out[0] ; 5.770 ; 5.770 ; 5.770 ; 5.770 ;
+; MR0W1      ; data_out[1] ; 5.570 ; 5.570 ; 5.570 ; 5.570 ;
+; MR0W1      ; data_out[2] ; 5.408 ; 5.408 ; 5.408 ; 5.408 ;
+; MR0W1      ; data_out[3] ; 5.597 ; 5.597 ; 5.597 ; 5.597 ;
+; SEL        ; data_out[0] ; 5.884 ; 5.884 ; 5.884 ; 5.884 ;
+; SEL        ; data_out[1] ; 5.684 ; 5.684 ; 5.684 ; 5.684 ;
+; SEL        ; data_out[2] ; 5.522 ; 5.522 ; 5.522 ; 5.522 ;
+; SEL        ; data_out[3] ; 5.711 ; 5.711 ; 5.711 ; 5.711 ;
+; end_ram[0] ; data_out[0] ; 6.778 ; 6.720 ; 6.720 ; 6.778 ;
+; end_ram[0] ; data_out[1] ; 6.561 ; 6.501 ; 6.501 ; 6.561 ;
+; end_ram[0] ; data_out[2] ; 6.817 ; 6.671 ; 6.671 ; 6.817 ;
+; end_ram[0] ; data_out[3] ; 6.594 ; 6.575 ; 6.575 ; 6.594 ;
+; end_ram[1] ; data_out[0] ; 6.978 ; 6.730 ; 6.730 ; 6.978 ;
+; end_ram[1] ; data_out[1] ; 6.374 ; 6.513 ; 6.513 ; 6.374 ;
+; end_ram[1] ; data_out[2] ; 6.380 ; 6.798 ; 6.798 ; 6.380 ;
+; end_ram[1] ; data_out[3] ; 6.284 ; 6.596 ; 6.596 ; 6.284 ;
+; end_ram[2] ; data_out[0] ; 6.623 ; 6.605 ; 6.605 ; 6.623 ;
+; end_ram[2] ; data_out[1] ; 6.295 ; 6.377 ; 6.377 ; 6.295 ;
+; end_ram[2] ; data_out[2] ; 6.541 ; 6.383 ; 6.383 ; 6.541 ;
+; end_ram[2] ; data_out[3] ; 6.034 ; 6.287 ; 6.287 ; 6.034 ;
+; end_ram[3] ; data_out[0] ; 6.918 ; 6.742 ; 6.742 ; 6.918 ;
+; end_ram[3] ; data_out[1] ; 6.313 ; 6.191 ; 6.191 ; 6.313 ;
+; end_ram[3] ; data_out[2] ; 6.389 ; 6.437 ; 6.437 ; 6.389 ;
+; end_ram[3] ; data_out[3] ; 6.224 ; 6.153 ; 6.153 ; 6.224 ;
++------------+-------------+-------+-------+-------+-------+
+
+
++----------------------------------------------------------------------------+
+; Multicorner Timing Analysis Summary                                        ;
++------------------+-------+------+----------+---------+---------------------+
+; Clock            ; Setup ; Hold ; Recovery ; Removal ; Minimum Pulse Width ;
++------------------+-------+------+----------+---------+---------------------+
+; Worst-case Slack ; N/A   ; N/A  ; N/A      ; N/A     ; -1.631              ;
+;  CLK             ; N/A   ; N/A  ; N/A      ; N/A     ; -1.631              ;
+; Design-wide TNS  ; 0.0   ; 0.0  ; 0.0      ; 0.0     ; -79.839             ;
+;  CLK             ; N/A   ; N/A  ; N/A      ; N/A     ; -79.839             ;
++------------------+-------+------+----------+---------+---------------------+
+
+
++-------------------------------------------------------------------------+
+; Setup Times                                                             ;
++-------------+------------+-------+-------+------------+-----------------+
+; Data Port   ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-------------+------------+-------+-------+------------+-----------------+
+; MR0W1       ; CLK        ; 7.098 ; 7.098 ; Rise       ; CLK             ;
+; SEL         ; CLK        ; 7.227 ; 7.227 ; Rise       ; CLK             ;
+; data_in[*]  ; CLK        ; 5.034 ; 5.034 ; Rise       ; CLK             ;
+;  data_in[0] ; CLK        ; 4.403 ; 4.403 ; Rise       ; CLK             ;
+;  data_in[1] ; CLK        ; 4.754 ; 4.754 ; Rise       ; CLK             ;
+;  data_in[2] ; CLK        ; 4.854 ; 4.854 ; Rise       ; CLK             ;
+;  data_in[3] ; CLK        ; 5.034 ; 5.034 ; Rise       ; CLK             ;
+; end_ram[*]  ; CLK        ; 7.222 ; 7.222 ; Rise       ; CLK             ;
+;  end_ram[0] ; CLK        ; 7.222 ; 7.222 ; Rise       ; CLK             ;
+;  end_ram[1] ; CLK        ; 7.085 ; 7.085 ; Rise       ; CLK             ;
+;  end_ram[2] ; CLK        ; 6.224 ; 6.224 ; Rise       ; CLK             ;
+;  end_ram[3] ; CLK        ; 6.135 ; 6.135 ; Rise       ; CLK             ;
++-------------+------------+-------+-------+------------+-----------------+
+
+
++---------------------------------------------------------------------------+
+; Hold Times                                                                ;
++-------------+------------+--------+--------+------------+-----------------+
+; Data Port   ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-------------+------------+--------+--------+------------+-----------------+
+; MR0W1       ; CLK        ; -2.505 ; -2.505 ; Rise       ; CLK             ;
+; SEL         ; CLK        ; -2.587 ; -2.587 ; Rise       ; CLK             ;
+; data_in[*]  ; CLK        ; -1.639 ; -1.639 ; Rise       ; CLK             ;
+;  data_in[0] ; CLK        ; -1.639 ; -1.639 ; Rise       ; CLK             ;
+;  data_in[1] ; CLK        ; -1.740 ; -1.740 ; Rise       ; CLK             ;
+;  data_in[2] ; CLK        ; -1.735 ; -1.735 ; Rise       ; CLK             ;
+;  data_in[3] ; CLK        ; -1.650 ; -1.650 ; Rise       ; CLK             ;
+; end_ram[*]  ; CLK        ; -2.125 ; -2.125 ; Rise       ; CLK             ;
+;  end_ram[0] ; CLK        ; -2.251 ; -2.251 ; Rise       ; CLK             ;
+;  end_ram[1] ; CLK        ; -2.377 ; -2.377 ; Rise       ; CLK             ;
+;  end_ram[2] ; CLK        ; -2.144 ; -2.144 ; Rise       ; CLK             ;
+;  end_ram[3] ; CLK        ; -2.125 ; -2.125 ; Rise       ; CLK             ;
++-------------+------------+--------+--------+------------+-----------------+
+
+
++----------------------------------------------------------------------------+
+; Clock to Output Times                                                      ;
++--------------+------------+--------+--------+------------+-----------------+
+; Data Port    ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++--------------+------------+--------+--------+------------+-----------------+
+; data_out[*]  ; CLK        ; 11.593 ; 11.593 ; Rise       ; CLK             ;
+;  data_out[0] ; CLK        ; 11.593 ; 11.593 ; Rise       ; CLK             ;
+;  data_out[1] ; CLK        ; 10.019 ; 10.019 ; Rise       ; CLK             ;
+;  data_out[2] ; CLK        ; 10.765 ; 10.765 ; Rise       ; CLK             ;
+;  data_out[3] ; CLK        ; 10.153 ; 10.153 ; Rise       ; CLK             ;
++--------------+------------+--------+--------+------------+-----------------+
+
+
++--------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                            ;
++--------------+------------+-------+-------+------------+-----------------+
+; Data Port    ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++--------------+------------+-------+-------+------------+-----------------+
+; data_out[*]  ; CLK        ; 4.182 ; 4.182 ; Rise       ; CLK             ;
+;  data_out[0] ; CLK        ; 4.600 ; 4.600 ; Rise       ; CLK             ;
+;  data_out[1] ; CLK        ; 4.192 ; 4.192 ; Rise       ; CLK             ;
+;  data_out[2] ; CLK        ; 4.438 ; 4.438 ; Rise       ; CLK             ;
+;  data_out[3] ; CLK        ; 4.182 ; 4.182 ; Rise       ; CLK             ;
++--------------+------------+-------+-------+------------+-----------------+
+
+
++--------------------------------------------------------------+
+; Progagation Delay                                            ;
++------------+-------------+--------+--------+--------+--------+
+; Input Port ; Output Port ; RR     ; RF     ; FR     ; FF     ;
++------------+-------------+--------+--------+--------+--------+
+; MR0W1      ; data_out[0] ; 17.135 ; 11.557 ; 11.557 ; 17.135 ;
+; MR0W1      ; data_out[1] ; 15.573 ; 11.320 ; 11.320 ; 15.573 ;
+; MR0W1      ; data_out[2] ; 15.992 ; 10.811 ; 10.811 ; 15.992 ;
+; MR0W1      ; data_out[3] ; 15.316 ; 11.361 ; 11.361 ; 15.316 ;
+; SEL        ; data_out[0] ; 11.687 ; 17.265 ; 17.265 ; 11.687 ;
+; SEL        ; data_out[1] ; 11.450 ; 15.703 ; 15.703 ; 11.450 ;
+; SEL        ; data_out[2] ; 10.941 ; 16.122 ; 16.122 ; 10.941 ;
+; SEL        ; data_out[3] ; 11.491 ; 15.446 ; 15.446 ; 11.491 ;
+; end_ram[0] ; data_out[0] ; 17.275 ; 16.936 ; 16.936 ; 17.275 ;
+; end_ram[0] ; data_out[1] ; 15.718 ; 15.374 ; 15.374 ; 15.718 ;
+; end_ram[0] ; data_out[2] ; 15.884 ; 15.694 ; 15.694 ; 15.884 ;
+; end_ram[0] ; data_out[3] ; 15.495 ; 15.179 ; 15.179 ; 15.495 ;
+; end_ram[1] ; data_out[0] ; 16.449 ; 17.138 ; 17.138 ; 16.449 ;
+; end_ram[1] ; data_out[1] ; 14.663 ; 15.581 ; 15.581 ; 14.663 ;
+; end_ram[1] ; data_out[2] ; 15.580 ; 15.920 ; 15.920 ; 15.580 ;
+; end_ram[1] ; data_out[3] ; 15.118 ; 15.358 ; 15.358 ; 15.118 ;
+; end_ram[2] ; data_out[0] ; 15.563 ; 15.688 ; 15.688 ; 15.563 ;
+; end_ram[2] ; data_out[1] ; 14.001 ; 14.191 ; 14.191 ; 14.001 ;
+; end_ram[2] ; data_out[2] ; 14.280 ; 15.787 ; 15.787 ; 14.280 ;
+; end_ram[2] ; data_out[3] ; 13.750 ; 14.980 ; 14.980 ; 13.750 ;
+; end_ram[3] ; data_out[0] ; 16.680 ; 15.304 ; 15.304 ; 16.680 ;
+; end_ram[3] ; data_out[1] ; 15.035 ; 14.102 ; 14.102 ; 15.035 ;
+; end_ram[3] ; data_out[2] ; 15.427 ; 15.698 ; 15.698 ; 15.427 ;
+; end_ram[3] ; data_out[3] ; 15.239 ; 14.891 ; 14.891 ; 15.239 ;
++------------+-------------+--------+--------+--------+--------+
+
+
++----------------------------------------------------------+
+; Minimum Progagation Delay                                ;
++------------+-------------+-------+-------+-------+-------+
+; Input Port ; Output Port ; RR    ; RF    ; FR    ; FF    ;
++------------+-------------+-------+-------+-------+-------+
+; MR0W1      ; data_out[0] ; 5.770 ; 5.770 ; 5.770 ; 5.770 ;
+; MR0W1      ; data_out[1] ; 5.570 ; 5.570 ; 5.570 ; 5.570 ;
+; MR0W1      ; data_out[2] ; 5.408 ; 5.408 ; 5.408 ; 5.408 ;
+; MR0W1      ; data_out[3] ; 5.597 ; 5.597 ; 5.597 ; 5.597 ;
+; SEL        ; data_out[0] ; 5.884 ; 5.884 ; 5.884 ; 5.884 ;
+; SEL        ; data_out[1] ; 5.684 ; 5.684 ; 5.684 ; 5.684 ;
+; SEL        ; data_out[2] ; 5.522 ; 5.522 ; 5.522 ; 5.522 ;
+; SEL        ; data_out[3] ; 5.711 ; 5.711 ; 5.711 ; 5.711 ;
+; end_ram[0] ; data_out[0] ; 6.778 ; 6.720 ; 6.720 ; 6.778 ;
+; end_ram[0] ; data_out[1] ; 6.561 ; 6.501 ; 6.501 ; 6.561 ;
+; end_ram[0] ; data_out[2] ; 6.817 ; 6.671 ; 6.671 ; 6.817 ;
+; end_ram[0] ; data_out[3] ; 6.594 ; 6.575 ; 6.575 ; 6.594 ;
+; end_ram[1] ; data_out[0] ; 6.978 ; 6.730 ; 6.730 ; 6.978 ;
+; end_ram[1] ; data_out[1] ; 6.374 ; 6.513 ; 6.513 ; 6.374 ;
+; end_ram[1] ; data_out[2] ; 6.380 ; 6.798 ; 6.798 ; 6.380 ;
+; end_ram[1] ; data_out[3] ; 6.284 ; 6.596 ; 6.596 ; 6.284 ;
+; end_ram[2] ; data_out[0] ; 6.623 ; 6.605 ; 6.605 ; 6.623 ;
+; end_ram[2] ; data_out[1] ; 6.295 ; 6.377 ; 6.377 ; 6.295 ;
+; end_ram[2] ; data_out[2] ; 6.541 ; 6.383 ; 6.383 ; 6.541 ;
+; end_ram[2] ; data_out[3] ; 6.034 ; 6.287 ; 6.287 ; 6.034 ;
+; end_ram[3] ; data_out[0] ; 6.918 ; 6.742 ; 6.742 ; 6.918 ;
+; end_ram[3] ; data_out[1] ; 6.313 ; 6.191 ; 6.191 ; 6.313 ;
+; end_ram[3] ; data_out[2] ; 6.389 ; 6.437 ; 6.437 ; 6.389 ;
+; end_ram[3] ; data_out[3] ; 6.224 ; 6.153 ; 6.153 ; 6.224 ;
++------------+-------------+-------+-------+-------+-------+
+
+
+-------------------
+; Clock Transfers ;
+-------------------
+Nothing to report.
+
+
+---------------
+; Report TCCS ;
+---------------
+No dedicated SERDES Transmitter circuitry present in device or used in design
+
+
+---------------
+; Report RSKM ;
+---------------
+No dedicated SERDES Receiver circuitry present in device or used in design
+
+
++------------------------------------------------+
+; Unconstrained Paths                            ;
++---------------------------------+-------+------+
+; Property                        ; Setup ; Hold ;
++---------------------------------+-------+------+
+; Illegal Clocks                  ; 0     ; 0    ;
+; Unconstrained Clocks            ; 0     ; 0    ;
+; Unconstrained Input Ports       ; 10    ; 10   ;
+; Unconstrained Input Port Paths  ; 472   ; 472  ;
+; Unconstrained Output Ports      ; 4     ; 4    ;
+; Unconstrained Output Port Paths ; 88    ; 88   ;
++---------------------------------+-------+------+
+
+
++------------------------------------+
+; TimeQuest Timing Analyzer Messages ;
++------------------------------------+
+Info: *******************************************************************
+Info: Running Quartus II 64-Bit TimeQuest Timing Analyzer
+    Info: Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+    Info: Processing started: Fri May 31 18:00:02 2024
+Info: Command: quartus_sta memdata -c memdata
+Info: qsta_default_script.tcl version: #1
+Warning (20028): Parallel compilation is not licensed and has been disabled
+Info (21077): Low junction temperature is 0 degrees C
+Info (21077): High junction temperature is 85 degrees C
+Critical Warning (332012): Synopsys Design Constraints File file not found: 'memdata.sdc'. A Synopsys Design Constraints File is required by the TimeQuest Timing Analyzer to get proper timing constraints. Without it, the Compiler will not properly optimize the design.
+Info (332142): No user constrained base clocks found in the design. Calling "derive_clocks -period 1.0"
+Info (332105): Deriving Clocks
+    Info (332105): create_clock -period 1.000 -name CLK CLK
+Info: Found TIMEQUEST_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
+Info: Analyzing Slow Model
+Info (332140): No fmax paths to report
+Info (332140): No Setup paths to report
+Info (332140): No Hold paths to report
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Critical Warning (332148): Timing requirements not met
+Info (332146): Worst-case minimum pulse width slack is -1.631
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -1.631       -79.839 CLK 
+Info (332001): The selected device family is not supported by the report_metastability command.
+Info: Analyzing Fast Model
+Info (332140): No Setup paths to report
+Info (332140): No Hold paths to report
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Critical Warning (332148): Timing requirements not met
+Info (332146): Worst-case minimum pulse width slack is -1.380
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -1.380       -65.380 CLK 
+Info (332001): The selected device family is not supported by the report_metastability command.
+Info (332102): Design is not fully constrained for setup requirements
+Info (332102): Design is not fully constrained for hold requirements
+Info: Quartus II 64-Bit TimeQuest Timing Analyzer was successful. 0 errors, 4 warnings
+    Info: Peak virtual memory: 4538 megabytes
+    Info: Processing ended: Fri May 31 18:00:03 2024
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:01
+
+

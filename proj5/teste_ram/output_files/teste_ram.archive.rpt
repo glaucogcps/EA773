@@ -1,0 +1,89 @@
+Archive Project report for teste_ram
+Mon May 13 16:20:54 2024
+Quartus II 32-bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Archive Project Summary
+  3. Archive Project Messages
+  4. Files Archived
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++----------------------------------------------------------------+
+; Archive Project Summary                                        ;
++------------------------+---------------------------------------+
+; Archive Project Status ; Successful - Mon May 13 16:20:54 2024 ;
+; Revision Name          ; teste_ram                             ;
+; Top-level Entity Name  ; teste_ram                             ;
+; Family                 ; Cyclone II                            ;
++------------------------+---------------------------------------+
+
+
++--------------------------+
+; Archive Project Messages ;
++--------------------------+
+Info: File Set 'Source control' contains:
+    Info: Project source and settings files
+    Info: Automatically detected source files
+Info: ----------------------------------------------------------
+Info: ----------------------------------------------------------
+Info: Generated archive '/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/teste_ram/teste_ram.qar'
+Info: ----------------------------------------------------------
+Info: ----------------------------------------------------------
+Info: Generated report 'teste_ram.archive.rpt'
+Info (23030): Evaluation of Tcl script /opt/altera/13.0sp1/quartus/common/tcl/apps/qpm/qar.tcl was successful
+Info: Quartus II 32-bit Shell was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 274 megabytes
+    Info: Processing ended: Mon May 13 16:20:54 2024
+    Info: Elapsed time: 00:00:02
+    Info: Total CPU time (on all processors): 00:00:01
+
+
++----------------------------------------------------------------------------------------------------------------------+
+; Files Archived                                                                                                       ;
++----------------------------------------------------------------------------------------------------------------------+
+; File Name                                                                                                            ;
++----------------------------------------------------------------------------------------------------------------------+
+; /net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj3/clear/clear.bdf                              ;
+; /net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj3/contador_base/contador_base.bdf              ;
+; /net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj3/contador_m16/contador_m16.bdf                ;
+; /net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj3/Contador_padrao/contador_padrao.bdf          ;
+; /net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj3/load/load.bdf                                ;
+; /net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj3/mux_contador/mux_contador.bdf                ;
+; /net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj3/mux_simples/mux_simples.bdf                  ;
+; /net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj3/Registrador4bits/registrador_4bits.bdf       ;
+; /net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj4/decodicador_7segs/bus_decodificador_7seg.bdf ;
+; /net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/celulas_ram/celulas_ram.bdf                  ;
+; /net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/decodificador4x16/decodificador_4x16.bdf     ;
+; /net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/ram/ram.bdf                                  ;
+; /opt/altera/13.0sp1/quartus/linux/assignment_defaults.qdf                                                            ;
+; incremental_db/compiled_partitions/teste_ram.db_info                                                                 ;
+; teste_ram.bdf                                                                                                        ;
+; teste_ram.qpf                                                                                                        ;
+; teste_ram.qsf                                                                                                        ;
++----------------------------------------------------------------------------------------------------------------------+
+
+

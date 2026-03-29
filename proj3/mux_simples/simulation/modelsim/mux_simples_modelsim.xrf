@@ -1,0 +1,14 @@
+vendor_name = ModelSim
+source_file = 1, C:/Users/User/Documents/EA773_PROJS/proj3/mux_simples/mux_simples.bdf
+source_file = 1, C:/Users/User/Documents/EA773_PROJS/proj3/mux_simples/Waveform.vwf
+source_file = 1, C:/Users/User/Documents/EA773_PROJS/proj3/mux_simples/db/mux_simples.cbx.xml
+design_name = mux_simples
+instance = comp, \LD~I , LD, mux_simples, 1
+instance = comp, \E~I , E, mux_simples, 1
+instance = comp, \clear~I , clear, mux_simples, 1
+instance = comp, \CLR~I , CLR, mux_simples, 1
+instance = comp, \co~I , co, mux_simples, 1
+instance = comp, \L~I , L, mux_simples, 1
+instance = comp, \inst5~0 , inst5~0, mux_simples, 1
+instance = comp, \inst5~1 , inst5~1, mux_simples, 1
+instance = comp, \z~I , z, mux_simples, 1

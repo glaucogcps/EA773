@@ -1,0 +1,171 @@
+|mux_contador
+J[0] <= mux_simples:inst6.z
+J[1] <= mux_simples:inst4.z
+J[2] <= mux_simples:inst2.z
+J[3] <= mux_simples:inst.z
+E => mux_simples:inst6.E
+E => mux_simples:inst4.E
+E => mux_simples:inst2.E
+E => mux_simples:inst.E
+E => mux_simples:inst7.E
+E => mux_simples:inst5.E
+E => mux_simples:inst3.E
+E => mux_simples:inst1.E
+Jco[0] => mux_simples:inst6.co
+Jco[1] => mux_simples:inst4.co
+Jco[2] => mux_simples:inst2.co
+Jco[3] => mux_simples:inst.co
+Jclear[0] => mux_simples:inst6.clear
+Jclear[1] => mux_simples:inst4.clear
+Jclear[2] => mux_simples:inst2.clear
+Jclear[3] => mux_simples:inst.clear
+JL[0] => mux_simples:inst6.L
+JL[1] => mux_simples:inst4.L
+JL[2] => mux_simples:inst2.L
+JL[3] => mux_simples:inst.L
+LD => mux_simples:inst6.LD
+LD => mux_simples:inst4.LD
+LD => mux_simples:inst2.LD
+LD => mux_simples:inst.LD
+LD => mux_simples:inst7.LD
+LD => mux_simples:inst5.LD
+LD => mux_simples:inst3.LD
+LD => mux_simples:inst1.LD
+CLR => mux_simples:inst6.CLR
+CLR => mux_simples:inst4.CLR
+CLR => mux_simples:inst2.CLR
+CLR => mux_simples:inst.CLR
+CLR => mux_simples:inst7.CLR
+CLR => mux_simples:inst5.CLR
+CLR => mux_simples:inst3.CLR
+CLR => mux_simples:inst1.CLR
+K[0] <= mux_simples:inst7.z
+K[1] <= mux_simples:inst5.z
+K[2] <= mux_simples:inst3.z
+K[3] <= mux_simples:inst1.z
+Kco[0] => mux_simples:inst7.co
+Kco[1] => mux_simples:inst5.co
+Kco[2] => mux_simples:inst3.co
+Kco[3] => mux_simples:inst1.co
+Kclear[0] => mux_simples:inst7.clear
+Kclear[1] => mux_simples:inst5.clear
+Kclear[2] => mux_simples:inst3.clear
+Kclear[3] => mux_simples:inst1.clear
+KL[0] => mux_simples:inst7.L
+KL[1] => mux_simples:inst5.L
+KL[2] => mux_simples:inst3.L
+KL[3] => mux_simples:inst1.L
+
+
+|mux_contador|mux_simples:inst6
+z <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+clear => inst2.IN0
+CLR => inst2.IN1
+CLR => inst3.IN0
+E => inst2.IN2
+E => inst1.IN3
+E => inst.IN3
+L => inst1.IN0
+LD => inst1.IN1
+LD => inst4.IN0
+co => inst.IN0
+
+
+|mux_contador|mux_simples:inst4
+z <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+clear => inst2.IN0
+CLR => inst2.IN1
+CLR => inst3.IN0
+E => inst2.IN2
+E => inst1.IN3
+E => inst.IN3
+L => inst1.IN0
+LD => inst1.IN1
+LD => inst4.IN0
+co => inst.IN0
+
+
+|mux_contador|mux_simples:inst2
+z <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+clear => inst2.IN0
+CLR => inst2.IN1
+CLR => inst3.IN0
+E => inst2.IN2
+E => inst1.IN3
+E => inst.IN3
+L => inst1.IN0
+LD => inst1.IN1
+LD => inst4.IN0
+co => inst.IN0
+
+
+|mux_contador|mux_simples:inst
+z <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+clear => inst2.IN0
+CLR => inst2.IN1
+CLR => inst3.IN0
+E => inst2.IN2
+E => inst1.IN3
+E => inst.IN3
+L => inst1.IN0
+LD => inst1.IN1
+LD => inst4.IN0
+co => inst.IN0
+
+
+|mux_contador|mux_simples:inst7
+z <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+clear => inst2.IN0
+CLR => inst2.IN1
+CLR => inst3.IN0
+E => inst2.IN2
+E => inst1.IN3
+E => inst.IN3
+L => inst1.IN0
+LD => inst1.IN1
+LD => inst4.IN0
+co => inst.IN0
+
+
+|mux_contador|mux_simples:inst5
+z <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+clear => inst2.IN0
+CLR => inst2.IN1
+CLR => inst3.IN0
+E => inst2.IN2
+E => inst1.IN3
+E => inst.IN3
+L => inst1.IN0
+LD => inst1.IN1
+LD => inst4.IN0
+co => inst.IN0
+
+
+|mux_contador|mux_simples:inst3
+z <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+clear => inst2.IN0
+CLR => inst2.IN1
+CLR => inst3.IN0
+E => inst2.IN2
+E => inst1.IN3
+E => inst.IN3
+L => inst1.IN0
+LD => inst1.IN1
+LD => inst4.IN0
+co => inst.IN0
+
+
+|mux_contador|mux_simples:inst1
+z <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+clear => inst2.IN0
+CLR => inst2.IN1
+CLR => inst3.IN0
+E => inst2.IN2
+E => inst1.IN3
+E => inst.IN3
+L => inst1.IN0
+LD => inst1.IN1
+LD => inst4.IN0
+co => inst.IN0
+
+

@@ -1,0 +1,85 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\User\Documents\EA773_PROJS\Proj2\complementa\simulation\qsim
+vComplementa
+Z1 IZD0DVOIZ7mP=dMlQ]cP8X2
+Z2 V8la@KW@SFCeOA[mzm;]2B2
+Z3 dC:\Users\User\Documents\EA773_PROJS\Proj2\complementa\simulation\qsim
+Z4 w1712714748
+Z5 8Complementa.vo
+Z6 FComplementa.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 !s90 -work|work|Complementa.vo|
+Z9 o-work work -O0
+Z10 n@complementa
+!i10b 1
+Z11 !s100 5ScW0A^[^jR8;6G8Me@C73
+!s85 0
+Z12 !s108 1712714749.406000
+Z13 !s107 Complementa.vo|
+!s101 -O0
+vComplementa_vlg_check_tst
+!i10b 1
+Z14 !s100 W?oVjnjRaY8@zQzg@c7Zc3
+Z15 Ib8>0eLD2djozk5bkKg5Bj3
+Z16 Vc4JY3FaLc;_SFAL=BSCYd2
+R3
+Z17 w1712714747
+Z18 8Complementa.vt
+Z19 FComplementa.vt
+L0 59
+R7
+r1
+!s85 0
+31
+Z20 !s108 1712714749.598000
+Z21 !s107 Complementa.vt|
+Z22 !s90 -work|work|Complementa.vt|
+!s101 -O0
+R9
+Z23 n@complementa_vlg_check_tst
+vComplementa_vlg_sample_tst
+!i10b 1
+Z24 !s100 MYR`o<J?cQ^f]dnSPe@Mf1
+Z25 IUCR:;G_d?n51NREc]IYRJ1
+Z26 VOSD4l[VREQKINzaD_JS`R1
+R3
+R17
+R18
+R19
+L0 29
+R7
+r1
+!s85 0
+31
+R20
+R21
+R22
+!s101 -O0
+R9
+Z27 n@complementa_vlg_sample_tst
+vComplementa_vlg_vec_tst
+!i10b 1
+Z28 !s100 W>bBQdhn5D6kLJG0?8EG61
+Z29 IBQze>;@^437>EGIUN7?U`0
+Z30 VbG4iVg8D:MFO3zXUIjNdB0
+R3
+R17
+R18
+R19
+Z31 L0 207
+R7
+r1
+!s85 0
+31
+R20
+R21
+R22
+!s101 -O0
+R9
+Z32 n@complementa_vlg_vec_tst

@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\User\Documents\EA773_PROJS\Proj2\somadorcompleto\simulation\qsim
+vsomador_completo
+Z1 Io?EN0fHH3EXZI1XWf]Mh@1
+Z2 V[j9in5>b;R17iYBRV[U`L0
+Z3 dC:\Users\User\Documents\EA773_PROJS\Proj2\somadorcompleto\simulation\qsim
+Z4 w1712713931
+Z5 8somador_completo.vo
+Z6 Fsomador_completo.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 !s90 -work|work|somador_completo.vo|
+Z9 o-work work -O0
+!i10b 1
+Z10 !s100 n:Un[VV8TakmX;hgl:aAd3
+!s85 0
+Z11 !s108 1712713932.748000
+Z12 !s107 somador_completo.vo|
+!s101 -O0
+vsomador_completo_vlg_check_tst
+!i10b 1
+Z13 !s100 3d]]d6ZXA2M[TMX8UJi7X1
+Z14 I3:Ef8;YjbIQKHGm3m_]kE2
+Z15 VfD=2KV;2HN;>>FKemlhAJ1
+R3
+Z16 w1712713930
+Z17 8somador_completo.vt
+Z18 Fsomador_completo.vt
+L0 61
+R7
+r1
+!s85 0
+31
+Z19 !s108 1712713932.932000
+Z20 !s107 somador_completo.vt|
+Z21 !s90 -work|work|somador_completo.vt|
+!s101 -O0
+R9
+vsomador_completo_vlg_sample_tst
+!i10b 1
+Z22 !s100 2z3Y35bK:LIK0S7jAKF]g3
+Z23 I_IR7b0W:EbEV5OPz]ffm;2
+Z24 V`=5^BFk^]jWd32C_;MnZb2
+R3
+R16
+R17
+R18
+L0 29
+R7
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R9
+vsomador_completo_vlg_vec_tst
+!i10b 1
+Z25 !s100 <5dLOKWI>aa5BP^0>lZTc3
+Z26 Ik[>>OjzK_PW`^mbz6`2XH2
+Z27 VSL7`djA5a5K=l^YLdAN;R2
+R3
+R16
+R17
+R18
+Z28 L0 183
+R7
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R9

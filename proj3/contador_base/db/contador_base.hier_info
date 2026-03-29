@@ -1,0 +1,19 @@
+|contador_base
+q[0] <= inst12.DB_MAX_OUTPUT_PORT_TYPE
+q[1] <= inst9.DB_MAX_OUTPUT_PORT_TYPE
+q[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+q[3] <= inst.DB_MAX_OUTPUT_PORT_TYPE
+K[0] => inst12.IN0
+K[1] => inst9.IN0
+K[2] => inst6.IN0
+K[3] => inst.IN0
+J[0] => inst12.IN1
+J[1] => inst9.IN1
+J[2] => inst6.IN1
+J[3] => inst.IN1
+CLK => inst.CLK
+CLK => inst6.CLK
+CLK => inst9.CLK
+CLK => inst12.CLK
+
+

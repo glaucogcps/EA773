@@ -1,0 +1,14 @@
+# do clear.do 
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module clear
+# 
+# Top level modules:
+# 	clear
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module clear_vlg_sample_tst
+# ** Error: clear.vt(37): near ")": syntax error, unexpected ')'
+# -- Compiling module clear_vlg_check_tst
+# -- Compiling module clear_vlg_vec_tst
+# ** Error: clear.vt(302): near ".": syntax error, unexpected '.', expecting ')'
+# ** Error: c:/altera/13.0sp1/modelsim_ase/win32aloem/vlog failed.
+# Executing ONERROR command at macro ./clear.do line 4

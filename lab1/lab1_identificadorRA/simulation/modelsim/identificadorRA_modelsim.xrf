@@ -1,0 +1,12 @@
+vendor_name = ModelSim
+source_file = 1, C:/Users/User/Documents/EA773_PROJS/lab1/lab1_identificadorRA/identificadorRA.bdf
+source_file = 1, ../../../../../../net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/lab1_identificadorRA/Waveform.vwf
+source_file = 1, C:/Users/User/Documents/EA773_PROJS/lab1/lab1_identificadorRA/Waveform1.vwf
+source_file = 1, C:/Users/User/Documents/EA773_PROJS/lab1/lab1_identificadorRA/db/identificadorRA.cbx.xml
+design_name = identificadorRA
+instance = comp, \SW[1]~I , SW[1], identificadorRA, 1
+instance = comp, \SW[0]~I , SW[0], identificadorRA, 1
+instance = comp, \SW[2]~I , SW[2], identificadorRA, 1
+instance = comp, \inst~0 , inst~0, identificadorRA, 1
+instance = comp, \LEDR[0]~I , LEDR[0], identificadorRA, 1
+instance = comp, \SW[3]~I , SW[3], identificadorRA, 1

@@ -1,0 +1,679 @@
+Simulator report for bus_ula
+Fri May 03 22:11:24 2024
+Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Simulator Summary
+  3. Simulator Settings
+  4. Simulation Waveforms
+  5. Coverage Summary
+  6. Complete 1/0-Value Coverage
+  7. Missing 1-Value Coverage
+  8. Missing 0-Value Coverage
+  9. Simulator INI Usage
+ 10. Simulator Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++--------------------------------------------+
+; Simulator Summary                          ;
++-----------------------------+--------------+
+; Type                        ; Value        ;
++-----------------------------+--------------+
+; Simulation Start Time       ; 0 ps         ;
+; Simulation End Time         ; 1.0 us       ;
+; Simulation Netlist Size     ; 304 nodes    ;
+; Simulation Coverage         ;       7.89 % ;
+; Total Number of Transitions ; 141          ;
+; Simulation Breakpoints      ; 0            ;
+; Family                      ; Cyclone II   ;
++-----------------------------+--------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Simulator Settings                                                                                                                                                                ;
++--------------------------------------------------------------------------------------------+----------------------------------------------------------------------+---------------+
+; Option                                                                                     ; Setting                                                              ; Default Value ;
++--------------------------------------------------------------------------------------------+----------------------------------------------------------------------+---------------+
+; Simulation mode                                                                            ; Functional                                                           ; Timing        ;
+; Start time                                                                                 ; 0 ns                                                                 ; 0 ns          ;
+; Simulation results format                                                                  ; VWF                                                                  ;               ;
+; Vector input source                                                                        ; C:/Users/User/Documents/EA773_PROJS/proj4/ula_estendida/Waveform.vwf ;               ;
+; Add pins automatically to simulation output waveforms                                      ; On                                                                   ; On            ;
+; Check outputs                                                                              ; Off                                                                  ; Off           ;
+; Report simulation coverage                                                                 ; On                                                                   ; On            ;
+; Display complete 1/0 value coverage report                                                 ; On                                                                   ; On            ;
+; Display missing 1-value coverage report                                                    ; On                                                                   ; On            ;
+; Display missing 0-value coverage report                                                    ; On                                                                   ; On            ;
+; Detect setup and hold time violations                                                      ; Off                                                                  ; Off           ;
+; Detect glitches                                                                            ; Off                                                                  ; Off           ;
+; Disable timing delays in Timing Simulation                                                 ; Off                                                                  ; Off           ;
+; Generate Signal Activity File                                                              ; Off                                                                  ; Off           ;
+; Generate VCD File for PowerPlay Power Analyzer                                             ; Off                                                                  ; Off           ;
+; Group bus channels in simulation results                                                   ; Off                                                                  ; Off           ;
+; Preserve fewer signal transitions to reduce memory requirements                            ; On                                                                   ; On            ;
+; Trigger vector comparison with the specified mode                                          ; INPUT_EDGE                                                           ; INPUT_EDGE    ;
+; Disable setup and hold time violations detection in input registers of bi-directional pins ; Off                                                                  ; Off           ;
+; Overwrite Waveform Inputs With Simulation Outputs                                          ; Off                                                                  ;               ;
+; Perform Glitch Filtering in Timing Simulation                                              ; Auto                                                                 ; Auto          ;
++--------------------------------------------------------------------------------------------+----------------------------------------------------------------------+---------------+
+
+
++----------------------+
+; Simulation Waveforms ;
++----------------------+
+Waveform report data cannot be output to ASCII.
+Please use Quartus II 64-Bit to view the waveform report data.
+
+
++--------------------------------------------------------------------+
+; Coverage Summary                                                   ;
++-----------------------------------------------------+--------------+
+; Type                                                ; Value        ;
++-----------------------------------------------------+--------------+
+; Total coverage as a percentage                      ;       7.89 % ;
+; Total nodes checked                                 ; 304          ;
+; Total output ports checked                          ; 304          ;
+; Total output ports with complete 1/0-value coverage ; 24           ;
+; Total output ports with no 1/0-value coverage       ; 213          ;
+; Total output ports with no 1-value coverage         ; 250          ;
+; Total output ports with no 0-value coverage         ; 243          ;
++-----------------------------------------------------+--------------+
+
+
+The following table displays output ports that toggle between 1 and 0 during simulation.
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Complete 1/0-Value Coverage                                                                                                                                                                        ;
++----------------------------------------------------------------------------------------+----------------------------------------------------------------------------------------+------------------+
+; Node Name                                                                              ; Output Port Name                                                                       ; Output Port Type ;
++----------------------------------------------------------------------------------------+----------------------------------------------------------------------------------------+------------------+
+; |bus_ula|LDAC                                                                          ; |bus_ula|LDAC                                                                          ; out              ;
+; |bus_ula|GAC                                                                           ; |bus_ula|GAC                                                                           ; out              ;
+; |bus_ula|GFL                                                                           ; |bus_ula|GFL                                                                           ; out              ;
+; |bus_ula|gdfx_temp0[1]                                                                 ; |bus_ula|gdfx_temp0[1]                                                                 ; out0             ;
+; |bus_ula|GA                                                                            ; |bus_ula|GA                                                                            ; out              ;
+; |bus_ula|LDB                                                                           ; |bus_ula|LDB                                                                           ; out              ;
+; |bus_ula|GB                                                                            ; |bus_ula|GB                                                                            ; out              ;
+; |bus_ula|DISP0[6]                                                                      ; |bus_ula|DISP0[6]                                                                      ; pin_out          ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst31                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst31                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst22                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst22                                           ; out0             ;
+; |bus_ula|registrador_4bits:B|inst9                                                     ; |bus_ula|registrador_4bits:B|inst9                                                     ; out0             ;
+; |bus_ula|bus_tristate:inst11|inst2                                                     ; |bus_ula|bus_tristate:inst11|inst2                                                     ; out              ;
+; |bus_ula|ula:inst|Complementa:inst|inst2                                               ; |bus_ula|ula:inst|Complementa:inst|inst2                                               ; out0             ;
+; |bus_ula|ula:inst|Complementa:inst|inst                                                ; |bus_ula|ula:inst|Complementa:inst|inst                                                ; out0             ;
+; |bus_ula|ula:inst|somador_4_bits:inst3|inst4                                           ; |bus_ula|ula:inst|somador_4_bits:inst3|inst4                                           ; out0             ;
+; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst2|inst2                    ; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst2|inst2                    ; out0             ;
+; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst2|meio_somador:inst|inst1  ; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst2|meio_somador:inst|inst1  ; out0             ;
+; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst2|meio_somador:inst1|inst1 ; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst2|meio_somador:inst1|inst1 ; out0             ;
+; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst2|meio_somador:inst1|inst  ; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst2|meio_somador:inst1|inst  ; out0             ;
+; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst1|meio_somador:inst1|inst1 ; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst1|meio_somador:inst1|inst1 ; out0             ;
+; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst|inst2                     ; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst|inst2                     ; out0             ;
+; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst|meio_somador:inst|inst1   ; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst|meio_somador:inst|inst1   ; out0             ;
+; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst|meio_somador:inst1|inst1  ; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst|meio_somador:inst1|inst1  ; out0             ;
+; |bus_ula|registrador_4bits:AC|inst11                                                   ; |bus_ula|registrador_4bits:AC|inst11                                                   ; out0             ;
++----------------------------------------------------------------------------------------+----------------------------------------------------------------------------------------+------------------+
+
+
+The following table displays output ports that do not toggle to 1 during simulation.
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Missing 1-Value Coverage                                                                                                                                                                           ;
++----------------------------------------------------------------------------------------+----------------------------------------------------------------------------------------+------------------+
+; Node Name                                                                              ; Output Port Name                                                                       ; Output Port Type ;
++----------------------------------------------------------------------------------------+----------------------------------------------------------------------------------------+------------------+
+; |bus_ula|ACM[3]                                                                        ; |bus_ula|ACM[3]                                                                        ; pin_out          ;
+; |bus_ula|ACM[2]                                                                        ; |bus_ula|ACM[2]                                                                        ; pin_out          ;
+; |bus_ula|ACM[0]                                                                        ; |bus_ula|ACM[0]                                                                        ; pin_out          ;
+; |bus_ula|CLRAC                                                                         ; |bus_ula|CLRAC                                                                         ; out              ;
+; |bus_ula|FLAGS[3]                                                                      ; |bus_ula|FLAGS[3]                                                                      ; pin_out          ;
+; |bus_ula|FLAGS[2]                                                                      ; |bus_ula|FLAGS[2]                                                                      ; pin_out          ;
+; |bus_ula|FLAGS[1]                                                                      ; |bus_ula|FLAGS[1]                                                                      ; pin_out          ;
+; |bus_ula|FLAGS[0]                                                                      ; |bus_ula|FLAGS[0]                                                                      ; pin_out          ;
+; |bus_ula|LDFL                                                                          ; |bus_ula|LDFL                                                                          ; out              ;
+; |bus_ula|CLRFL                                                                         ; |bus_ula|CLRFL                                                                         ; out              ;
+; |bus_ula|gdfx_temp0[3]                                                                 ; |bus_ula|gdfx_temp0[3]                                                                 ; out0             ;
+; |bus_ula|gdfx_temp0[2]                                                                 ; |bus_ula|gdfx_temp0[2]                                                                 ; out0             ;
+; |bus_ula|gdfx_temp0[0]                                                                 ; |bus_ula|gdfx_temp0[0]                                                                 ; out0             ;
+; |bus_ula|R0W1                                                                          ; |bus_ula|R0W1                                                                          ; out              ;
+; |bus_ula|d[3]                                                                          ; |bus_ula|d[3]                                                                          ; out              ;
+; |bus_ula|d[2]                                                                          ; |bus_ula|d[2]                                                                          ; out              ;
+; |bus_ula|d[1]                                                                          ; |bus_ula|d[1]                                                                          ; out              ;
+; |bus_ula|d[0]                                                                          ; |bus_ula|d[0]                                                                          ; out              ;
+; |bus_ula|LDA                                                                           ; |bus_ula|LDA                                                                           ; out              ;
+; |bus_ula|CLRA                                                                          ; |bus_ula|CLRA                                                                          ; out              ;
+; |bus_ula|CLRB                                                                          ; |bus_ula|CLRB                                                                          ; out              ;
+; |bus_ula|DISP0[4]                                                                      ; |bus_ula|DISP0[4]                                                                      ; pin_out          ;
+; |bus_ula|DISP0[3]                                                                      ; |bus_ula|DISP0[3]                                                                      ; pin_out          ;
+; |bus_ula|DISP0[1]                                                                      ; |bus_ula|DISP0[1]                                                                      ; pin_out          ;
+; |bus_ula|DISP0[0]                                                                      ; |bus_ula|DISP0[0]                                                                      ; pin_out          ;
+; |bus_ula|DISP1[6]                                                                      ; |bus_ula|DISP1[6]                                                                      ; pin_out          ;
+; |bus_ula|DISP1[4]                                                                      ; |bus_ula|DISP1[4]                                                                      ; pin_out          ;
+; |bus_ula|DISP1[3]                                                                      ; |bus_ula|DISP1[3]                                                                      ; pin_out          ;
+; |bus_ula|DISP1[1]                                                                      ; |bus_ula|DISP1[1]                                                                      ; pin_out          ;
+; |bus_ula|DISP1[0]                                                                      ; |bus_ula|DISP1[0]                                                                      ; pin_out          ;
+; |bus_ula|DISP2[6]                                                                      ; |bus_ula|DISP2[6]                                                                      ; pin_out          ;
+; |bus_ula|DISP2[5]                                                                      ; |bus_ula|DISP2[5]                                                                      ; pin_out          ;
+; |bus_ula|DISP2[4]                                                                      ; |bus_ula|DISP2[4]                                                                      ; pin_out          ;
+; |bus_ula|DISP2[3]                                                                      ; |bus_ula|DISP2[3]                                                                      ; pin_out          ;
+; |bus_ula|DISP2[2]                                                                      ; |bus_ula|DISP2[2]                                                                      ; pin_out          ;
+; |bus_ula|DISP2[1]                                                                      ; |bus_ula|DISP2[1]                                                                      ; pin_out          ;
+; |bus_ula|DISP2[0]                                                                      ; |bus_ula|DISP2[0]                                                                      ; pin_out          ;
+; |bus_ula|DISP3[6]                                                                      ; |bus_ula|DISP3[6]                                                                      ; pin_out          ;
+; |bus_ula|DISP3[5]                                                                      ; |bus_ula|DISP3[5]                                                                      ; pin_out          ;
+; |bus_ula|DISP3[4]                                                                      ; |bus_ula|DISP3[4]                                                                      ; pin_out          ;
+; |bus_ula|DISP3[2]                                                                      ; |bus_ula|DISP3[2]                                                                      ; pin_out          ;
+; |bus_ula|DISP3[1]                                                                      ; |bus_ula|DISP3[1]                                                                      ; pin_out          ;
+; |bus_ula|DISP3[0]                                                                      ; |bus_ula|DISP3[0]                                                                      ; pin_out          ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst26                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst26                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst                                             ; |bus_ula|bus_decodificador_7seg:inst7|inst                                             ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst2                                            ; |bus_ula|bus_decodificador_7seg:inst7|inst2                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst3                                            ; |bus_ula|bus_decodificador_7seg:inst7|inst3                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst1                                            ; |bus_ula|bus_decodificador_7seg:inst7|inst1                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst28                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst28                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst14                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst14                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst24                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst24                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst6                                            ; |bus_ula|bus_decodificador_7seg:inst7|inst6                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst23                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst23                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst30                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst30                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst5                                            ; |bus_ula|bus_decodificador_7seg:inst7|inst5                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst15                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst15                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst4                                            ; |bus_ula|bus_decodificador_7seg:inst7|inst4                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst13                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst13                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst12                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst12                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst16                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst16                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst37                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst37                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst32                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst32                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst17                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst17                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst18                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst18                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst25                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst25                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst27                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst27                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst19                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst19                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst21                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst21                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst9                                            ; |bus_ula|bus_decodificador_7seg:inst7|inst9                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst20                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst20                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst31                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst31                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst8                                            ; |bus_ula|bus_decodificador_7seg:inst7|inst8                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst10                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst10                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst22                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst22                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst26                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst26                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst                                             ; |bus_ula|bus_decodificador_7seg:inst6|inst                                             ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst2                                            ; |bus_ula|bus_decodificador_7seg:inst6|inst2                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst3                                            ; |bus_ula|bus_decodificador_7seg:inst6|inst3                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst1                                            ; |bus_ula|bus_decodificador_7seg:inst6|inst1                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst28                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst28                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst14                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst14                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst24                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst24                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst6                                            ; |bus_ula|bus_decodificador_7seg:inst6|inst6                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst23                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst23                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst30                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst30                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst5                                            ; |bus_ula|bus_decodificador_7seg:inst6|inst5                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst15                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst15                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst4                                            ; |bus_ula|bus_decodificador_7seg:inst6|inst4                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst35                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst35                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst13                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst13                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst7                                            ; |bus_ula|bus_decodificador_7seg:inst6|inst7                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst12                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst12                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst16                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst16                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst37                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst37                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst32                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst32                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst17                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst17                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst18                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst18                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst25                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst25                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst27                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst27                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst19                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst19                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst21                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst21                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst9                                            ; |bus_ula|bus_decodificador_7seg:inst6|inst9                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst20                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst20                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst31                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst31                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst8                                            ; |bus_ula|bus_decodificador_7seg:inst6|inst8                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst10                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst10                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst22                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst22                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst26                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst26                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst                                             ; |bus_ula|bus_decodificador_7seg:inst9|inst                                             ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst2                                            ; |bus_ula|bus_decodificador_7seg:inst9|inst2                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst3                                            ; |bus_ula|bus_decodificador_7seg:inst9|inst3                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst1                                            ; |bus_ula|bus_decodificador_7seg:inst9|inst1                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst28                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst28                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst14                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst14                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst24                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst24                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst6                                            ; |bus_ula|bus_decodificador_7seg:inst9|inst6                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst23                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst23                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst5                                            ; |bus_ula|bus_decodificador_7seg:inst9|inst5                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst15                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst15                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst35                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst35                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst13                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst13                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst7                                            ; |bus_ula|bus_decodificador_7seg:inst9|inst7                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst12                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst12                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst16                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst16                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst37                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst37                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst32                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst32                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst17                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst17                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst18                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst18                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst25                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst25                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst19                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst19                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst21                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst21                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst9                                            ; |bus_ula|bus_decodificador_7seg:inst9|inst9                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst31                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst31                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst8                                            ; |bus_ula|bus_decodificador_7seg:inst9|inst8                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst10                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst10                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst22                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst22                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst26                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst26                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst                                             ; |bus_ula|bus_decodificador_7seg:inst8|inst                                             ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst2                                            ; |bus_ula|bus_decodificador_7seg:inst8|inst2                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst3                                            ; |bus_ula|bus_decodificador_7seg:inst8|inst3                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst1                                            ; |bus_ula|bus_decodificador_7seg:inst8|inst1                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst28                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst28                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst14                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst14                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst24                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst24                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst6                                            ; |bus_ula|bus_decodificador_7seg:inst8|inst6                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst23                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst23                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst5                                            ; |bus_ula|bus_decodificador_7seg:inst8|inst5                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst15                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst15                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst35                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst35                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst13                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst13                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst7                                            ; |bus_ula|bus_decodificador_7seg:inst8|inst7                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst12                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst12                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst16                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst16                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst37                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst37                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst32                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst32                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst17                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst17                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst18                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst18                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst25                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst25                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst19                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst19                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst21                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst21                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst9                                            ; |bus_ula|bus_decodificador_7seg:inst8|inst9                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst8                                            ; |bus_ula|bus_decodificador_7seg:inst8|inst8                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst10                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst10                                           ; out0             ;
+; |bus_ula|registrador_4bits:B|inst1                                                     ; |bus_ula|registrador_4bits:B|inst1                                                     ; regout           ;
+; |bus_ula|registrador_4bits:B|inst5                                                     ; |bus_ula|registrador_4bits:B|inst5                                                     ; out0             ;
+; |bus_ula|registrador_4bits:B|inst27                                                    ; |bus_ula|registrador_4bits:B|inst27                                                    ; out0             ;
+; |bus_ula|registrador_4bits:B|inst26                                                    ; |bus_ula|registrador_4bits:B|inst26                                                    ; out0             ;
+; |bus_ula|registrador_4bits:B|inst2                                                     ; |bus_ula|registrador_4bits:B|inst2                                                     ; regout           ;
+; |bus_ula|registrador_4bits:B|inst6                                                     ; |bus_ula|registrador_4bits:B|inst6                                                     ; out0             ;
+; |bus_ula|registrador_4bits:B|inst11                                                    ; |bus_ula|registrador_4bits:B|inst11                                                    ; out0             ;
+; |bus_ula|registrador_4bits:B|inst10                                                    ; |bus_ula|registrador_4bits:B|inst10                                                    ; out0             ;
+; |bus_ula|registrador_4bits:B|inst3                                                     ; |bus_ula|registrador_4bits:B|inst3                                                     ; regout           ;
+; |bus_ula|registrador_4bits:B|inst7                                                     ; |bus_ula|registrador_4bits:B|inst7                                                     ; out0             ;
+; |bus_ula|registrador_4bits:B|inst29                                                    ; |bus_ula|registrador_4bits:B|inst29                                                    ; out0             ;
+; |bus_ula|registrador_4bits:B|inst28                                                    ; |bus_ula|registrador_4bits:B|inst28                                                    ; out0             ;
+; |bus_ula|registrador_4bits:A|inst4                                                     ; |bus_ula|registrador_4bits:A|inst4                                                     ; out0             ;
+; |bus_ula|registrador_4bits:A|inst9                                                     ; |bus_ula|registrador_4bits:A|inst9                                                     ; out0             ;
+; |bus_ula|registrador_4bits:A|inst1                                                     ; |bus_ula|registrador_4bits:A|inst1                                                     ; regout           ;
+; |bus_ula|registrador_4bits:A|inst5                                                     ; |bus_ula|registrador_4bits:A|inst5                                                     ; out0             ;
+; |bus_ula|registrador_4bits:A|inst27                                                    ; |bus_ula|registrador_4bits:A|inst27                                                    ; out0             ;
+; |bus_ula|registrador_4bits:A|inst26                                                    ; |bus_ula|registrador_4bits:A|inst26                                                    ; out0             ;
+; |bus_ula|registrador_4bits:A|inst6                                                     ; |bus_ula|registrador_4bits:A|inst6                                                     ; out0             ;
+; |bus_ula|registrador_4bits:A|inst11                                                    ; |bus_ula|registrador_4bits:A|inst11                                                    ; out0             ;
+; |bus_ula|registrador_4bits:A|inst3                                                     ; |bus_ula|registrador_4bits:A|inst3                                                     ; regout           ;
+; |bus_ula|registrador_4bits:A|inst7                                                     ; |bus_ula|registrador_4bits:A|inst7                                                     ; out0             ;
+; |bus_ula|registrador_4bits:A|inst29                                                    ; |bus_ula|registrador_4bits:A|inst29                                                    ; out0             ;
+; |bus_ula|registrador_4bits:A|inst28                                                    ; |bus_ula|registrador_4bits:A|inst28                                                    ; out0             ;
+; |bus_ula|bus_tristate:inst11|inst                                                      ; |bus_ula|bus_tristate:inst11|inst                                                      ; out              ;
+; |bus_ula|bus_tristate:inst11|inst1                                                     ; |bus_ula|bus_tristate:inst11|inst1                                                     ; out              ;
+; |bus_ula|bus_tristate:inst11|inst3                                                     ; |bus_ula|bus_tristate:inst11|inst3                                                     ; out              ;
+; |bus_ula|bus_tristate:inst10|inst                                                      ; |bus_ula|bus_tristate:inst10|inst                                                      ; out              ;
+; |bus_ula|bus_tristate:inst10|inst1                                                     ; |bus_ula|bus_tristate:inst10|inst1                                                     ; out              ;
+; |bus_ula|bus_tristate:inst10|inst2                                                     ; |bus_ula|bus_tristate:inst10|inst2                                                     ; out              ;
+; |bus_ula|bus_tristate:inst10|inst3                                                     ; |bus_ula|bus_tristate:inst10|inst3                                                     ; out              ;
+; |bus_ula|registrador_4bits:FL|inst                                                     ; |bus_ula|registrador_4bits:FL|inst                                                     ; regout           ;
+; |bus_ula|registrador_4bits:FL|inst4                                                    ; |bus_ula|registrador_4bits:FL|inst4                                                    ; out0             ;
+; |bus_ula|registrador_4bits:FL|inst9                                                    ; |bus_ula|registrador_4bits:FL|inst9                                                    ; out0             ;
+; |bus_ula|registrador_4bits:FL|inst8                                                    ; |bus_ula|registrador_4bits:FL|inst8                                                    ; out0             ;
+; |bus_ula|registrador_4bits:FL|inst1                                                    ; |bus_ula|registrador_4bits:FL|inst1                                                    ; regout           ;
+; |bus_ula|registrador_4bits:FL|inst5                                                    ; |bus_ula|registrador_4bits:FL|inst5                                                    ; out0             ;
+; |bus_ula|registrador_4bits:FL|inst27                                                   ; |bus_ula|registrador_4bits:FL|inst27                                                   ; out0             ;
+; |bus_ula|registrador_4bits:FL|inst26                                                   ; |bus_ula|registrador_4bits:FL|inst26                                                   ; out0             ;
+; |bus_ula|registrador_4bits:FL|inst2                                                    ; |bus_ula|registrador_4bits:FL|inst2                                                    ; regout           ;
+; |bus_ula|registrador_4bits:FL|inst6                                                    ; |bus_ula|registrador_4bits:FL|inst6                                                    ; out0             ;
+; |bus_ula|registrador_4bits:FL|inst11                                                   ; |bus_ula|registrador_4bits:FL|inst11                                                   ; out0             ;
+; |bus_ula|registrador_4bits:FL|inst10                                                   ; |bus_ula|registrador_4bits:FL|inst10                                                   ; out0             ;
+; |bus_ula|registrador_4bits:FL|inst3                                                    ; |bus_ula|registrador_4bits:FL|inst3                                                    ; regout           ;
+; |bus_ula|registrador_4bits:FL|inst7                                                    ; |bus_ula|registrador_4bits:FL|inst7                                                    ; out0             ;
+; |bus_ula|registrador_4bits:FL|inst29                                                   ; |bus_ula|registrador_4bits:FL|inst29                                                   ; out0             ;
+; |bus_ula|registrador_4bits:FL|inst28                                                   ; |bus_ula|registrador_4bits:FL|inst28                                                   ; out0             ;
+; |bus_ula|ula:inst|zera:inst4|inst3                                                     ; |bus_ula|ula:inst|zera:inst4|inst3                                                     ; out0             ;
+; |bus_ula|ula:inst|zera:inst4|inst2                                                     ; |bus_ula|ula:inst|zera:inst4|inst2                                                     ; out0             ;
+; |bus_ula|ula:inst|zera:inst4|inst1                                                     ; |bus_ula|ula:inst|zera:inst4|inst1                                                     ; out0             ;
+; |bus_ula|ula:inst|Complementa:inst1|inst3                                              ; |bus_ula|ula:inst|Complementa:inst1|inst3                                              ; out0             ;
+; |bus_ula|ula:inst|Complementa:inst1|inst2                                              ; |bus_ula|ula:inst|Complementa:inst1|inst2                                              ; out0             ;
+; |bus_ula|ula:inst|Complementa:inst1|inst1                                              ; |bus_ula|ula:inst|Complementa:inst1|inst1                                              ; out0             ;
+; |bus_ula|ula:inst|Complementa:inst|inst3                                               ; |bus_ula|ula:inst|Complementa:inst|inst3                                               ; out0             ;
+; |bus_ula|ula:inst|Complementa:inst|inst1                                               ; |bus_ula|ula:inst|Complementa:inst|inst1                                               ; out0             ;
+; |bus_ula|ula:inst|decodificador_ULA:inst2|inst6                                        ; |bus_ula|ula:inst|decodificador_ULA:inst2|inst6                                        ; out0             ;
+; |bus_ula|ula:inst|decodificador_ULA:inst2|inst                                         ; |bus_ula|ula:inst|decodificador_ULA:inst2|inst                                         ; out0             ;
+; |bus_ula|ula:inst|decodificador_ULA:inst2|inst7                                        ; |bus_ula|ula:inst|decodificador_ULA:inst2|inst7                                        ; out0             ;
+; |bus_ula|ula:inst|decodificador_ULA:inst2|inst2                                        ; |bus_ula|ula:inst|decodificador_ULA:inst2|inst2                                        ; out0             ;
+; |bus_ula|ula:inst|decodificador_ULA:inst2|inst1                                        ; |bus_ula|ula:inst|decodificador_ULA:inst2|inst1                                        ; out0             ;
+; |bus_ula|ula:inst|decodificador_ULA:inst2|inst8                                        ; |bus_ula|ula:inst|decodificador_ULA:inst2|inst8                                        ; out0             ;
+; |bus_ula|ula:inst|decodificador_ULA:inst2|inst3                                        ; |bus_ula|ula:inst|decodificador_ULA:inst2|inst3                                        ; out0             ;
+; |bus_ula|ula:inst|decodificador_ULA:inst2|inst4                                        ; |bus_ula|ula:inst|decodificador_ULA:inst2|inst4                                        ; out0             ;
+; |bus_ula|ula:inst|decodificador_ULA:inst2|inst5                                        ; |bus_ula|ula:inst|decodificador_ULA:inst2|inst5                                        ; out0             ;
+; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst3|inst2                    ; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst3|inst2                    ; out0             ;
+; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst3|meio_somador:inst|inst1  ; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst3|meio_somador:inst|inst1  ; out0             ;
+; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst3|meio_somador:inst|inst   ; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst3|meio_somador:inst|inst   ; out0             ;
+; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst3|meio_somador:inst1|inst1 ; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst3|meio_somador:inst1|inst1 ; out0             ;
+; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst3|meio_somador:inst1|inst  ; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst3|meio_somador:inst1|inst  ; out0             ;
+; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst2|meio_somador:inst|inst   ; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst2|meio_somador:inst|inst   ; out0             ;
+; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst1|inst2                    ; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst1|inst2                    ; out0             ;
+; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst1|meio_somador:inst|inst1  ; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst1|meio_somador:inst|inst1  ; out0             ;
+; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst1|meio_somador:inst|inst   ; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst1|meio_somador:inst|inst   ; out0             ;
+; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst1|meio_somador:inst1|inst  ; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst1|meio_somador:inst1|inst  ; out0             ;
+; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst|meio_somador:inst1|inst   ; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst|meio_somador:inst1|inst   ; out0             ;
+; |bus_ula|registrador_4bits:AC|inst                                                     ; |bus_ula|registrador_4bits:AC|inst                                                     ; regout           ;
+; |bus_ula|registrador_4bits:AC|inst4                                                    ; |bus_ula|registrador_4bits:AC|inst4                                                    ; out0             ;
+; |bus_ula|registrador_4bits:AC|inst9                                                    ; |bus_ula|registrador_4bits:AC|inst9                                                    ; out0             ;
+; |bus_ula|registrador_4bits:AC|inst8                                                    ; |bus_ula|registrador_4bits:AC|inst8                                                    ; out0             ;
+; |bus_ula|registrador_4bits:AC|inst1                                                    ; |bus_ula|registrador_4bits:AC|inst1                                                    ; regout           ;
+; |bus_ula|registrador_4bits:AC|inst5                                                    ; |bus_ula|registrador_4bits:AC|inst5                                                    ; out0             ;
+; |bus_ula|registrador_4bits:AC|inst27                                                   ; |bus_ula|registrador_4bits:AC|inst27                                                   ; out0             ;
+; |bus_ula|registrador_4bits:AC|inst26                                                   ; |bus_ula|registrador_4bits:AC|inst26                                                   ; out0             ;
+; |bus_ula|registrador_4bits:AC|inst3                                                    ; |bus_ula|registrador_4bits:AC|inst3                                                    ; regout           ;
+; |bus_ula|registrador_4bits:AC|inst7                                                    ; |bus_ula|registrador_4bits:AC|inst7                                                    ; out0             ;
+; |bus_ula|registrador_4bits:AC|inst29                                                   ; |bus_ula|registrador_4bits:AC|inst29                                                   ; out0             ;
+; |bus_ula|registrador_4bits:AC|inst28                                                   ; |bus_ula|registrador_4bits:AC|inst28                                                   ; out0             ;
++----------------------------------------------------------------------------------------+----------------------------------------------------------------------------------------+------------------+
+
+
+The following table displays output ports that do not toggle to 0 during simulation.
++----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Missing 0-Value Coverage                                                                                                                                                                           ;
++----------------------------------------------------------------------------------------+----------------------------------------------------------------------------------------+------------------+
+; Node Name                                                                              ; Output Port Name                                                                       ; Output Port Type ;
++----------------------------------------------------------------------------------------+----------------------------------------------------------------------------------------+------------------+
+; |bus_ula|ACM[3]                                                                        ; |bus_ula|ACM[3]                                                                        ; pin_out          ;
+; |bus_ula|ACM[2]                                                                        ; |bus_ula|ACM[2]                                                                        ; pin_out          ;
+; |bus_ula|ACM[1]                                                                        ; |bus_ula|ACM[1]                                                                        ; pin_out          ;
+; |bus_ula|ACM[0]                                                                        ; |bus_ula|ACM[0]                                                                        ; pin_out          ;
+; |bus_ula|FLAGS[3]                                                                      ; |bus_ula|FLAGS[3]                                                                      ; pin_out          ;
+; |bus_ula|FLAGS[2]                                                                      ; |bus_ula|FLAGS[2]                                                                      ; pin_out          ;
+; |bus_ula|FLAGS[1]                                                                      ; |bus_ula|FLAGS[1]                                                                      ; pin_out          ;
+; |bus_ula|FLAGS[0]                                                                      ; |bus_ula|FLAGS[0]                                                                      ; pin_out          ;
+; |bus_ula|LDFL                                                                          ; |bus_ula|LDFL                                                                          ; out              ;
+; |bus_ula|gdfx_temp0[2]                                                                 ; |bus_ula|gdfx_temp0[2]                                                                 ; out0             ;
+; |bus_ula|gdfx_temp0[0]                                                                 ; |bus_ula|gdfx_temp0[0]                                                                 ; out0             ;
+; |bus_ula|d[2]                                                                          ; |bus_ula|d[2]                                                                          ; out              ;
+; |bus_ula|d[0]                                                                          ; |bus_ula|d[0]                                                                          ; out              ;
+; |bus_ula|CLRA                                                                          ; |bus_ula|CLRA                                                                          ; out              ;
+; |bus_ula|CLRB                                                                          ; |bus_ula|CLRB                                                                          ; out              ;
+; |bus_ula|DISP0[5]                                                                      ; |bus_ula|DISP0[5]                                                                      ; pin_out          ;
+; |bus_ula|DISP0[4]                                                                      ; |bus_ula|DISP0[4]                                                                      ; pin_out          ;
+; |bus_ula|DISP0[2]                                                                      ; |bus_ula|DISP0[2]                                                                      ; pin_out          ;
+; |bus_ula|DISP0[1]                                                                      ; |bus_ula|DISP0[1]                                                                      ; pin_out          ;
+; |bus_ula|DISP0[0]                                                                      ; |bus_ula|DISP0[0]                                                                      ; pin_out          ;
+; |bus_ula|DISP1[5]                                                                      ; |bus_ula|DISP1[5]                                                                      ; pin_out          ;
+; |bus_ula|DISP1[4]                                                                      ; |bus_ula|DISP1[4]                                                                      ; pin_out          ;
+; |bus_ula|DISP1[3]                                                                      ; |bus_ula|DISP1[3]                                                                      ; pin_out          ;
+; |bus_ula|DISP1[2]                                                                      ; |bus_ula|DISP1[2]                                                                      ; pin_out          ;
+; |bus_ula|DISP1[1]                                                                      ; |bus_ula|DISP1[1]                                                                      ; pin_out          ;
+; |bus_ula|DISP1[0]                                                                      ; |bus_ula|DISP1[0]                                                                      ; pin_out          ;
+; |bus_ula|DISP2[5]                                                                      ; |bus_ula|DISP2[5]                                                                      ; pin_out          ;
+; |bus_ula|DISP2[4]                                                                      ; |bus_ula|DISP2[4]                                                                      ; pin_out          ;
+; |bus_ula|DISP2[3]                                                                      ; |bus_ula|DISP2[3]                                                                      ; pin_out          ;
+; |bus_ula|DISP2[2]                                                                      ; |bus_ula|DISP2[2]                                                                      ; pin_out          ;
+; |bus_ula|DISP2[1]                                                                      ; |bus_ula|DISP2[1]                                                                      ; pin_out          ;
+; |bus_ula|DISP2[0]                                                                      ; |bus_ula|DISP2[0]                                                                      ; pin_out          ;
+; |bus_ula|DISP3[5]                                                                      ; |bus_ula|DISP3[5]                                                                      ; pin_out          ;
+; |bus_ula|DISP3[4]                                                                      ; |bus_ula|DISP3[4]                                                                      ; pin_out          ;
+; |bus_ula|DISP3[3]                                                                      ; |bus_ula|DISP3[3]                                                                      ; pin_out          ;
+; |bus_ula|DISP3[2]                                                                      ; |bus_ula|DISP3[2]                                                                      ; pin_out          ;
+; |bus_ula|DISP3[1]                                                                      ; |bus_ula|DISP3[1]                                                                      ; pin_out          ;
+; |bus_ula|DISP3[0]                                                                      ; |bus_ula|DISP3[0]                                                                      ; pin_out          ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst26                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst26                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst                                             ; |bus_ula|bus_decodificador_7seg:inst7|inst                                             ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst2                                            ; |bus_ula|bus_decodificador_7seg:inst7|inst2                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst3                                            ; |bus_ula|bus_decodificador_7seg:inst7|inst3                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst1                                            ; |bus_ula|bus_decodificador_7seg:inst7|inst1                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst28                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst28                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst14                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst14                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst24                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst24                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst6                                            ; |bus_ula|bus_decodificador_7seg:inst7|inst6                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst23                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst23                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst30                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst30                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst5                                            ; |bus_ula|bus_decodificador_7seg:inst7|inst5                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst15                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst15                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst4                                            ; |bus_ula|bus_decodificador_7seg:inst7|inst4                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst35                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst35                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst13                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst13                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst7                                            ; |bus_ula|bus_decodificador_7seg:inst7|inst7                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst12                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst12                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst16                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst16                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst37                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst37                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst32                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst32                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst17                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst17                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst18                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst18                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst25                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst25                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst27                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst27                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst19                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst19                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst21                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst21                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst9                                            ; |bus_ula|bus_decodificador_7seg:inst7|inst9                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst20                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst20                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst8                                            ; |bus_ula|bus_decodificador_7seg:inst7|inst8                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst7|inst10                                           ; |bus_ula|bus_decodificador_7seg:inst7|inst10                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst26                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst26                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst                                             ; |bus_ula|bus_decodificador_7seg:inst6|inst                                             ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst2                                            ; |bus_ula|bus_decodificador_7seg:inst6|inst2                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst3                                            ; |bus_ula|bus_decodificador_7seg:inst6|inst3                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst1                                            ; |bus_ula|bus_decodificador_7seg:inst6|inst1                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst28                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst28                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst14                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst14                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst24                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst24                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst6                                            ; |bus_ula|bus_decodificador_7seg:inst6|inst6                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst23                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst23                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst30                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst30                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst5                                            ; |bus_ula|bus_decodificador_7seg:inst6|inst5                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst15                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst15                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst4                                            ; |bus_ula|bus_decodificador_7seg:inst6|inst4                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst35                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst35                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst13                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst13                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst7                                            ; |bus_ula|bus_decodificador_7seg:inst6|inst7                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst12                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst12                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst16                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst16                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst37                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst37                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst32                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst32                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst17                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst17                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst18                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst18                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst25                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst25                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst27                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst27                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst19                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst19                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst21                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst21                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst9                                            ; |bus_ula|bus_decodificador_7seg:inst6|inst9                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst20                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst20                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst8                                            ; |bus_ula|bus_decodificador_7seg:inst6|inst8                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst6|inst10                                           ; |bus_ula|bus_decodificador_7seg:inst6|inst10                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst26                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst26                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst                                             ; |bus_ula|bus_decodificador_7seg:inst9|inst                                             ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst2                                            ; |bus_ula|bus_decodificador_7seg:inst9|inst2                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst3                                            ; |bus_ula|bus_decodificador_7seg:inst9|inst3                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst1                                            ; |bus_ula|bus_decodificador_7seg:inst9|inst1                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst28                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst28                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst14                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst14                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst24                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst24                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst6                                            ; |bus_ula|bus_decodificador_7seg:inst9|inst6                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst23                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst23                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst30                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst30                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst5                                            ; |bus_ula|bus_decodificador_7seg:inst9|inst5                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst15                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst15                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst4                                            ; |bus_ula|bus_decodificador_7seg:inst9|inst4                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst35                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst35                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst13                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst13                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst7                                            ; |bus_ula|bus_decodificador_7seg:inst9|inst7                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst12                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst12                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst16                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst16                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst37                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst37                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst32                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst32                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst17                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst17                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst18                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst18                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst25                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst25                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst27                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst27                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst19                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst19                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst21                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst21                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst9                                            ; |bus_ula|bus_decodificador_7seg:inst9|inst9                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst20                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst20                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst8                                            ; |bus_ula|bus_decodificador_7seg:inst9|inst8                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst9|inst10                                           ; |bus_ula|bus_decodificador_7seg:inst9|inst10                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst26                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst26                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst                                             ; |bus_ula|bus_decodificador_7seg:inst8|inst                                             ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst2                                            ; |bus_ula|bus_decodificador_7seg:inst8|inst2                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst3                                            ; |bus_ula|bus_decodificador_7seg:inst8|inst3                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst1                                            ; |bus_ula|bus_decodificador_7seg:inst8|inst1                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst28                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst28                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst14                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst14                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst24                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst24                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst6                                            ; |bus_ula|bus_decodificador_7seg:inst8|inst6                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst23                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst23                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst30                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst30                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst5                                            ; |bus_ula|bus_decodificador_7seg:inst8|inst5                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst15                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst15                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst4                                            ; |bus_ula|bus_decodificador_7seg:inst8|inst4                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst13                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst13                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst12                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst12                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst16                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst16                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst37                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst37                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst32                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst32                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst17                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst17                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst18                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst18                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst25                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst25                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst27                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst27                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst19                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst19                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst21                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst21                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst9                                            ; |bus_ula|bus_decodificador_7seg:inst8|inst9                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst20                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst20                                           ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst8                                            ; |bus_ula|bus_decodificador_7seg:inst8|inst8                                            ; out0             ;
+; |bus_ula|bus_decodificador_7seg:inst8|inst10                                           ; |bus_ula|bus_decodificador_7seg:inst8|inst10                                           ; out0             ;
+; |bus_ula|registrador_4bits:B|inst                                                      ; |bus_ula|registrador_4bits:B|inst                                                      ; regout           ;
+; |bus_ula|registrador_4bits:B|inst4                                                     ; |bus_ula|registrador_4bits:B|inst4                                                     ; out0             ;
+; |bus_ula|registrador_4bits:B|inst8                                                     ; |bus_ula|registrador_4bits:B|inst8                                                     ; out0             ;
+; |bus_ula|registrador_4bits:B|inst1                                                     ; |bus_ula|registrador_4bits:B|inst1                                                     ; regout           ;
+; |bus_ula|registrador_4bits:B|inst5                                                     ; |bus_ula|registrador_4bits:B|inst5                                                     ; out0             ;
+; |bus_ula|registrador_4bits:B|inst27                                                    ; |bus_ula|registrador_4bits:B|inst27                                                    ; out0             ;
+; |bus_ula|registrador_4bits:B|inst26                                                    ; |bus_ula|registrador_4bits:B|inst26                                                    ; out0             ;
+; |bus_ula|registrador_4bits:B|inst2                                                     ; |bus_ula|registrador_4bits:B|inst2                                                     ; regout           ;
+; |bus_ula|registrador_4bits:B|inst6                                                     ; |bus_ula|registrador_4bits:B|inst6                                                     ; out0             ;
+; |bus_ula|registrador_4bits:B|inst11                                                    ; |bus_ula|registrador_4bits:B|inst11                                                    ; out0             ;
+; |bus_ula|registrador_4bits:B|inst10                                                    ; |bus_ula|registrador_4bits:B|inst10                                                    ; out0             ;
+; |bus_ula|registrador_4bits:B|inst3                                                     ; |bus_ula|registrador_4bits:B|inst3                                                     ; regout           ;
+; |bus_ula|registrador_4bits:B|inst7                                                     ; |bus_ula|registrador_4bits:B|inst7                                                     ; out0             ;
+; |bus_ula|registrador_4bits:B|inst29                                                    ; |bus_ula|registrador_4bits:B|inst29                                                    ; out0             ;
+; |bus_ula|registrador_4bits:B|inst28                                                    ; |bus_ula|registrador_4bits:B|inst28                                                    ; out0             ;
+; |bus_ula|registrador_4bits:A|inst                                                      ; |bus_ula|registrador_4bits:A|inst                                                      ; regout           ;
+; |bus_ula|registrador_4bits:A|inst4                                                     ; |bus_ula|registrador_4bits:A|inst4                                                     ; out0             ;
+; |bus_ula|registrador_4bits:A|inst8                                                     ; |bus_ula|registrador_4bits:A|inst8                                                     ; out0             ;
+; |bus_ula|registrador_4bits:A|inst1                                                     ; |bus_ula|registrador_4bits:A|inst1                                                     ; regout           ;
+; |bus_ula|registrador_4bits:A|inst5                                                     ; |bus_ula|registrador_4bits:A|inst5                                                     ; out0             ;
+; |bus_ula|registrador_4bits:A|inst27                                                    ; |bus_ula|registrador_4bits:A|inst27                                                    ; out0             ;
+; |bus_ula|registrador_4bits:A|inst26                                                    ; |bus_ula|registrador_4bits:A|inst26                                                    ; out0             ;
+; |bus_ula|registrador_4bits:A|inst2                                                     ; |bus_ula|registrador_4bits:A|inst2                                                     ; regout           ;
+; |bus_ula|registrador_4bits:A|inst6                                                     ; |bus_ula|registrador_4bits:A|inst6                                                     ; out0             ;
+; |bus_ula|registrador_4bits:A|inst10                                                    ; |bus_ula|registrador_4bits:A|inst10                                                    ; out0             ;
+; |bus_ula|registrador_4bits:A|inst3                                                     ; |bus_ula|registrador_4bits:A|inst3                                                     ; regout           ;
+; |bus_ula|registrador_4bits:A|inst7                                                     ; |bus_ula|registrador_4bits:A|inst7                                                     ; out0             ;
+; |bus_ula|registrador_4bits:A|inst29                                                    ; |bus_ula|registrador_4bits:A|inst29                                                    ; out0             ;
+; |bus_ula|registrador_4bits:A|inst28                                                    ; |bus_ula|registrador_4bits:A|inst28                                                    ; out0             ;
+; |bus_ula|bus_tristate:inst10|inst                                                      ; |bus_ula|bus_tristate:inst10|inst                                                      ; out              ;
+; |bus_ula|bus_tristate:inst10|inst1                                                     ; |bus_ula|bus_tristate:inst10|inst1                                                     ; out              ;
+; |bus_ula|bus_tristate:inst10|inst3                                                     ; |bus_ula|bus_tristate:inst10|inst3                                                     ; out              ;
+; |bus_ula|registrador_4bits:FL|inst                                                     ; |bus_ula|registrador_4bits:FL|inst                                                     ; regout           ;
+; |bus_ula|registrador_4bits:FL|inst4                                                    ; |bus_ula|registrador_4bits:FL|inst4                                                    ; out0             ;
+; |bus_ula|registrador_4bits:FL|inst9                                                    ; |bus_ula|registrador_4bits:FL|inst9                                                    ; out0             ;
+; |bus_ula|registrador_4bits:FL|inst8                                                    ; |bus_ula|registrador_4bits:FL|inst8                                                    ; out0             ;
+; |bus_ula|registrador_4bits:FL|inst1                                                    ; |bus_ula|registrador_4bits:FL|inst1                                                    ; regout           ;
+; |bus_ula|registrador_4bits:FL|inst5                                                    ; |bus_ula|registrador_4bits:FL|inst5                                                    ; out0             ;
+; |bus_ula|registrador_4bits:FL|inst27                                                   ; |bus_ula|registrador_4bits:FL|inst27                                                   ; out0             ;
+; |bus_ula|registrador_4bits:FL|inst26                                                   ; |bus_ula|registrador_4bits:FL|inst26                                                   ; out0             ;
+; |bus_ula|registrador_4bits:FL|inst2                                                    ; |bus_ula|registrador_4bits:FL|inst2                                                    ; regout           ;
+; |bus_ula|registrador_4bits:FL|inst6                                                    ; |bus_ula|registrador_4bits:FL|inst6                                                    ; out0             ;
+; |bus_ula|registrador_4bits:FL|inst11                                                   ; |bus_ula|registrador_4bits:FL|inst11                                                   ; out0             ;
+; |bus_ula|registrador_4bits:FL|inst10                                                   ; |bus_ula|registrador_4bits:FL|inst10                                                   ; out0             ;
+; |bus_ula|registrador_4bits:FL|inst3                                                    ; |bus_ula|registrador_4bits:FL|inst3                                                    ; regout           ;
+; |bus_ula|registrador_4bits:FL|inst7                                                    ; |bus_ula|registrador_4bits:FL|inst7                                                    ; out0             ;
+; |bus_ula|registrador_4bits:FL|inst29                                                   ; |bus_ula|registrador_4bits:FL|inst29                                                   ; out0             ;
+; |bus_ula|registrador_4bits:FL|inst28                                                   ; |bus_ula|registrador_4bits:FL|inst28                                                   ; out0             ;
+; |bus_ula|ula:inst|zera:inst4|inst3                                                     ; |bus_ula|ula:inst|zera:inst4|inst3                                                     ; out0             ;
+; |bus_ula|ula:inst|zera:inst4|inst2                                                     ; |bus_ula|ula:inst|zera:inst4|inst2                                                     ; out0             ;
+; |bus_ula|ula:inst|zera:inst4|inst1                                                     ; |bus_ula|ula:inst|zera:inst4|inst1                                                     ; out0             ;
+; |bus_ula|ula:inst|zera:inst4|inst                                                      ; |bus_ula|ula:inst|zera:inst4|inst                                                      ; out0             ;
+; |bus_ula|ula:inst|Complementa:inst1|inst3                                              ; |bus_ula|ula:inst|Complementa:inst1|inst3                                              ; out0             ;
+; |bus_ula|ula:inst|Complementa:inst1|inst2                                              ; |bus_ula|ula:inst|Complementa:inst1|inst2                                              ; out0             ;
+; |bus_ula|ula:inst|Complementa:inst1|inst1                                              ; |bus_ula|ula:inst|Complementa:inst1|inst1                                              ; out0             ;
+; |bus_ula|ula:inst|Complementa:inst1|inst                                               ; |bus_ula|ula:inst|Complementa:inst1|inst                                               ; out0             ;
+; |bus_ula|ula:inst|decodificador_ULA:inst2|inst                                         ; |bus_ula|ula:inst|decodificador_ULA:inst2|inst                                         ; out0             ;
+; |bus_ula|ula:inst|decodificador_ULA:inst2|inst7                                        ; |bus_ula|ula:inst|decodificador_ULA:inst2|inst7                                        ; out0             ;
+; |bus_ula|ula:inst|decodificador_ULA:inst2|inst2                                        ; |bus_ula|ula:inst|decodificador_ULA:inst2|inst2                                        ; out0             ;
+; |bus_ula|ula:inst|decodificador_ULA:inst2|inst1                                        ; |bus_ula|ula:inst|decodificador_ULA:inst2|inst1                                        ; out0             ;
+; |bus_ula|ula:inst|decodificador_ULA:inst2|inst3                                        ; |bus_ula|ula:inst|decodificador_ULA:inst2|inst3                                        ; out0             ;
+; |bus_ula|ula:inst|decodificador_ULA:inst2|inst5                                        ; |bus_ula|ula:inst|decodificador_ULA:inst2|inst5                                        ; out0             ;
+; |bus_ula|ula:inst|somador_4_bits:inst3|inst5                                           ; |bus_ula|ula:inst|somador_4_bits:inst3|inst5                                           ; out0             ;
+; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst3|meio_somador:inst|inst   ; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst3|meio_somador:inst|inst   ; out0             ;
+; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst3|meio_somador:inst1|inst1 ; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst3|meio_somador:inst1|inst1 ; out0             ;
+; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst2|meio_somador:inst|inst   ; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst2|meio_somador:inst|inst   ; out0             ;
+; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst1|meio_somador:inst|inst   ; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst1|meio_somador:inst|inst   ; out0             ;
+; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst|meio_somador:inst|inst    ; |bus_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst|meio_somador:inst|inst    ; out0             ;
+; |bus_ula|registrador_4bits:AC|inst                                                     ; |bus_ula|registrador_4bits:AC|inst                                                     ; regout           ;
+; |bus_ula|registrador_4bits:AC|inst4                                                    ; |bus_ula|registrador_4bits:AC|inst4                                                    ; out0             ;
+; |bus_ula|registrador_4bits:AC|inst9                                                    ; |bus_ula|registrador_4bits:AC|inst9                                                    ; out0             ;
+; |bus_ula|registrador_4bits:AC|inst8                                                    ; |bus_ula|registrador_4bits:AC|inst8                                                    ; out0             ;
+; |bus_ula|registrador_4bits:AC|inst1                                                    ; |bus_ula|registrador_4bits:AC|inst1                                                    ; regout           ;
+; |bus_ula|registrador_4bits:AC|inst5                                                    ; |bus_ula|registrador_4bits:AC|inst5                                                    ; out0             ;
+; |bus_ula|registrador_4bits:AC|inst27                                                   ; |bus_ula|registrador_4bits:AC|inst27                                                   ; out0             ;
+; |bus_ula|registrador_4bits:AC|inst26                                                   ; |bus_ula|registrador_4bits:AC|inst26                                                   ; out0             ;
+; |bus_ula|registrador_4bits:AC|inst2                                                    ; |bus_ula|registrador_4bits:AC|inst2                                                    ; regout           ;
+; |bus_ula|registrador_4bits:AC|inst6                                                    ; |bus_ula|registrador_4bits:AC|inst6                                                    ; out0             ;
+; |bus_ula|registrador_4bits:AC|inst10                                                   ; |bus_ula|registrador_4bits:AC|inst10                                                   ; out0             ;
+; |bus_ula|registrador_4bits:AC|inst3                                                    ; |bus_ula|registrador_4bits:AC|inst3                                                    ; regout           ;
+; |bus_ula|registrador_4bits:AC|inst7                                                    ; |bus_ula|registrador_4bits:AC|inst7                                                    ; out0             ;
+; |bus_ula|registrador_4bits:AC|inst29                                                   ; |bus_ula|registrador_4bits:AC|inst29                                                   ; out0             ;
+; |bus_ula|registrador_4bits:AC|inst28                                                   ; |bus_ula|registrador_4bits:AC|inst28                                                   ; out0             ;
++----------------------------------------------------------------------------------------+----------------------------------------------------------------------------------------+------------------+
+
+
++---------------------+
+; Simulator INI Usage ;
++--------+------------+
+; Option ; Usage      ;
++--------+------------+
+
+
++--------------------+
+; Simulator Messages ;
++--------------------+
+Info: *******************************************************************
+Info: Running Quartus II 64-Bit Simulator
+    Info: Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+    Info: Processing started: Fri May 03 22:11:23 2024
+Info: Command: quartus_sim --simulation_results_format=VWF bus_ula -c bus_ula
+Info (324025): Using vector source file "C:/Users/User/Documents/EA773_PROJS/proj4/ula_estendida/Waveform.vwf"
+Info (310003): Option to preserve fewer signal transitions to reduce memory requirements is enabled
+    Info (310004): Simulation has been partitioned into sub-simulations according to the maximum transition count determined by the engine. Transitions from memory will be flushed out to disk at the end of each sub-simulation to reduce memory requirements.
+Info (310002): Simulation partitioned into 1 sub-simulations
+Info (328053): Simulation coverage is       7.89 %
+Info (328052): Number of transitions in simulation is 141
+Info (324045): Vector file bus_ula.sim.vwf is saved in VWF text format. You can compress it into CVWF format in order to reduce file size. For more details please refer to the Quartus II Help.
+Info: Quartus II 64-Bit Simulator was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 4443 megabytes
+    Info: Processing ended: Fri May 03 22:11:24 2024
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:00
+
+

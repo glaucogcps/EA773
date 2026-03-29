@@ -1,0 +1,11 @@
+|clear
+Jcl[0] <= inst2[0].DB_MAX_OUTPUT_PORT_TYPE
+Jcl[1] <= inst2[1].DB_MAX_OUTPUT_PORT_TYPE
+Jcl[2] <= inst2[2].DB_MAX_OUTPUT_PORT_TYPE
+Jcl[3] <= inst2[3].DB_MAX_OUTPUT_PORT_TYPE
+Kcl[0] <= <VCC>
+Kcl[1] <= <VCC>
+Kcl[2] <= <VCC>
+Kcl[3] <= <VCC>
+
+

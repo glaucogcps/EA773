@@ -1,0 +1,13 @@
+vendor_name = ModelSim
+source_file = 1, C:/Users/User/Documents/EA773_PROJS/proj3/clear/clear.bdf
+source_file = 1, C:/Users/User/Documents/EA773_PROJS/proj3/clear/Waveform.vwf
+source_file = 1, C:/Users/User/Documents/EA773_PROJS/proj3/clear/db/clear.cbx.xml
+design_name = clear
+instance = comp, \Jcl[3]~I , Jcl[3], clear, 1
+instance = comp, \Jcl[2]~I , Jcl[2], clear, 1
+instance = comp, \Jcl[1]~I , Jcl[1], clear, 1
+instance = comp, \Jcl[0]~I , Jcl[0], clear, 1
+instance = comp, \Kcl[3]~I , Kcl[3], clear, 1
+instance = comp, \Kcl[2]~I , Kcl[2], clear, 1
+instance = comp, \Kcl[1]~I , Kcl[1], clear, 1
+instance = comp, \Kcl[0]~I , Kcl[0], clear, 1

@@ -1,0 +1,5 @@
+set tool_name "ModelSim-Altera (Verilog)"
+set corner_file_list {
+	{{"Slow Model"} {decodificador_ULA.vo decodificador_ULA_v.sdo}}
+	{{"Fast Model"} {decodificador_ULA_fast.vo decodificador_ULA_v_fast.sdo}}
+}

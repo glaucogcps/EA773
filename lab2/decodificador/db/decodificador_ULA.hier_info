@@ -1,0 +1,21 @@
+|decodificador_ULA
+cmpx <= f[3].DB_MAX_OUTPUT_PORT_TYPE
+f[0] => inst1.IN0
+f[0] => inst11.IN0
+f[1] => inst.IN1
+f[1] => inst9.IN0
+f[1] => inst5.IN1
+f[2] => inst.IN0
+f[2] => inst2.IN0
+f[2] => inst1.IN1
+f[2] => inst3.IN0
+f[2] => inst10.IN0
+f[3] => cmpx.DATAIN
+f[3] => inst6.IN0
+f[3] => inst4.IN1
+zry <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+cmpy <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+cci <= inst8.DB_MAX_OUTPUT_PORT_TYPE
+ci => inst5.IN2
+
+

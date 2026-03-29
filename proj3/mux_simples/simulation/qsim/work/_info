@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\User\Documents\EA773_PROJS\proj3\mux_simples\simulation\qsim
+vmux_simples
+Z1 !s100 kceaIJdg0DA6_jOf:N?I^0
+Z2 IG_3`4BziK_X3mUa`9=>g71
+Z3 VEU^a]Df;?QfjC_2]UcSG;0
+Z4 dC:\Users\User\Documents\EA773_PROJS\proj3\mux_simples\simulation\qsim
+Z5 w1714265767
+Z6 8mux_simples.vo
+Z7 Fmux_simples.vo
+L0 31
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -work|work|mux_simples.vo|
+Z10 o-work work -O0
+!i10b 1
+!s85 0
+Z11 !s108 1714265768.712000
+Z12 !s107 mux_simples.vo|
+!s101 -O0
+vmux_simples_vlg_check_tst
+!i10b 1
+Z13 !s100 gjz^=M19SBGHcV^dl[_[W1
+Z14 IVnZb^IQbQBN1=_bO2e:z<0
+Z15 V:T7MlnNnThHaWm94A57hQ0
+R4
+Z16 w1714265766
+Z17 8mux_simples.vt
+Z18 Fmux_simples.vt
+L0 67
+R8
+r1
+!s85 0
+31
+Z19 !s108 1714265768.955000
+Z20 !s107 mux_simples.vt|
+Z21 !s90 -work|work|mux_simples.vt|
+!s101 -O0
+R10
+vmux_simples_vlg_sample_tst
+!i10b 1
+Z22 !s100 0a83FjNI1>;68ZlIZ1X=M1
+Z23 ILI:]85S>@]^Q7MFh13HC[0
+Z24 VoQhiJ<I2j:WE6`hLkQ`NB2
+R4
+R16
+R17
+R18
+L0 29
+R8
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R10
+vmux_simples_vlg_vec_tst
+!i10b 1
+Z25 !s100 N`zh;4_WB<3ZgZCCcloMj1
+Z26 I09[QeQ5P?dBk<IV7;;<D92
+Z27 V;<6gz39SaF=2jJ:;m=SH[1
+R4
+R16
+R17
+R18
+Z28 L0 162
+R8
+r1
+!s85 0
+31
+R19
+R20
+R21
+!s101 -O0
+R10

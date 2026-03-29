@@ -1,0 +1,16 @@
+vendor_name = ModelSim
+source_file = 1, C:/Users/User/Documents/EA773_PROJS/lab1/mux/MUX.bdf
+source_file = 1, C:/Users/User/Documents/EA773_PROJS/lab1/mux/Waveform.vwf
+source_file = 1, C:/Users/User/Documents/EA773_PROJS/lab1/mux/db/MUX.cbx.xml
+design_name = MUX
+instance = comp, \SW[4]~I , SW[4], MUX, 1
+instance = comp, \SW[0]~I , SW[0], MUX, 1
+instance = comp, \SW[1]~I , SW[1], MUX, 1
+instance = comp, \SW[6]~I , SW[6], MUX, 1
+instance = comp, \inst6~1 , inst6~1, MUX, 1
+instance = comp, \SW[5]~I , SW[5], MUX, 1
+instance = comp, \SW[3]~I , SW[3], MUX, 1
+instance = comp, \SW[2]~I , SW[2], MUX, 1
+instance = comp, \inst6~0 , inst6~0, MUX, 1
+instance = comp, \inst6~2 , inst6~2, MUX, 1
+instance = comp, \LEDR[0]~I , LEDR[0], MUX, 1

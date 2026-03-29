@@ -1,0 +1,720 @@
+TimeQuest Timing Analyzer report for memprog
+Fri May 31 16:29:52 2024
+Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. TimeQuest Timing Analyzer Summary
+  3. Parallel Compilation
+  4. Clocks
+  5. Slow Model Fmax Summary
+  6. Slow Model Setup Summary
+  7. Slow Model Hold Summary
+  8. Slow Model Recovery Summary
+  9. Slow Model Removal Summary
+ 10. Slow Model Minimum Pulse Width Summary
+ 11. Propagation Delay
+ 12. Minimum Propagation Delay
+ 13. Fast Model Setup Summary
+ 14. Fast Model Hold Summary
+ 15. Fast Model Recovery Summary
+ 16. Fast Model Removal Summary
+ 17. Fast Model Minimum Pulse Width Summary
+ 18. Propagation Delay
+ 19. Minimum Propagation Delay
+ 20. Multicorner Timing Analysis Summary
+ 21. Progagation Delay
+ 22. Minimum Progagation Delay
+ 23. Clock Transfers
+ 24. Report TCCS
+ 25. Report RSKM
+ 26. Unconstrained Paths
+ 27. TimeQuest Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++----------------------------------------------------------------------------------------+
+; TimeQuest Timing Analyzer Summary                                                      ;
++--------------------+-------------------------------------------------------------------+
+; Quartus II Version ; Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition ;
+; Revision Name      ; memprog                                                           ;
+; Device Family      ; Cyclone II                                                        ;
+; Device Name        ; EP2C20F484C7                                                      ;
+; Timing Models      ; Final                                                             ;
+; Delay Model        ; Combined                                                          ;
+; Rise/Fall Delays   ; Unavailable                                                       ;
++--------------------+-------------------------------------------------------------------+
+
+
+Parallel compilation was disabled, but you have multiple processors available. Enable parallel compilation to reduce compilation time.
++-------------------------------------+
+; Parallel Compilation                ;
++----------------------------+--------+
+; Processors                 ; Number ;
++----------------------------+--------+
+; Number detected on machine ; 4      ;
+; Maximum allowed            ; 1      ;
++----------------------------+--------+
+
+
+----------
+; Clocks ;
+----------
+No clocks to report.
+
+
+---------------------------
+; Slow Model Fmax Summary ;
+---------------------------
+No paths to report.
+
+
+----------------------------
+; Slow Model Setup Summary ;
+----------------------------
+No paths to report.
+
+
+---------------------------
+; Slow Model Hold Summary ;
+---------------------------
+No paths to report.
+
+
+-------------------------------
+; Slow Model Recovery Summary ;
+-------------------------------
+No paths to report.
+
+
+------------------------------
+; Slow Model Removal Summary ;
+------------------------------
+No paths to report.
+
+
+------------------------------------------
+; Slow Model Minimum Pulse Width Summary ;
+------------------------------------------
+No paths to report.
+
+
++--------------------------------------------------------------+
+; Propagation Delay                                            ;
++------------+-------------+--------+--------+--------+--------+
+; Input Port ; Output Port ; RR     ; RF     ; FR     ; FF     ;
++------------+-------------+--------+--------+--------+--------+
+; ENABLE     ; drom[0]     ; 9.849  ; 22.034 ; 22.034 ; 9.849  ;
+; ENABLE     ; drom[1]     ; 9.541  ; 22.493 ; 22.493 ; 9.541  ;
+; ENABLE     ; drom[2]     ; 9.603  ; 22.930 ; 22.930 ; 9.603  ;
+; ENABLE     ; drom[3]     ; 9.573  ; 22.234 ; 22.234 ; 9.573  ;
+; ENABLE     ; drom[4]     ; 9.573  ; 21.891 ; 21.891 ; 9.573  ;
+; ENABLE     ; drom[5]     ; 9.567  ; 12.258 ; 12.258 ; 9.567  ;
+; ENABLE     ; drom[6]     ; 9.583  ; 22.628 ; 22.628 ; 9.583  ;
+; ENABLE     ; drom[7]     ; 9.581  ; 22.652 ; 22.652 ; 9.581  ;
+; SELBLCK[0] ; drom[0]     ; 20.855 ; 20.560 ; 20.560 ; 20.855 ;
+; SELBLCK[0] ; drom[1]     ; 20.536 ; 21.019 ; 21.019 ; 20.536 ;
+; SELBLCK[0] ; drom[2]     ; 21.066 ; 19.962 ; 19.962 ; 21.066 ;
+; SELBLCK[0] ; drom[3]     ; 20.257 ; 19.451 ; 19.451 ; 20.257 ;
+; SELBLCK[0] ; drom[4]     ; 19.767 ; 19.108 ; 19.108 ; 19.767 ;
+; SELBLCK[0] ; drom[5]     ; 14.809 ; 14.809 ; 14.809 ; 14.809 ;
+; SELBLCK[0] ; drom[6]     ; 21.610 ; 21.076 ; 21.076 ; 21.610 ;
+; SELBLCK[0] ; drom[7]     ; 20.788 ; 21.100 ; 21.100 ; 20.788 ;
+; SELBLCK[1] ; drom[0]     ; 21.656 ; 21.523 ; 21.523 ; 21.656 ;
+; SELBLCK[1] ; drom[1]     ; 22.115 ; 21.399 ; 21.399 ; 22.115 ;
+; SELBLCK[1] ; drom[2]     ; 20.484 ; 22.547 ; 22.547 ; 20.484 ;
+; SELBLCK[1] ; drom[3]     ; 21.509 ; 21.851 ; 21.851 ; 21.509 ;
+; SELBLCK[1] ; drom[4]     ; 21.166 ; 21.508 ; 21.508 ; 21.166 ;
+; SELBLCK[1] ; drom[5]     ; 13.780 ; 13.780 ; 13.780 ; 13.780 ;
+; SELBLCK[1] ; drom[6]     ; 22.172 ; 22.245 ; 22.245 ; 22.172 ;
+; SELBLCK[1] ; drom[7]     ; 22.196 ; 22.269 ; 22.269 ; 22.196 ;
+; endrom[0]  ; drom[0]     ; 19.534 ; 20.251 ; 20.251 ; 19.534 ;
+; endrom[0]  ; drom[1]     ; 20.520 ; 20.047 ; 20.047 ; 20.520 ;
+; endrom[0]  ; drom[2]     ; 20.558 ; 20.195 ; 20.195 ; 20.558 ;
+; endrom[0]  ; drom[3]     ; 20.845 ; 20.845 ; 20.845 ; 20.845 ;
+; endrom[0]  ; drom[4]     ; 20.502 ; 20.502 ; 20.502 ; 20.502 ;
+; endrom[0]  ; drom[5]     ; 14.289 ; 14.289 ; 14.289 ; 14.289 ;
+; endrom[0]  ; drom[6]     ; 20.531 ; 20.705 ; 20.705 ; 20.531 ;
+; endrom[0]  ; drom[7]     ; 20.791 ; 20.791 ; 20.791 ; 20.791 ;
+; endrom[1]  ; drom[0]     ; 20.044 ; 19.626 ; 19.626 ; 20.044 ;
+; endrom[1]  ; drom[1]     ; 20.416 ; 20.085 ; 20.085 ; 20.416 ;
+; endrom[1]  ; drom[2]     ; 20.422 ; 19.678 ; 19.678 ; 20.422 ;
+; endrom[1]  ; drom[3]     ; 19.810 ; 19.673 ; 19.673 ; 19.810 ;
+; endrom[1]  ; drom[4]     ; 19.467 ; 19.441 ; 19.441 ; 19.467 ;
+; endrom[1]  ; drom[5]     ; 14.495 ; 14.495 ; 14.495 ; 14.495 ;
+; endrom[1]  ; drom[6]     ; 20.729 ; 21.284 ; 21.284 ; 20.729 ;
+; endrom[1]  ; drom[7]     ; 20.367 ; 20.166 ; 20.166 ; 20.367 ;
+; endrom[2]  ; drom[0]     ; 19.548 ; 19.811 ; 19.811 ; 19.548 ;
+; endrom[2]  ; drom[1]     ; 19.358 ; 19.934 ; 19.934 ; 19.358 ;
+; endrom[2]  ; drom[2]     ; 19.933 ; 20.025 ; 20.025 ; 19.933 ;
+; endrom[2]  ; drom[3]     ; 20.127 ; 20.127 ; 20.127 ; 20.127 ;
+; endrom[2]  ; drom[4]     ; 19.784 ; 19.784 ; 19.784 ; 19.784 ;
+; endrom[2]  ; drom[5]     ; 13.387 ; 12.952 ; 12.952 ; 13.387 ;
+; endrom[2]  ; drom[6]     ; 20.002 ; 20.123 ; 20.123 ; 20.002 ;
+; endrom[2]  ; drom[7]     ; 20.073 ; 20.073 ; 20.073 ; 20.073 ;
+; endrom[3]  ; drom[0]     ; 20.564 ; 20.149 ; 20.149 ; 20.564 ;
+; endrom[3]  ; drom[1]     ; 20.245 ; 19.896 ; 19.896 ; 20.245 ;
+; endrom[3]  ; drom[2]     ; 20.778 ; 19.896 ; 19.896 ; 20.778 ;
+; endrom[3]  ; drom[3]     ; 20.101 ; 20.101 ; 20.101 ; 20.101 ;
+; endrom[3]  ; drom[4]     ; 19.758 ; 19.758 ; 19.758 ; 19.758 ;
+; endrom[3]  ; drom[5]     ; 13.986 ; 13.986 ; 13.986 ; 13.986 ;
+; endrom[3]  ; drom[6]     ; 20.476 ; 21.020 ; 21.020 ; 20.476 ;
+; endrom[3]  ; drom[7]     ; 20.500 ; 20.047 ; 20.047 ; 20.500 ;
+; endrom[4]  ; drom[0]     ; 20.939 ; 19.081 ; 19.081 ; 20.939 ;
+; endrom[4]  ; drom[1]     ; 21.398 ; 20.276 ; 20.276 ; 21.398 ;
+; endrom[4]  ; drom[2]     ; 20.626 ; 19.544 ; 19.544 ; 20.626 ;
+; endrom[4]  ; drom[3]     ; 19.830 ; 19.685 ; 19.685 ; 19.830 ;
+; endrom[4]  ; drom[4]     ; 19.487 ; 19.342 ; 19.342 ; 19.487 ;
+; endrom[4]  ; drom[5]     ; 14.211 ; 14.493 ; 14.493 ; 14.211 ;
+; endrom[4]  ; drom[6]     ; 21.455 ; 19.676 ; 19.676 ; 21.455 ;
+; endrom[4]  ; drom[7]     ; 21.479 ; 19.631 ; 19.631 ; 21.479 ;
+; endrom[5]  ; drom[0]     ; 20.471 ; 20.177 ; 20.177 ; 20.471 ;
+; endrom[5]  ; drom[1]     ; 20.930 ; 20.183 ; 20.183 ; 20.930 ;
+; endrom[5]  ; drom[2]     ; 20.848 ; 21.201 ; 21.201 ; 20.848 ;
+; endrom[5]  ; drom[3]     ; 20.065 ; 19.516 ; 19.516 ; 20.065 ;
+; endrom[5]  ; drom[4]     ; 19.590 ; 19.173 ; 19.173 ; 19.590 ;
+; endrom[5]  ; drom[5]     ; 13.720 ; 14.025 ; 14.025 ; 13.720 ;
+; endrom[5]  ; drom[6]     ; 21.433 ; 20.899 ; 20.899 ; 21.433 ;
+; endrom[5]  ; drom[7]     ; 21.011 ; 20.923 ; 20.923 ; 21.011 ;
++------------+-------------+--------+--------+--------+--------+
+
+
++--------------------------------------------------------------+
+; Minimum Propagation Delay                                    ;
++------------+-------------+--------+--------+--------+--------+
+; Input Port ; Output Port ; RR     ; RF     ; FR     ; FF     ;
++------------+-------------+--------+--------+--------+--------+
+; ENABLE     ; drom[0]     ; 9.849  ; 9.849  ; 9.849  ; 9.849  ;
+; ENABLE     ; drom[1]     ; 9.541  ; 9.541  ; 9.541  ; 9.541  ;
+; ENABLE     ; drom[2]     ; 9.603  ; 9.603  ; 9.603  ; 9.603  ;
+; ENABLE     ; drom[3]     ; 9.573  ; 9.573  ; 9.573  ; 9.573  ;
+; ENABLE     ; drom[4]     ; 9.573  ; 9.573  ; 9.573  ; 9.573  ;
+; ENABLE     ; drom[5]     ; 9.567  ; 9.567  ; 9.567  ; 9.567  ;
+; ENABLE     ; drom[6]     ; 9.583  ; 9.583  ; 9.583  ; 9.583  ;
+; ENABLE     ; drom[7]     ; 9.581  ; 9.581  ; 9.581  ; 9.581  ;
+; SELBLCK[0] ; drom[0]     ; 14.314 ; 14.611 ; 14.611 ; 14.314 ;
+; SELBLCK[0] ; drom[1]     ; 15.332 ; 14.291 ; 14.291 ; 15.332 ;
+; SELBLCK[0] ; drom[2]     ; 14.830 ; 12.760 ; 12.760 ; 14.830 ;
+; SELBLCK[0] ; drom[3]     ; 13.070 ; 13.064 ; 13.064 ; 13.070 ;
+; SELBLCK[0] ; drom[4]     ; 14.325 ; 15.040 ; 15.040 ; 14.325 ;
+; SELBLCK[0] ; drom[5]     ; 13.447 ; 13.550 ; 13.550 ; 13.447 ;
+; SELBLCK[0] ; drom[6]     ; 15.373 ; 13.804 ; 13.804 ; 15.373 ;
+; SELBLCK[0] ; drom[7]     ; 15.435 ; 15.329 ; 15.329 ; 15.435 ;
+; SELBLCK[1] ; drom[0]     ; 14.322 ; 14.443 ; 14.443 ; 14.322 ;
+; SELBLCK[1] ; drom[1]     ; 14.268 ; 14.119 ; 14.119 ; 14.268 ;
+; SELBLCK[1] ; drom[2]     ; 14.530 ; 14.644 ; 14.644 ; 14.530 ;
+; SELBLCK[1] ; drom[3]     ; 15.278 ; 14.789 ; 14.789 ; 15.278 ;
+; SELBLCK[1] ; drom[4]     ; 15.324 ; 14.255 ; 14.255 ; 15.324 ;
+; SELBLCK[1] ; drom[5]     ; 12.950 ; 12.950 ; 12.950 ; 12.950 ;
+; SELBLCK[1] ; drom[6]     ; 13.728 ; 14.678 ; 14.678 ; 13.728 ;
+; SELBLCK[1] ; drom[7]     ; 15.102 ; 15.193 ; 15.193 ; 15.102 ;
+; endrom[0]  ; drom[0]     ; 13.817 ; 13.898 ; 13.898 ; 13.817 ;
+; endrom[0]  ; drom[1]     ; 14.848 ; 14.135 ; 14.135 ; 14.848 ;
+; endrom[0]  ; drom[2]     ; 15.256 ; 15.261 ; 15.261 ; 15.256 ;
+; endrom[0]  ; drom[3]     ; 14.782 ; 14.895 ; 14.895 ; 14.782 ;
+; endrom[0]  ; drom[4]     ; 15.003 ; 14.872 ; 14.872 ; 15.003 ;
+; endrom[0]  ; drom[5]     ; 12.221 ; 13.626 ; 13.626 ; 12.221 ;
+; endrom[0]  ; drom[6]     ; 15.131 ; 14.667 ; 14.667 ; 15.131 ;
+; endrom[0]  ; drom[7]     ; 15.155 ; 15.160 ; 15.160 ; 15.155 ;
+; endrom[1]  ; drom[0]     ; 12.937 ; 14.555 ; 14.555 ; 12.937 ;
+; endrom[1]  ; drom[1]     ; 13.665 ; 14.279 ; 14.279 ; 13.665 ;
+; endrom[1]  ; drom[2]     ; 14.452 ; 14.776 ; 14.776 ; 14.452 ;
+; endrom[1]  ; drom[3]     ; 14.619 ; 14.747 ; 14.747 ; 14.619 ;
+; endrom[1]  ; drom[4]     ; 14.276 ; 14.757 ; 14.757 ; 14.276 ;
+; endrom[1]  ; drom[5]     ; 12.293 ; 12.293 ; 12.293 ; 12.293 ;
+; endrom[1]  ; drom[6]     ; 14.486 ; 15.071 ; 15.071 ; 14.486 ;
+; endrom[1]  ; drom[7]     ; 14.565 ; 15.095 ; 15.095 ; 14.565 ;
+; endrom[2]  ; drom[0]     ; 13.914 ; 13.288 ; 13.288 ; 13.914 ;
+; endrom[2]  ; drom[1]     ; 14.151 ; 14.626 ; 14.626 ; 14.151 ;
+; endrom[2]  ; drom[2]     ; 13.495 ; 15.201 ; 15.201 ; 13.495 ;
+; endrom[2]  ; drom[3]     ; 14.464 ; 14.630 ; 14.630 ; 14.464 ;
+; endrom[2]  ; drom[4]     ; 14.183 ; 14.537 ; 14.537 ; 14.183 ;
+; endrom[2]  ; drom[5]     ; 12.025 ; 12.025 ; 12.025 ; 12.025 ;
+; endrom[2]  ; drom[6]     ; 14.606 ; 14.924 ; 14.924 ; 14.606 ;
+; endrom[2]  ; drom[7]     ; 15.449 ; 14.994 ; 14.994 ; 15.449 ;
+; endrom[3]  ; drom[0]     ; 12.675 ; 13.715 ; 13.715 ; 12.675 ;
+; endrom[3]  ; drom[1]     ; 14.290 ; 14.174 ; 14.174 ; 14.290 ;
+; endrom[3]  ; drom[2]     ; 14.255 ; 14.458 ; 14.458 ; 14.255 ;
+; endrom[3]  ; drom[3]     ; 14.249 ; 15.042 ; 15.042 ; 14.249 ;
+; endrom[3]  ; drom[4]     ; 14.079 ; 14.699 ; 14.699 ; 14.079 ;
+; endrom[3]  ; drom[5]     ; 13.137 ; 13.137 ; 13.137 ; 13.137 ;
+; endrom[3]  ; drom[6]     ; 13.646 ; 14.231 ; 14.231 ; 13.646 ;
+; endrom[3]  ; drom[7]     ; 14.368 ; 14.255 ; 14.255 ; 14.368 ;
+; endrom[4]  ; drom[0]     ; 14.569 ; 14.726 ; 14.726 ; 14.569 ;
+; endrom[4]  ; drom[1]     ; 14.901 ; 14.901 ; 14.901 ; 14.901 ;
+; endrom[4]  ; drom[2]     ; 15.056 ; 14.563 ; 14.563 ; 15.056 ;
+; endrom[4]  ; drom[3]     ; 13.716 ; 14.708 ; 14.708 ; 13.716 ;
+; endrom[4]  ; drom[4]     ; 15.122 ; 14.174 ; 14.174 ; 15.122 ;
+; endrom[4]  ; drom[5]     ; 13.246 ; 13.110 ; 13.110 ; 13.246 ;
+; endrom[4]  ; drom[6]     ; 15.310 ; 14.597 ; 14.597 ; 15.310 ;
+; endrom[4]  ; drom[7]     ; 15.334 ; 15.266 ; 15.266 ; 15.334 ;
+; endrom[5]  ; drom[0]     ; 14.810 ; 14.426 ; 14.426 ; 14.810 ;
+; endrom[5]  ; drom[1]     ; 15.287 ; 14.102 ; 14.102 ; 15.287 ;
+; endrom[5]  ; drom[2]     ; 14.719 ; 13.188 ; 13.188 ; 14.719 ;
+; endrom[5]  ; drom[3]     ; 15.643 ; 13.492 ; 13.492 ; 15.643 ;
+; endrom[5]  ; drom[4]     ; 14.649 ; 14.070 ; 14.070 ; 14.649 ;
+; endrom[5]  ; drom[5]     ; 13.720 ; 14.025 ; 14.025 ; 13.720 ;
+; endrom[5]  ; drom[6]     ; 15.528 ; 15.023 ; 15.023 ; 15.528 ;
+; endrom[5]  ; drom[7]     ; 15.450 ; 15.176 ; 15.176 ; 15.450 ;
++------------+-------------+--------+--------+--------+--------+
+
+
+----------------------------
+; Fast Model Setup Summary ;
+----------------------------
+No paths to report.
+
+
+---------------------------
+; Fast Model Hold Summary ;
+---------------------------
+No paths to report.
+
+
+-------------------------------
+; Fast Model Recovery Summary ;
+-------------------------------
+No paths to report.
+
+
+------------------------------
+; Fast Model Removal Summary ;
+------------------------------
+No paths to report.
+
+
+------------------------------------------
+; Fast Model Minimum Pulse Width Summary ;
+------------------------------------------
+No paths to report.
+
+
++------------------------------------------------------------+
+; Propagation Delay                                          ;
++------------+-------------+-------+--------+--------+-------+
+; Input Port ; Output Port ; RR    ; RF     ; FR     ; FF    ;
++------------+-------------+-------+--------+--------+-------+
+; ENABLE     ; drom[0]     ; 5.162 ; 9.807  ; 9.807  ; 5.162 ;
+; ENABLE     ; drom[1]     ; 4.988 ; 10.018 ; 10.018 ; 4.988 ;
+; ENABLE     ; drom[2]     ; 5.043 ; 10.100 ; 10.100 ; 5.043 ;
+; ENABLE     ; drom[3]     ; 5.013 ; 9.869  ; 9.869  ; 5.013 ;
+; ENABLE     ; drom[4]     ; 5.013 ; 9.734  ; 9.734  ; 5.013 ;
+; ENABLE     ; drom[5]     ; 5.011 ; 6.075  ; 6.075  ; 5.011 ;
+; ENABLE     ; drom[6]     ; 5.023 ; 10.049 ; 10.049 ; 5.023 ;
+; ENABLE     ; drom[7]     ; 5.028 ; 10.070 ; 10.070 ; 5.028 ;
+; SELBLCK[0] ; drom[0]     ; 9.334 ; 9.225  ; 9.225  ; 9.334 ;
+; SELBLCK[0] ; drom[1]     ; 9.258 ; 9.436  ; 9.436  ; 9.258 ;
+; SELBLCK[0] ; drom[2]     ; 9.406 ; 8.973  ; 8.973  ; 9.406 ;
+; SELBLCK[0] ; drom[3]     ; 9.112 ; 8.745  ; 8.745  ; 9.112 ;
+; SELBLCK[0] ; drom[4]     ; 8.916 ; 8.610  ; 8.610  ; 8.916 ;
+; SELBLCK[0] ; drom[5]     ; 7.032 ; 7.032  ; 7.032  ; 7.032 ;
+; SELBLCK[0] ; drom[6]     ; 9.626 ; 9.467  ; 9.467  ; 9.626 ;
+; SELBLCK[0] ; drom[7]     ; 9.323 ; 9.488  ; 9.488  ; 9.323 ;
+; SELBLCK[1] ; drom[0]     ; 9.597 ; 9.506  ; 9.506  ; 9.597 ;
+; SELBLCK[1] ; drom[1]     ; 9.808 ; 9.587  ; 9.587  ; 9.808 ;
+; SELBLCK[1] ; drom[2]     ; 9.200 ; 9.914  ; 9.914  ; 9.200 ;
+; SELBLCK[1] ; drom[3]     ; 9.478 ; 9.683  ; 9.683  ; 9.478 ;
+; SELBLCK[1] ; drom[4]     ; 9.343 ; 9.548  ; 9.548  ; 9.343 ;
+; SELBLCK[1] ; drom[5]     ; 6.572 ; 6.572  ; 6.572  ; 6.572 ;
+; SELBLCK[1] ; drom[6]     ; 9.839 ; 9.810  ; 9.810  ; 9.839 ;
+; SELBLCK[1] ; drom[7]     ; 9.860 ; 9.831  ; 9.831  ; 9.860 ;
+; endrom[0]  ; drom[0]     ; 8.851 ; 9.148  ; 9.148  ; 8.851 ;
+; endrom[0]  ; drom[1]     ; 9.338 ; 9.118  ; 9.118  ; 9.338 ;
+; endrom[0]  ; drom[2]     ; 9.259 ; 9.129  ; 9.129  ; 9.259 ;
+; endrom[0]  ; drom[3]     ; 9.304 ; 9.304  ; 9.304  ; 9.304 ;
+; endrom[0]  ; drom[4]     ; 9.169 ; 9.169  ; 9.169  ; 9.169 ;
+; endrom[0]  ; drom[5]     ; 6.847 ; 6.847  ; 6.847  ; 6.847 ;
+; endrom[0]  ; drom[6]     ; 9.291 ; 9.352  ; 9.352  ; 9.291 ;
+; endrom[0]  ; drom[7]     ; 9.292 ; 9.292  ; 9.292  ; 9.292 ;
+; endrom[1]  ; drom[0]     ; 9.044 ; 8.901  ; 8.901  ; 9.044 ;
+; endrom[1]  ; drom[1]     ; 9.247 ; 9.117  ; 9.117  ; 9.247 ;
+; endrom[1]  ; drom[2]     ; 9.165 ; 8.848  ; 8.848  ; 9.165 ;
+; endrom[1]  ; drom[3]     ; 8.911 ; 8.836  ; 8.836  ; 8.911 ;
+; endrom[1]  ; drom[4]     ; 8.776 ; 8.792  ; 8.792  ; 8.776 ;
+; endrom[1]  ; drom[5]     ; 6.902 ; 6.902  ; 6.902  ; 6.902 ;
+; endrom[1]  ; drom[6]     ; 9.268 ; 9.502  ; 9.502  ; 9.268 ;
+; endrom[1]  ; drom[7]     ; 9.245 ; 9.164  ; 9.164  ; 9.245 ;
+; endrom[2]  ; drom[0]     ; 8.855 ; 8.899  ; 8.899  ; 8.855 ;
+; endrom[2]  ; drom[1]     ; 8.841 ; 9.065  ; 9.065  ; 8.841 ;
+; endrom[2]  ; drom[2]     ; 8.977 ; 8.972  ; 8.972  ; 8.977 ;
+; endrom[2]  ; drom[3]     ; 9.006 ; 9.006  ; 9.006  ; 9.006 ;
+; endrom[2]  ; drom[4]     ; 8.871 ; 8.871  ; 8.871  ; 8.871 ;
+; endrom[2]  ; drom[5]     ; 6.489 ; 6.323  ; 6.323  ; 6.489 ;
+; endrom[2]  ; drom[6]     ; 9.059 ; 9.009  ; 9.009  ; 9.059 ;
+; endrom[2]  ; drom[7]     ; 8.994 ; 8.994  ; 8.994  ; 8.994 ;
+; endrom[3]  ; drom[0]     ; 9.172 ; 9.038  ; 9.038  ; 9.172 ;
+; endrom[3]  ; drom[1]     ; 9.096 ; 9.065  ; 9.065  ; 9.096 ;
+; endrom[3]  ; drom[2]     ; 9.245 ; 8.978  ; 8.978  ; 9.245 ;
+; endrom[3]  ; drom[3]     ; 8.987 ; 8.987  ; 8.987  ; 8.987 ;
+; endrom[3]  ; drom[4]     ; 8.852 ; 8.852  ; 8.852  ; 8.852 ;
+; endrom[3]  ; drom[5]     ; 6.666 ; 6.666  ; 6.666  ; 6.666 ;
+; endrom[3]  ; drom[6]     ; 9.141 ; 9.389  ; 9.389  ; 9.141 ;
+; endrom[3]  ; drom[7]     ; 9.162 ; 9.051  ; 9.051  ; 9.162 ;
+; endrom[4]  ; drom[0]     ; 9.391 ; 8.630  ; 8.630  ; 9.391 ;
+; endrom[4]  ; drom[1]     ; 9.602 ; 9.164  ; 9.164  ; 9.602 ;
+; endrom[4]  ; drom[2]     ; 9.227 ; 8.807  ; 8.807  ; 9.227 ;
+; endrom[4]  ; drom[3]     ; 8.924 ; 8.848  ; 8.848  ; 8.924 ;
+; endrom[4]  ; drom[4]     ; 8.776 ; 8.713  ; 8.713  ; 8.776 ;
+; endrom[4]  ; drom[5]     ; 6.808 ; 6.970  ; 6.970  ; 6.808 ;
+; endrom[4]  ; drom[6]     ; 9.633 ; 8.902  ; 8.902  ; 9.633 ;
+; endrom[4]  ; drom[7]     ; 9.654 ; 8.836  ; 8.836  ; 9.654 ;
+; endrom[5]  ; drom[0]     ; 9.182 ; 9.025  ; 9.025  ; 9.182 ;
+; endrom[5]  ; drom[1]     ; 9.393 ; 9.103  ; 9.103  ; 9.393 ;
+; endrom[5]  ; drom[2]     ; 9.274 ; 9.433  ; 9.433  ; 9.274 ;
+; endrom[5]  ; drom[3]     ; 9.016 ; 8.816  ; 8.816  ; 9.016 ;
+; endrom[5]  ; drom[4]     ; 8.810 ; 8.681  ; 8.681  ; 8.810 ;
+; endrom[5]  ; drom[5]     ; 6.620 ; 6.761  ; 6.761  ; 6.620 ;
+; endrom[5]  ; drom[6]     ; 9.520 ; 9.329  ; 9.329  ; 9.520 ;
+; endrom[5]  ; drom[7]     ; 9.445 ; 9.350  ; 9.350  ; 9.445 ;
++------------+-------------+-------+--------+--------+-------+
+
+
++----------------------------------------------------------+
+; Minimum Propagation Delay                                ;
++------------+-------------+-------+-------+-------+-------+
+; Input Port ; Output Port ; RR    ; RF    ; FR    ; FF    ;
++------------+-------------+-------+-------+-------+-------+
+; ENABLE     ; drom[0]     ; 5.162 ; 5.162 ; 5.162 ; 5.162 ;
+; ENABLE     ; drom[1]     ; 4.988 ; 4.988 ; 4.988 ; 4.988 ;
+; ENABLE     ; drom[2]     ; 5.043 ; 5.043 ; 5.043 ; 5.043 ;
+; ENABLE     ; drom[3]     ; 5.013 ; 5.013 ; 5.013 ; 5.013 ;
+; ENABLE     ; drom[4]     ; 5.013 ; 5.013 ; 5.013 ; 5.013 ;
+; ENABLE     ; drom[5]     ; 5.011 ; 5.011 ; 5.011 ; 5.011 ;
+; ENABLE     ; drom[6]     ; 5.023 ; 5.023 ; 5.023 ; 5.023 ;
+; ENABLE     ; drom[7]     ; 5.028 ; 5.028 ; 5.028 ; 5.028 ;
+; SELBLCK[0] ; drom[0]     ; 6.920 ; 7.009 ; 7.009 ; 6.920 ;
+; SELBLCK[0] ; drom[1]     ; 7.295 ; 6.934 ; 6.934 ; 7.295 ;
+; SELBLCK[0] ; drom[2]     ; 7.063 ; 6.292 ; 6.292 ; 7.063 ;
+; SELBLCK[0] ; drom[3]     ; 6.435 ; 6.401 ; 6.401 ; 6.435 ;
+; SELBLCK[0] ; drom[4]     ; 6.864 ; 7.152 ; 7.152 ; 6.864 ;
+; SELBLCK[0] ; drom[5]     ; 6.499 ; 6.606 ; 6.606 ; 6.499 ;
+; SELBLCK[0] ; drom[6]     ; 7.301 ; 6.725 ; 6.725 ; 7.301 ;
+; SELBLCK[0] ; drom[7]     ; 7.325 ; 7.264 ; 7.264 ; 7.325 ;
+; SELBLCK[1] ; drom[0]     ; 6.823 ; 6.874 ; 6.874 ; 6.823 ;
+; SELBLCK[1] ; drom[1]     ; 6.864 ; 6.800 ; 6.800 ; 6.864 ;
+; SELBLCK[1] ; drom[2]     ; 6.913 ; 6.967 ; 6.967 ; 6.913 ;
+; SELBLCK[1] ; drom[3]     ; 7.161 ; 7.015 ; 7.015 ; 7.161 ;
+; SELBLCK[1] ; drom[4]     ; 7.215 ; 6.807 ; 6.807 ; 7.215 ;
+; SELBLCK[1] ; drom[5]     ; 6.280 ; 6.280 ; 6.280 ; 6.280 ;
+; SELBLCK[1] ; drom[6]     ; 6.632 ; 6.986 ; 6.986 ; 6.632 ;
+; SELBLCK[1] ; drom[7]     ; 7.202 ; 7.199 ; 7.199 ; 7.202 ;
+; endrom[0]  ; drom[0]     ; 6.696 ; 6.735 ; 6.735 ; 6.696 ;
+; endrom[0]  ; drom[1]     ; 7.161 ; 6.862 ; 6.862 ; 7.161 ;
+; endrom[0]  ; drom[2]     ; 7.241 ; 7.241 ; 7.241 ; 7.241 ;
+; endrom[0]  ; drom[3]     ; 7.055 ; 7.121 ; 7.121 ; 7.055 ;
+; endrom[0]  ; drom[4]     ; 7.101 ; 7.101 ; 7.101 ; 7.101 ;
+; endrom[0]  ; drom[5]     ; 6.099 ; 6.608 ; 6.608 ; 6.099 ;
+; endrom[0]  ; drom[6]     ; 7.235 ; 7.053 ; 7.053 ; 7.235 ;
+; endrom[0]  ; drom[7]     ; 7.256 ; 7.226 ; 7.226 ; 7.256 ;
+; endrom[1]  ; drom[0]     ; 6.325 ; 6.909 ; 6.909 ; 6.325 ;
+; endrom[1]  ; drom[1]     ; 6.629 ; 6.837 ; 6.837 ; 6.629 ;
+; endrom[1]  ; drom[2]     ; 6.952 ; 7.054 ; 7.054 ; 6.952 ;
+; endrom[1]  ; drom[3]     ; 6.982 ; 6.982 ; 6.982 ; 6.982 ;
+; endrom[1]  ; drom[4]     ; 6.852 ; 7.059 ; 7.059 ; 6.852 ;
+; endrom[1]  ; drom[5]     ; 6.110 ; 6.110 ; 6.110 ; 6.110 ;
+; endrom[1]  ; drom[6]     ; 6.971 ; 7.151 ; 7.151 ; 6.971 ;
+; endrom[1]  ; drom[7]     ; 6.975 ; 7.172 ; 7.172 ; 6.975 ;
+; endrom[2]  ; drom[0]     ; 6.685 ; 6.462 ; 6.462 ; 6.685 ;
+; endrom[2]  ; drom[1]     ; 6.812 ; 6.967 ; 6.967 ; 6.812 ;
+; endrom[2]  ; drom[2]     ; 6.541 ; 7.195 ; 7.195 ; 6.541 ;
+; endrom[2]  ; drom[3]     ; 6.956 ; 6.956 ; 6.956 ; 6.956 ;
+; endrom[2]  ; drom[4]     ; 6.870 ; 6.985 ; 6.985 ; 6.870 ;
+; endrom[2]  ; drom[5]     ; 5.989 ; 5.989 ; 5.989 ; 5.989 ;
+; endrom[2]  ; drom[6]     ; 7.003 ; 7.079 ; 7.079 ; 7.003 ;
+; endrom[2]  ; drom[7]     ; 7.284 ; 7.122 ; 7.122 ; 7.284 ;
+; endrom[3]  ; drom[0]     ; 6.223 ; 6.586 ; 6.586 ; 6.223 ;
+; endrom[3]  ; drom[1]     ; 6.854 ; 6.797 ; 6.797 ; 6.854 ;
+; endrom[3]  ; drom[2]     ; 6.854 ; 6.856 ; 6.856 ; 6.854 ;
+; endrom[3]  ; drom[3]     ; 6.777 ; 7.130 ; 7.130 ; 6.777 ;
+; endrom[3]  ; drom[4]     ; 6.754 ; 6.995 ; 6.995 ; 6.754 ;
+; endrom[3]  ; drom[5]     ; 6.366 ; 6.366 ; 6.366 ; 6.366 ;
+; endrom[3]  ; drom[6]     ; 6.607 ; 6.828 ; 6.828 ; 6.607 ;
+; endrom[3]  ; drom[7]     ; 6.866 ; 6.849 ; 6.849 ; 6.866 ;
+; endrom[4]  ; drom[0]     ; 6.949 ; 6.959 ; 6.959 ; 6.949 ;
+; endrom[4]  ; drom[1]     ; 7.079 ; 7.079 ; 7.079 ; 7.079 ;
+; endrom[4]  ; drom[2]     ; 7.132 ; 6.996 ; 6.996 ; 7.132 ;
+; endrom[4]  ; drom[3]     ; 6.694 ; 7.044 ; 7.044 ; 6.694 ;
+; endrom[4]  ; drom[4]     ; 7.139 ; 6.836 ; 6.836 ; 7.139 ;
+; endrom[4]  ; drom[5]     ; 6.469 ; 6.427 ; 6.427 ; 6.469 ;
+; endrom[4]  ; drom[6]     ; 7.184 ; 7.015 ; 7.015 ; 7.184 ;
+; endrom[4]  ; drom[7]     ; 7.205 ; 7.222 ; 7.222 ; 7.205 ;
+; endrom[5]  ; drom[0]     ; 7.041 ; 6.863 ; 6.863 ; 7.041 ;
+; endrom[5]  ; drom[1]     ; 7.231 ; 6.789 ; 6.789 ; 7.231 ;
+; endrom[5]  ; drom[2]     ; 7.029 ; 6.416 ; 6.416 ; 7.029 ;
+; endrom[5]  ; drom[3]     ; 7.364 ; 6.525 ; 6.525 ; 7.364 ;
+; endrom[5]  ; drom[4]     ; 6.999 ; 6.814 ; 6.814 ; 6.999 ;
+; endrom[5]  ; drom[5]     ; 6.620 ; 6.761 ; 6.761 ; 6.620 ;
+; endrom[5]  ; drom[6]     ; 7.291 ; 7.085 ; 7.085 ; 7.291 ;
+; endrom[5]  ; drom[7]     ; 7.312 ; 7.188 ; 7.188 ; 7.312 ;
++------------+-------------+-------+-------+-------+-------+
+
+
++----------------------------------------------------------------------------+
+; Multicorner Timing Analysis Summary                                        ;
++------------------+-------+------+----------+---------+---------------------+
+; Clock            ; Setup ; Hold ; Recovery ; Removal ; Minimum Pulse Width ;
++------------------+-------+------+----------+---------+---------------------+
+; Worst-case Slack ; N/A   ; N/A  ; N/A      ; N/A     ; N/A                 ;
+; Design-wide TNS  ; 0.0   ; 0.0  ; 0.0      ; 0.0     ; 0.0                 ;
++------------------+-------+------+----------+---------+---------------------+
+
+
++--------------------------------------------------------------+
+; Progagation Delay                                            ;
++------------+-------------+--------+--------+--------+--------+
+; Input Port ; Output Port ; RR     ; RF     ; FR     ; FF     ;
++------------+-------------+--------+--------+--------+--------+
+; ENABLE     ; drom[0]     ; 9.849  ; 22.034 ; 22.034 ; 9.849  ;
+; ENABLE     ; drom[1]     ; 9.541  ; 22.493 ; 22.493 ; 9.541  ;
+; ENABLE     ; drom[2]     ; 9.603  ; 22.930 ; 22.930 ; 9.603  ;
+; ENABLE     ; drom[3]     ; 9.573  ; 22.234 ; 22.234 ; 9.573  ;
+; ENABLE     ; drom[4]     ; 9.573  ; 21.891 ; 21.891 ; 9.573  ;
+; ENABLE     ; drom[5]     ; 9.567  ; 12.258 ; 12.258 ; 9.567  ;
+; ENABLE     ; drom[6]     ; 9.583  ; 22.628 ; 22.628 ; 9.583  ;
+; ENABLE     ; drom[7]     ; 9.581  ; 22.652 ; 22.652 ; 9.581  ;
+; SELBLCK[0] ; drom[0]     ; 20.855 ; 20.560 ; 20.560 ; 20.855 ;
+; SELBLCK[0] ; drom[1]     ; 20.536 ; 21.019 ; 21.019 ; 20.536 ;
+; SELBLCK[0] ; drom[2]     ; 21.066 ; 19.962 ; 19.962 ; 21.066 ;
+; SELBLCK[0] ; drom[3]     ; 20.257 ; 19.451 ; 19.451 ; 20.257 ;
+; SELBLCK[0] ; drom[4]     ; 19.767 ; 19.108 ; 19.108 ; 19.767 ;
+; SELBLCK[0] ; drom[5]     ; 14.809 ; 14.809 ; 14.809 ; 14.809 ;
+; SELBLCK[0] ; drom[6]     ; 21.610 ; 21.076 ; 21.076 ; 21.610 ;
+; SELBLCK[0] ; drom[7]     ; 20.788 ; 21.100 ; 21.100 ; 20.788 ;
+; SELBLCK[1] ; drom[0]     ; 21.656 ; 21.523 ; 21.523 ; 21.656 ;
+; SELBLCK[1] ; drom[1]     ; 22.115 ; 21.399 ; 21.399 ; 22.115 ;
+; SELBLCK[1] ; drom[2]     ; 20.484 ; 22.547 ; 22.547 ; 20.484 ;
+; SELBLCK[1] ; drom[3]     ; 21.509 ; 21.851 ; 21.851 ; 21.509 ;
+; SELBLCK[1] ; drom[4]     ; 21.166 ; 21.508 ; 21.508 ; 21.166 ;
+; SELBLCK[1] ; drom[5]     ; 13.780 ; 13.780 ; 13.780 ; 13.780 ;
+; SELBLCK[1] ; drom[6]     ; 22.172 ; 22.245 ; 22.245 ; 22.172 ;
+; SELBLCK[1] ; drom[7]     ; 22.196 ; 22.269 ; 22.269 ; 22.196 ;
+; endrom[0]  ; drom[0]     ; 19.534 ; 20.251 ; 20.251 ; 19.534 ;
+; endrom[0]  ; drom[1]     ; 20.520 ; 20.047 ; 20.047 ; 20.520 ;
+; endrom[0]  ; drom[2]     ; 20.558 ; 20.195 ; 20.195 ; 20.558 ;
+; endrom[0]  ; drom[3]     ; 20.845 ; 20.845 ; 20.845 ; 20.845 ;
+; endrom[0]  ; drom[4]     ; 20.502 ; 20.502 ; 20.502 ; 20.502 ;
+; endrom[0]  ; drom[5]     ; 14.289 ; 14.289 ; 14.289 ; 14.289 ;
+; endrom[0]  ; drom[6]     ; 20.531 ; 20.705 ; 20.705 ; 20.531 ;
+; endrom[0]  ; drom[7]     ; 20.791 ; 20.791 ; 20.791 ; 20.791 ;
+; endrom[1]  ; drom[0]     ; 20.044 ; 19.626 ; 19.626 ; 20.044 ;
+; endrom[1]  ; drom[1]     ; 20.416 ; 20.085 ; 20.085 ; 20.416 ;
+; endrom[1]  ; drom[2]     ; 20.422 ; 19.678 ; 19.678 ; 20.422 ;
+; endrom[1]  ; drom[3]     ; 19.810 ; 19.673 ; 19.673 ; 19.810 ;
+; endrom[1]  ; drom[4]     ; 19.467 ; 19.441 ; 19.441 ; 19.467 ;
+; endrom[1]  ; drom[5]     ; 14.495 ; 14.495 ; 14.495 ; 14.495 ;
+; endrom[1]  ; drom[6]     ; 20.729 ; 21.284 ; 21.284 ; 20.729 ;
+; endrom[1]  ; drom[7]     ; 20.367 ; 20.166 ; 20.166 ; 20.367 ;
+; endrom[2]  ; drom[0]     ; 19.548 ; 19.811 ; 19.811 ; 19.548 ;
+; endrom[2]  ; drom[1]     ; 19.358 ; 19.934 ; 19.934 ; 19.358 ;
+; endrom[2]  ; drom[2]     ; 19.933 ; 20.025 ; 20.025 ; 19.933 ;
+; endrom[2]  ; drom[3]     ; 20.127 ; 20.127 ; 20.127 ; 20.127 ;
+; endrom[2]  ; drom[4]     ; 19.784 ; 19.784 ; 19.784 ; 19.784 ;
+; endrom[2]  ; drom[5]     ; 13.387 ; 12.952 ; 12.952 ; 13.387 ;
+; endrom[2]  ; drom[6]     ; 20.002 ; 20.123 ; 20.123 ; 20.002 ;
+; endrom[2]  ; drom[7]     ; 20.073 ; 20.073 ; 20.073 ; 20.073 ;
+; endrom[3]  ; drom[0]     ; 20.564 ; 20.149 ; 20.149 ; 20.564 ;
+; endrom[3]  ; drom[1]     ; 20.245 ; 19.896 ; 19.896 ; 20.245 ;
+; endrom[3]  ; drom[2]     ; 20.778 ; 19.896 ; 19.896 ; 20.778 ;
+; endrom[3]  ; drom[3]     ; 20.101 ; 20.101 ; 20.101 ; 20.101 ;
+; endrom[3]  ; drom[4]     ; 19.758 ; 19.758 ; 19.758 ; 19.758 ;
+; endrom[3]  ; drom[5]     ; 13.986 ; 13.986 ; 13.986 ; 13.986 ;
+; endrom[3]  ; drom[6]     ; 20.476 ; 21.020 ; 21.020 ; 20.476 ;
+; endrom[3]  ; drom[7]     ; 20.500 ; 20.047 ; 20.047 ; 20.500 ;
+; endrom[4]  ; drom[0]     ; 20.939 ; 19.081 ; 19.081 ; 20.939 ;
+; endrom[4]  ; drom[1]     ; 21.398 ; 20.276 ; 20.276 ; 21.398 ;
+; endrom[4]  ; drom[2]     ; 20.626 ; 19.544 ; 19.544 ; 20.626 ;
+; endrom[4]  ; drom[3]     ; 19.830 ; 19.685 ; 19.685 ; 19.830 ;
+; endrom[4]  ; drom[4]     ; 19.487 ; 19.342 ; 19.342 ; 19.487 ;
+; endrom[4]  ; drom[5]     ; 14.211 ; 14.493 ; 14.493 ; 14.211 ;
+; endrom[4]  ; drom[6]     ; 21.455 ; 19.676 ; 19.676 ; 21.455 ;
+; endrom[4]  ; drom[7]     ; 21.479 ; 19.631 ; 19.631 ; 21.479 ;
+; endrom[5]  ; drom[0]     ; 20.471 ; 20.177 ; 20.177 ; 20.471 ;
+; endrom[5]  ; drom[1]     ; 20.930 ; 20.183 ; 20.183 ; 20.930 ;
+; endrom[5]  ; drom[2]     ; 20.848 ; 21.201 ; 21.201 ; 20.848 ;
+; endrom[5]  ; drom[3]     ; 20.065 ; 19.516 ; 19.516 ; 20.065 ;
+; endrom[5]  ; drom[4]     ; 19.590 ; 19.173 ; 19.173 ; 19.590 ;
+; endrom[5]  ; drom[5]     ; 13.720 ; 14.025 ; 14.025 ; 13.720 ;
+; endrom[5]  ; drom[6]     ; 21.433 ; 20.899 ; 20.899 ; 21.433 ;
+; endrom[5]  ; drom[7]     ; 21.011 ; 20.923 ; 20.923 ; 21.011 ;
++------------+-------------+--------+--------+--------+--------+
+
+
++----------------------------------------------------------+
+; Minimum Progagation Delay                                ;
++------------+-------------+-------+-------+-------+-------+
+; Input Port ; Output Port ; RR    ; RF    ; FR    ; FF    ;
++------------+-------------+-------+-------+-------+-------+
+; ENABLE     ; drom[0]     ; 5.162 ; 5.162 ; 5.162 ; 5.162 ;
+; ENABLE     ; drom[1]     ; 4.988 ; 4.988 ; 4.988 ; 4.988 ;
+; ENABLE     ; drom[2]     ; 5.043 ; 5.043 ; 5.043 ; 5.043 ;
+; ENABLE     ; drom[3]     ; 5.013 ; 5.013 ; 5.013 ; 5.013 ;
+; ENABLE     ; drom[4]     ; 5.013 ; 5.013 ; 5.013 ; 5.013 ;
+; ENABLE     ; drom[5]     ; 5.011 ; 5.011 ; 5.011 ; 5.011 ;
+; ENABLE     ; drom[6]     ; 5.023 ; 5.023 ; 5.023 ; 5.023 ;
+; ENABLE     ; drom[7]     ; 5.028 ; 5.028 ; 5.028 ; 5.028 ;
+; SELBLCK[0] ; drom[0]     ; 6.920 ; 7.009 ; 7.009 ; 6.920 ;
+; SELBLCK[0] ; drom[1]     ; 7.295 ; 6.934 ; 6.934 ; 7.295 ;
+; SELBLCK[0] ; drom[2]     ; 7.063 ; 6.292 ; 6.292 ; 7.063 ;
+; SELBLCK[0] ; drom[3]     ; 6.435 ; 6.401 ; 6.401 ; 6.435 ;
+; SELBLCK[0] ; drom[4]     ; 6.864 ; 7.152 ; 7.152 ; 6.864 ;
+; SELBLCK[0] ; drom[5]     ; 6.499 ; 6.606 ; 6.606 ; 6.499 ;
+; SELBLCK[0] ; drom[6]     ; 7.301 ; 6.725 ; 6.725 ; 7.301 ;
+; SELBLCK[0] ; drom[7]     ; 7.325 ; 7.264 ; 7.264 ; 7.325 ;
+; SELBLCK[1] ; drom[0]     ; 6.823 ; 6.874 ; 6.874 ; 6.823 ;
+; SELBLCK[1] ; drom[1]     ; 6.864 ; 6.800 ; 6.800 ; 6.864 ;
+; SELBLCK[1] ; drom[2]     ; 6.913 ; 6.967 ; 6.967 ; 6.913 ;
+; SELBLCK[1] ; drom[3]     ; 7.161 ; 7.015 ; 7.015 ; 7.161 ;
+; SELBLCK[1] ; drom[4]     ; 7.215 ; 6.807 ; 6.807 ; 7.215 ;
+; SELBLCK[1] ; drom[5]     ; 6.280 ; 6.280 ; 6.280 ; 6.280 ;
+; SELBLCK[1] ; drom[6]     ; 6.632 ; 6.986 ; 6.986 ; 6.632 ;
+; SELBLCK[1] ; drom[7]     ; 7.202 ; 7.199 ; 7.199 ; 7.202 ;
+; endrom[0]  ; drom[0]     ; 6.696 ; 6.735 ; 6.735 ; 6.696 ;
+; endrom[0]  ; drom[1]     ; 7.161 ; 6.862 ; 6.862 ; 7.161 ;
+; endrom[0]  ; drom[2]     ; 7.241 ; 7.241 ; 7.241 ; 7.241 ;
+; endrom[0]  ; drom[3]     ; 7.055 ; 7.121 ; 7.121 ; 7.055 ;
+; endrom[0]  ; drom[4]     ; 7.101 ; 7.101 ; 7.101 ; 7.101 ;
+; endrom[0]  ; drom[5]     ; 6.099 ; 6.608 ; 6.608 ; 6.099 ;
+; endrom[0]  ; drom[6]     ; 7.235 ; 7.053 ; 7.053 ; 7.235 ;
+; endrom[0]  ; drom[7]     ; 7.256 ; 7.226 ; 7.226 ; 7.256 ;
+; endrom[1]  ; drom[0]     ; 6.325 ; 6.909 ; 6.909 ; 6.325 ;
+; endrom[1]  ; drom[1]     ; 6.629 ; 6.837 ; 6.837 ; 6.629 ;
+; endrom[1]  ; drom[2]     ; 6.952 ; 7.054 ; 7.054 ; 6.952 ;
+; endrom[1]  ; drom[3]     ; 6.982 ; 6.982 ; 6.982 ; 6.982 ;
+; endrom[1]  ; drom[4]     ; 6.852 ; 7.059 ; 7.059 ; 6.852 ;
+; endrom[1]  ; drom[5]     ; 6.110 ; 6.110 ; 6.110 ; 6.110 ;
+; endrom[1]  ; drom[6]     ; 6.971 ; 7.151 ; 7.151 ; 6.971 ;
+; endrom[1]  ; drom[7]     ; 6.975 ; 7.172 ; 7.172 ; 6.975 ;
+; endrom[2]  ; drom[0]     ; 6.685 ; 6.462 ; 6.462 ; 6.685 ;
+; endrom[2]  ; drom[1]     ; 6.812 ; 6.967 ; 6.967 ; 6.812 ;
+; endrom[2]  ; drom[2]     ; 6.541 ; 7.195 ; 7.195 ; 6.541 ;
+; endrom[2]  ; drom[3]     ; 6.956 ; 6.956 ; 6.956 ; 6.956 ;
+; endrom[2]  ; drom[4]     ; 6.870 ; 6.985 ; 6.985 ; 6.870 ;
+; endrom[2]  ; drom[5]     ; 5.989 ; 5.989 ; 5.989 ; 5.989 ;
+; endrom[2]  ; drom[6]     ; 7.003 ; 7.079 ; 7.079 ; 7.003 ;
+; endrom[2]  ; drom[7]     ; 7.284 ; 7.122 ; 7.122 ; 7.284 ;
+; endrom[3]  ; drom[0]     ; 6.223 ; 6.586 ; 6.586 ; 6.223 ;
+; endrom[3]  ; drom[1]     ; 6.854 ; 6.797 ; 6.797 ; 6.854 ;
+; endrom[3]  ; drom[2]     ; 6.854 ; 6.856 ; 6.856 ; 6.854 ;
+; endrom[3]  ; drom[3]     ; 6.777 ; 7.130 ; 7.130 ; 6.777 ;
+; endrom[3]  ; drom[4]     ; 6.754 ; 6.995 ; 6.995 ; 6.754 ;
+; endrom[3]  ; drom[5]     ; 6.366 ; 6.366 ; 6.366 ; 6.366 ;
+; endrom[3]  ; drom[6]     ; 6.607 ; 6.828 ; 6.828 ; 6.607 ;
+; endrom[3]  ; drom[7]     ; 6.866 ; 6.849 ; 6.849 ; 6.866 ;
+; endrom[4]  ; drom[0]     ; 6.949 ; 6.959 ; 6.959 ; 6.949 ;
+; endrom[4]  ; drom[1]     ; 7.079 ; 7.079 ; 7.079 ; 7.079 ;
+; endrom[4]  ; drom[2]     ; 7.132 ; 6.996 ; 6.996 ; 7.132 ;
+; endrom[4]  ; drom[3]     ; 6.694 ; 7.044 ; 7.044 ; 6.694 ;
+; endrom[4]  ; drom[4]     ; 7.139 ; 6.836 ; 6.836 ; 7.139 ;
+; endrom[4]  ; drom[5]     ; 6.469 ; 6.427 ; 6.427 ; 6.469 ;
+; endrom[4]  ; drom[6]     ; 7.184 ; 7.015 ; 7.015 ; 7.184 ;
+; endrom[4]  ; drom[7]     ; 7.205 ; 7.222 ; 7.222 ; 7.205 ;
+; endrom[5]  ; drom[0]     ; 7.041 ; 6.863 ; 6.863 ; 7.041 ;
+; endrom[5]  ; drom[1]     ; 7.231 ; 6.789 ; 6.789 ; 7.231 ;
+; endrom[5]  ; drom[2]     ; 7.029 ; 6.416 ; 6.416 ; 7.029 ;
+; endrom[5]  ; drom[3]     ; 7.364 ; 6.525 ; 6.525 ; 7.364 ;
+; endrom[5]  ; drom[4]     ; 6.999 ; 6.814 ; 6.814 ; 6.999 ;
+; endrom[5]  ; drom[5]     ; 6.620 ; 6.761 ; 6.761 ; 6.620 ;
+; endrom[5]  ; drom[6]     ; 7.291 ; 7.085 ; 7.085 ; 7.291 ;
+; endrom[5]  ; drom[7]     ; 7.312 ; 7.188 ; 7.188 ; 7.312 ;
++------------+-------------+-------+-------+-------+-------+
+
+
+-------------------
+; Clock Transfers ;
+-------------------
+Nothing to report.
+
+
+---------------
+; Report TCCS ;
+---------------
+No dedicated SERDES Transmitter circuitry present in device or used in design
+
+
+---------------
+; Report RSKM ;
+---------------
+No dedicated SERDES Receiver circuitry present in device or used in design
+
+
++------------------------------------------------+
+; Unconstrained Paths                            ;
++---------------------------------+-------+------+
+; Property                        ; Setup ; Hold ;
++---------------------------------+-------+------+
+; Illegal Clocks                  ; 0     ; 0    ;
+; Unconstrained Clocks            ; 0     ; 0    ;
+; Unconstrained Input Ports       ; 9     ; 9    ;
+; Unconstrained Input Port Paths  ; 72    ; 72   ;
+; Unconstrained Output Ports      ; 8     ; 8    ;
+; Unconstrained Output Port Paths ; 72    ; 72   ;
++---------------------------------+-------+------+
+
+
++------------------------------------+
+; TimeQuest Timing Analyzer Messages ;
++------------------------------------+
+Info: *******************************************************************
+Info: Running Quartus II 64-Bit TimeQuest Timing Analyzer
+    Info: Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+    Info: Processing started: Fri May 31 16:29:51 2024
+Info: Command: quartus_sta memprog -c memprog
+Info: qsta_default_script.tcl version: #1
+Warning (20028): Parallel compilation is not licensed and has been disabled
+Info (21077): Low junction temperature is 0 degrees C
+Info (21077): High junction temperature is 85 degrees C
+Critical Warning (332012): Synopsys Design Constraints File file not found: 'memprog.sdc'. A Synopsys Design Constraints File is required by the TimeQuest Timing Analyzer to get proper timing constraints. Without it, the Compiler will not properly optimize the design.
+Info (332142): No user constrained base clocks found in the design. Calling "derive_clocks -period 1.0"
+Info (332096): The command derive_clocks did not find any clocks to derive.  No clocks were created or changed.
+Warning (332068): No clocks defined in design.
+Info: Found TIMEQUEST_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
+Info (332159): No clocks to report
+Info: Analyzing Slow Model
+Info (332140): No fmax paths to report
+Info (332140): No Setup paths to report
+Info (332140): No Hold paths to report
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332140): No Minimum Pulse Width paths to report
+Info (332001): The selected device family is not supported by the report_metastability command.
+Info: Analyzing Fast Model
+Info (332142): No user constrained base clocks found in the design. Calling "derive_clocks -period 1.0"
+Info (332096): The command derive_clocks did not find any clocks to derive.  No clocks were created or changed.
+Warning (332068): No clocks defined in design.
+Info (332140): No Setup paths to report
+Info (332140): No Hold paths to report
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332140): No Minimum Pulse Width paths to report
+Info (332001): The selected device family is not supported by the report_metastability command.
+Info (332102): Design is not fully constrained for setup requirements
+Info (332102): Design is not fully constrained for hold requirements
+Info: Quartus II 64-Bit TimeQuest Timing Analyzer was successful. 0 errors, 4 warnings
+    Info: Peak virtual memory: 4554 megabytes
+    Info: Processing ended: Fri May 31 16:29:52 2024
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:01
+
+

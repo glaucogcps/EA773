@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\User\Documents\EA773_PROJS\proj3\mux_contador\simulation\qsim
+vmux_contador
+Z1 IB6Ci8`nV4;4N2Fe<Ane8:3
+Z2 V6CRzR]foo`=kW[cjB1jNU3
+Z3 dC:\Users\User\Documents\EA773_PROJS\proj3\mux_contador\simulation\qsim
+Z4 w1714266528
+Z5 8mux_contador.vo
+Z6 Fmux_contador.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 o-work work -O0
+!i10b 1
+Z9 !s100 8kcY8lg50QOJ2TgDAA>nl0
+!s85 0
+Z10 !s108 1714266532.327000
+Z11 !s107 mux_contador.vo|
+Z12 !s90 -work|work|mux_contador.vo|
+!s101 -O0
+vmux_contador_vlg_check_tst
+!i10b 1
+!s100 CNz9aBB2?C]f1L9dG>>HV1
+I@d]cR@HF>bo:NWz[CY;>23
+V3[P<:zLBiCo6PDR?]X4mK2
+R3
+Z13 w1714266527
+Z14 8mux_contador.vt
+Z15 Fmux_contador.vt
+L0 73
+R7
+r1
+!s85 0
+31
+Z16 !s108 1714266532.554000
+Z17 !s107 mux_contador.vt|
+Z18 !s90 -work|work|mux_contador.vt|
+!s101 -O0
+R8
+vmux_contador_vlg_sample_tst
+!i10b 1
+!s100 Cj8LkC@6P[Q0:Fzh3cFbS1
+IFVJ39mO_ffj?8HSfgC6lO0
+VHliFAFNPNf?]z0mP<WZHC3
+R3
+R13
+R14
+R15
+L0 29
+R7
+r1
+!s85 0
+31
+R16
+R17
+R18
+!s101 -O0
+R8
+vmux_contador_vlg_vec_tst
+!i10b 1
+!s100 9DdMmzORGh:Tgzn^moiEK2
+I73DmL;G6:faOn]HBLo]712
+V3ii:fb8;M:5Fi>CQg2W482
+R3
+R13
+R14
+R15
+L0 301
+R7
+r1
+!s85 0
+31
+R16
+R17
+R18
+!s101 -O0
+R8

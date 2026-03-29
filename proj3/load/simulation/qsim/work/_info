@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\User\Documents\EA773_PROJS\proj3\load\simulation\qsim
+vload
+Z1 ILBDJHAPb9G3OIaMWh7RBd3
+Z2 VS@WnhA^b4;?eoCS6Yf:P93
+Z3 dC:\Users\User\Documents\EA773_PROJS\proj3\load\simulation\qsim
+Z4 w1714174450
+Z5 8load.vo
+Z6 Fload.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 o-work work -O0
+!i10b 1
+Z9 !s100 NBcCB2fI6MNFmz[DQBYDT0
+!s85 0
+Z10 !s108 1714174453.652000
+Z11 !s107 load.vo|
+Z12 !s90 -work|work|load.vo|
+!s101 -O0
+vload_vlg_check_tst
+!i10b 1
+!s100 O8j=_0N8Pdi`RW][0mb9=1
+I7e_9^M[j^dUUmR9IcVOan2
+VAF=Z=223dgeD93Od4e?JI1
+R3
+Z13 w1714174449
+Z14 8load.vt
+Z15 Fload.vt
+L0 57
+R7
+r1
+!s85 0
+31
+Z16 !s108 1714174453.884000
+Z17 !s107 load.vt|
+Z18 !s90 -work|work|load.vt|
+!s101 -O0
+R8
+vload_vlg_sample_tst
+!i10b 1
+!s100 M4_:205?I^?@RleBFG7<21
+IWO1eNEF:f[5Jd;]bFI5>d1
+VjnU`bj0Xe<e9NV9_Dg=4V0
+R3
+R13
+R14
+R15
+L0 29
+R7
+r1
+!s85 0
+31
+R16
+R17
+R18
+!s101 -O0
+R8
+vload_vlg_vec_tst
+!i10b 1
+!s100 0=jLM8OHc17K]DTZZFFWK0
+ILVlj0AaUi[oAg5e@fZJ0D3
+V8o:L9d?M]QOD]]8i6^=?m1
+R3
+R13
+R14
+R15
+L0 285
+R7
+r1
+!s85 0
+31
+R16
+R17
+R18
+!s101 -O0
+R8

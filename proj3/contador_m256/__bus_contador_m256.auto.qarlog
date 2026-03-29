@@ -1,0 +1,19 @@
+Quartus II Archive log --	C:/Users/User/Documents/EA773_PROJS/proj3/contador_m256/__bus_contador_m256.auto.qarlog
+
+Archive:	C:/Users/User/Documents/EA773_PROJS/proj3/contador_m256/__bus_contador_m256.auto.qar
+Date:		Sat Apr 27 15:43:10 2024
+Quartus II 64-Bit		13.0.1 Build 232 06/12/2013 SP 1 SJ Web Edition
+
+	=========== Files Selected: ===========
+C:/Users/User/Documents/EA773_PROJS/proj3/contador_m256/bus_contador_m256.bdf
+C:/Users/User/Documents/EA773_PROJS/proj3/contador_m256/db/bus_contador_m256.cbx.xml
+C:/Users/User/Documents/EA773_PROJS/proj3/contador_m256/db/bus_contador_m256.qpf
+C:/Users/User/Documents/EA773_PROJS/proj3/contador_m256/output_files/bus_contador_m256.flow.rpt
+C:/Users/User/Documents/EA773_PROJS/proj3/contador_m256/output_files/bus_contador_m256.map.rpt
+C:/Users/User/Documents/EA773_PROJS/proj3/contador_m256/output_files/bus_contador_m256.map.summary
+bus_contador_m256.qsf
+c:/altera/13.0sp1/quartus/bin64/assignment_defaults.qdf
+	======= Total: 8 files to archive =======
+
+	================ Status: ===============
+All files archived successfully.

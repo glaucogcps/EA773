@@ -1,0 +1,17 @@
+|decodificador2x4
+m[0] <= inst.DB_MAX_OUTPUT_PORT_TYPE
+m[1] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+m[2] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+m[3] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+B[0] => inst4[0].IN0
+B[0] => inst1.IN1
+B[0] => inst3.IN1
+B[1] => inst4[1].IN0
+B[1] => inst2.IN0
+B[1] => inst3.IN0
+E => inst.IN2
+E => inst1.IN2
+E => inst2.IN2
+E => inst3.IN2
+
+

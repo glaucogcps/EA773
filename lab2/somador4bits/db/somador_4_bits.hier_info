@@ -1,0 +1,124 @@
+|somador_4_bits
+C <= somador_completo:inst.co
+x[0] => somador_completo:inst3.x
+x[1] => somador_completo:inst2.x
+x[2] => somador_completo:inst1.x
+x[3] => somador_completo:inst.x
+y[0] => somador_completo:inst3.y
+y[1] => somador_completo:inst2.y
+y[2] => somador_completo:inst1.y
+y[3] => somador_completo:inst.y
+ci => somador_completo:inst3.ci
+V <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+N <= somador_completo:inst.s
+s[0] <= somador_completo:inst3.s
+s[1] <= somador_completo:inst2.s
+s[2] <= somador_completo:inst1.s
+s[3] <= somador_completo:inst.s
+Z <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|somador_4_bits|somador_completo:inst
+s <= meio_somador:inst1.p
+x => meio_somador:inst.x
+y => meio_somador:inst.y
+ci => meio_somador:inst1.y
+co <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|somador_4_bits|somador_completo:inst|meio_somador:inst1
+p <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+x => inst1.IN0
+x => inst.IN0
+y => inst1.IN1
+y => inst.IN1
+g <= inst.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|somador_4_bits|somador_completo:inst|meio_somador:inst
+p <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+x => inst1.IN0
+x => inst.IN0
+y => inst1.IN1
+y => inst.IN1
+g <= inst.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|somador_4_bits|somador_completo:inst1
+s <= meio_somador:inst1.p
+x => meio_somador:inst.x
+y => meio_somador:inst.y
+ci => meio_somador:inst1.y
+co <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|somador_4_bits|somador_completo:inst1|meio_somador:inst1
+p <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+x => inst1.IN0
+x => inst.IN0
+y => inst1.IN1
+y => inst.IN1
+g <= inst.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|somador_4_bits|somador_completo:inst1|meio_somador:inst
+p <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+x => inst1.IN0
+x => inst.IN0
+y => inst1.IN1
+y => inst.IN1
+g <= inst.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|somador_4_bits|somador_completo:inst2
+s <= meio_somador:inst1.p
+x => meio_somador:inst.x
+y => meio_somador:inst.y
+ci => meio_somador:inst1.y
+co <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|somador_4_bits|somador_completo:inst2|meio_somador:inst1
+p <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+x => inst1.IN0
+x => inst.IN0
+y => inst1.IN1
+y => inst.IN1
+g <= inst.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|somador_4_bits|somador_completo:inst2|meio_somador:inst
+p <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+x => inst1.IN0
+x => inst.IN0
+y => inst1.IN1
+y => inst.IN1
+g <= inst.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|somador_4_bits|somador_completo:inst3
+s <= meio_somador:inst1.p
+x => meio_somador:inst.x
+y => meio_somador:inst.y
+ci => meio_somador:inst1.y
+co <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|somador_4_bits|somador_completo:inst3|meio_somador:inst1
+p <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+x => inst1.IN0
+x => inst.IN0
+y => inst1.IN1
+y => inst.IN1
+g <= inst.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|somador_4_bits|somador_completo:inst3|meio_somador:inst
+p <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+x => inst1.IN0
+x => inst.IN0
+y => inst1.IN1
+y => inst.IN1
+g <= inst.DB_MAX_OUTPUT_PORT_TYPE
+
+

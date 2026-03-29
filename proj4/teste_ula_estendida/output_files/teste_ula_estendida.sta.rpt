@@ -1,0 +1,1946 @@
+TimeQuest Timing Analyzer report for teste_ula_estendida
+Fri May 10 22:13:57 2024
+Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. TimeQuest Timing Analyzer Summary
+  3. Parallel Compilation
+  4. Clocks
+  5. Slow Model Fmax Summary
+  6. Slow Model Setup Summary
+  7. Slow Model Hold Summary
+  8. Slow Model Recovery Summary
+  9. Slow Model Removal Summary
+ 10. Slow Model Minimum Pulse Width Summary
+ 11. Slow Model Setup: 'KEY[3]'
+ 12. Slow Model Setup: 'KEY[2]'
+ 13. Slow Model Setup: 'KEY[0]'
+ 14. Slow Model Setup: 'KEY[1]'
+ 15. Slow Model Hold: 'KEY[3]'
+ 16. Slow Model Hold: 'KEY[1]'
+ 17. Slow Model Hold: 'KEY[0]'
+ 18. Slow Model Hold: 'KEY[2]'
+ 19. Slow Model Minimum Pulse Width: 'KEY[0]'
+ 20. Slow Model Minimum Pulse Width: 'KEY[1]'
+ 21. Slow Model Minimum Pulse Width: 'KEY[2]'
+ 22. Slow Model Minimum Pulse Width: 'KEY[3]'
+ 23. Setup Times
+ 24. Hold Times
+ 25. Clock to Output Times
+ 26. Minimum Clock to Output Times
+ 27. Propagation Delay
+ 28. Minimum Propagation Delay
+ 29. Fast Model Setup Summary
+ 30. Fast Model Hold Summary
+ 31. Fast Model Recovery Summary
+ 32. Fast Model Removal Summary
+ 33. Fast Model Minimum Pulse Width Summary
+ 34. Fast Model Setup: 'KEY[3]'
+ 35. Fast Model Setup: 'KEY[2]'
+ 36. Fast Model Setup: 'KEY[0]'
+ 37. Fast Model Setup: 'KEY[1]'
+ 38. Fast Model Hold: 'KEY[3]'
+ 39. Fast Model Hold: 'KEY[1]'
+ 40. Fast Model Hold: 'KEY[0]'
+ 41. Fast Model Hold: 'KEY[2]'
+ 42. Fast Model Minimum Pulse Width: 'KEY[0]'
+ 43. Fast Model Minimum Pulse Width: 'KEY[1]'
+ 44. Fast Model Minimum Pulse Width: 'KEY[2]'
+ 45. Fast Model Minimum Pulse Width: 'KEY[3]'
+ 46. Setup Times
+ 47. Hold Times
+ 48. Clock to Output Times
+ 49. Minimum Clock to Output Times
+ 50. Propagation Delay
+ 51. Minimum Propagation Delay
+ 52. Multicorner Timing Analysis Summary
+ 53. Setup Times
+ 54. Hold Times
+ 55. Clock to Output Times
+ 56. Minimum Clock to Output Times
+ 57. Progagation Delay
+ 58. Minimum Progagation Delay
+ 59. Setup Transfers
+ 60. Hold Transfers
+ 61. Report TCCS
+ 62. Report RSKM
+ 63. Unconstrained Paths
+ 64. TimeQuest Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++----------------------------------------------------------------------------------------+
+; TimeQuest Timing Analyzer Summary                                                      ;
++--------------------+-------------------------------------------------------------------+
+; Quartus II Version ; Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition ;
+; Revision Name      ; teste_ula_estendida                                               ;
+; Device Family      ; Cyclone II                                                        ;
+; Device Name        ; EP2C20F484C7                                                      ;
+; Timing Models      ; Final                                                             ;
+; Delay Model        ; Combined                                                          ;
+; Rise/Fall Delays   ; Unavailable                                                       ;
++--------------------+-------------------------------------------------------------------+
+
+
+Parallel compilation was disabled, but you have multiple processors available. Enable parallel compilation to reduce compilation time.
++-------------------------------------+
+; Parallel Compilation                ;
++----------------------------+--------+
+; Processors                 ; Number ;
++----------------------------+--------+
+; Number detected on machine ; 4      ;
+; Maximum allowed            ; 1      ;
++----------------------------+--------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clocks                                                                                                                                                                             ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+------------+
+; Clock Name ; Type ; Period ; Frequency  ; Rise  ; Fall  ; Duty Cycle ; Divide by ; Multiply by ; Phase ; Offset ; Edge List ; Edge Shift ; Inverted ; Master ; Source ; Targets    ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+------------+
+; KEY[0]     ; Base ; 1.000  ; 1000.0 MHz ; 0.000 ; 0.500 ;            ;           ;             ;       ;        ;           ;            ;          ;        ;        ; { KEY[0] } ;
+; KEY[1]     ; Base ; 1.000  ; 1000.0 MHz ; 0.000 ; 0.500 ;            ;           ;             ;       ;        ;           ;            ;          ;        ;        ; { KEY[1] } ;
+; KEY[2]     ; Base ; 1.000  ; 1000.0 MHz ; 0.000 ; 0.500 ;            ;           ;             ;       ;        ;           ;            ;          ;        ;        ; { KEY[2] } ;
+; KEY[3]     ; Base ; 1.000  ; 1000.0 MHz ; 0.000 ; 0.500 ;            ;           ;             ;       ;        ;           ;            ;          ;        ;        ; { KEY[3] } ;
++------------+------+--------+------------+-------+-------+------------+-----------+-------------+-------+--------+-----------+------------+----------+--------+--------+------------+
+
+
++--------------------------------------------------+
+; Slow Model Fmax Summary                          ;
++------------+-----------------+------------+------+
+; Fmax       ; Restricted Fmax ; Clock Name ; Note ;
++------------+-----------------+------------+------+
+; 174.98 MHz ; 174.98 MHz      ; KEY[2]     ;      ;
+; 216.54 MHz ; 216.54 MHz      ; KEY[3]     ;      ;
++------------+-----------------+------------+------+
+This panel reports FMAX for every clock in the design, regardless of the user-specified clock periods.  FMAX is only computed for paths where the source and destination registers or ports are driven by the same clock.  Paths of different clocks, including generated clocks, are ignored.  For paths between a clock and its inversion, FMAX is computed as if the rising and falling edges are scaled along with FMAX, such that the duty cycle (in terms of a percentage) is maintained. Altera recommends that you always use clock constraints and other slack reports for sign-off analysis.
+
+
++---------------------------------+
+; Slow Model Setup Summary        ;
++--------+--------+---------------+
+; Clock  ; Slack  ; End Point TNS ;
++--------+--------+---------------+
+; KEY[3] ; -5.201 ; -19.209       ;
+; KEY[2] ; -4.715 ; -15.759       ;
+; KEY[0] ; -1.133 ; -3.594        ;
+; KEY[1] ; -1.111 ; -2.771        ;
++--------+--------+---------------+
+
+
++--------------------------------+
+; Slow Model Hold Summary        ;
++--------+-------+---------------+
+; Clock  ; Slack ; End Point TNS ;
++--------+-------+---------------+
+; KEY[3] ; 0.445 ; 0.000         ;
+; KEY[1] ; 1.186 ; 0.000         ;
+; KEY[0] ; 1.289 ; 0.000         ;
+; KEY[2] ; 1.460 ; 0.000         ;
++--------+-------+---------------+
+
+
+-------------------------------
+; Slow Model Recovery Summary ;
+-------------------------------
+No paths to report.
+
+
+------------------------------
+; Slow Model Removal Summary ;
+------------------------------
+No paths to report.
+
+
++----------------------------------------+
+; Slow Model Minimum Pulse Width Summary ;
++--------+--------+----------------------+
+; Clock  ; Slack  ; End Point TNS        ;
++--------+--------+----------------------+
+; KEY[0] ; -1.469 ; -6.357               ;
+; KEY[1] ; -1.469 ; -6.357               ;
+; KEY[2] ; -1.469 ; -6.357               ;
+; KEY[3] ; -1.469 ; -6.357               ;
++--------+--------+----------------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Setup: 'KEY[3]'                                                                                                                                       ;
++--------+-----------------------------------------+-----------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node                               ; To Node                                 ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+-----------------------------------------+-----------------------------------------+--------------+-------------+--------------+------------+------------+
+; -5.201 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[2]       ; KEY[3]      ; 1.000        ; 0.268      ; 6.507      ;
+; -5.061 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[2]       ; KEY[3]      ; 1.000        ; -0.021     ; 6.078      ;
+; -4.993 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[2]       ; KEY[3]      ; 1.000        ; -0.021     ; 6.010      ;
+; -4.862 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[2]       ; KEY[3]      ; 1.000        ; 0.262      ; 6.162      ;
+; -4.814 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[2]       ; KEY[3]      ; 1.000        ; -0.021     ; 5.831      ;
+; -4.813 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[2]       ; KEY[3]      ; 1.000        ; 0.262      ; 6.113      ;
+; -4.722 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[2]       ; KEY[3]      ; 1.000        ; -0.027     ; 5.733      ;
+; -4.673 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[2]       ; KEY[3]      ; 1.000        ; -0.027     ; 5.684      ;
+; -4.654 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[2]       ; KEY[3]      ; 1.000        ; -0.027     ; 5.665      ;
+; -4.605 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[2]       ; KEY[3]      ; 1.000        ; -0.027     ; 5.616      ;
+; -4.475 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[2]       ; KEY[3]      ; 1.000        ; -0.027     ; 5.486      ;
+; -4.426 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[2]       ; KEY[3]      ; 1.000        ; -0.027     ; 5.437      ;
+; -4.333 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[2]       ; KEY[3]      ; 1.000        ; 0.262      ; 5.633      ;
+; -4.193 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[2]       ; KEY[3]      ; 1.000        ; -0.027     ; 5.204      ;
+; -4.125 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[2]       ; KEY[3]      ; 1.000        ; -0.027     ; 5.136      ;
+; -3.946 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[2]       ; KEY[3]      ; 1.000        ; -0.027     ; 4.957      ;
+; -3.618 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[3]       ; KEY[3]      ; 1.000        ; 0.006      ; 4.662      ;
+; -3.279 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[3]       ; KEY[3]      ; 1.000        ; 0.000      ; 4.317      ;
+; -3.230 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[3]       ; KEY[3]      ; 1.000        ; 0.000      ; 4.268      ;
+; -3.203 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.302      ; 4.543      ;
+; -2.864 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.296      ; 4.198      ;
+; -2.815 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.296      ; 4.149      ;
+; -2.750 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[3]       ; KEY[3]      ; 1.000        ; 0.000      ; 3.788      ;
+; -2.630 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.342      ; 4.010      ;
+; -2.572 ; bus_ula:inst|registrador_4bits:A|inst2  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.606      ; 4.216      ;
+; -2.484 ; bus_ula:inst|registrador_4bits:B|inst1  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.302      ; 3.824      ;
+; -2.336 ; bus_ula:inst|registrador_4bits:B|inst2  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.302      ; 3.676      ;
+; -2.335 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.296      ; 3.669      ;
+; -2.291 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.336      ; 3.665      ;
+; -2.242 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.336      ; 3.616      ;
+; -2.232 ; bus_ula:inst|registrador_4bits:A|inst2  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.600      ; 3.870      ;
+; -2.197 ; bus_ula:inst|registrador_4bits:A|inst   ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.342      ; 3.577      ;
+; -2.183 ; bus_ula:inst|registrador_4bits:A|inst2  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.600      ; 3.821      ;
+; -2.137 ; bus_ula:inst|registrador_4bits:B|inst1  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.296      ; 3.471      ;
+; -2.088 ; bus_ula:inst|registrador_4bits:B|inst1  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.296      ; 3.422      ;
+; -2.028 ; bus_ula:inst|registrador_4bits:A|inst1  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.342      ; 3.408      ;
+; -2.019 ; bus_ula:inst|registrador_4bits:A|inst   ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.336      ; 3.393      ;
+; -1.996 ; bus_ula:inst|registrador_4bits:B|inst2  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.296      ; 3.330      ;
+; -1.947 ; bus_ula:inst|registrador_4bits:B|inst2  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.296      ; 3.281      ;
+; -1.762 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.336      ; 3.136      ;
+; -1.719 ; bus_ula:inst|registrador_4bits:A|inst1  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.336      ; 3.093      ;
+; -1.703 ; bus_ula:inst|registrador_4bits:A|inst2  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.600      ; 3.341      ;
+; -1.670 ; bus_ula:inst|registrador_4bits:A|inst1  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.336      ; 3.044      ;
+; -1.657 ; bus_ula:inst|registrador_4bits:B|inst   ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.302      ; 2.997      ;
+; -1.608 ; bus_ula:inst|registrador_4bits:B|inst1  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.296      ; 2.942      ;
+; -1.576 ; bus_ula:inst|registrador_4bits:A|inst   ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.336      ; 2.950      ;
+; -1.473 ; bus_ula:inst|registrador_4bits:B|inst   ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.296      ; 2.807      ;
+; -1.467 ; bus_ula:inst|registrador_4bits:B|inst2  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.296      ; 2.801      ;
+; -1.411 ; bus_ula:inst|registrador_4bits:A|inst   ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.336      ; 2.785      ;
+; -1.190 ; bus_ula:inst|registrador_4bits:A|inst1  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.336      ; 2.564      ;
+; -1.010 ; bus_ula:inst|registrador_4bits:B|inst   ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.296      ; 2.344      ;
+; -0.529 ; bus_ula:inst|registrador_4bits:B|inst   ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.296      ; 1.863      ;
+; 0.307  ; bus_ula:inst|registrador_4bits:FL|inst3 ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[3]       ; KEY[3]      ; 1.000        ; 0.000      ; 0.731      ;
++--------+-----------------------------------------+-----------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Setup: 'KEY[2]'                                                                                                                                       ;
++--------+-----------------------------------------+-----------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node                               ; To Node                                 ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+-----------------------------------------+-----------------------------------------+--------------+-------------+--------------+------------+------------+
+; -4.715 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[2]       ; KEY[2]      ; 1.000        ; 0.289      ; 6.042      ;
+; -4.575 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[2]       ; KEY[2]      ; 1.000        ; 0.000      ; 5.613      ;
+; -4.507 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[2]       ; KEY[2]      ; 1.000        ; 0.000      ; 5.545      ;
+; -4.351 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[2]       ; KEY[2]      ; 1.000        ; 0.000      ; 5.389      ;
+; -4.328 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[2]       ; KEY[2]      ; 1.000        ; 0.000      ; 5.366      ;
+; -4.211 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[2]       ; KEY[2]      ; 1.000        ; -0.289     ; 4.960      ;
+; -4.143 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[2]       ; KEY[2]      ; 1.000        ; -0.289     ; 4.892      ;
+; -3.964 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[2]       ; KEY[2]      ; 1.000        ; -0.289     ; 4.713      ;
+; -3.591 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[2]       ; KEY[2]      ; 1.000        ; 0.289      ; 4.918      ;
+; -3.451 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[2]       ; KEY[2]      ; 1.000        ; 0.000      ; 4.489      ;
+; -3.383 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[2]       ; KEY[2]      ; 1.000        ; 0.000      ; 4.421      ;
+; -3.204 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[2]       ; KEY[2]      ; 1.000        ; 0.000      ; 4.242      ;
+; -3.132 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[3]       ; KEY[2]      ; 1.000        ; 0.027      ; 4.197      ;
+; -3.102 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:AC|inst3 ; KEY[2]       ; KEY[2]      ; 1.000        ; 0.289      ; 4.429      ;
+; -2.975 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:AC|inst3 ; KEY[2]       ; KEY[2]      ; 1.000        ; 0.000      ; 4.013      ;
+; -2.962 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:AC|inst3 ; KEY[2]       ; KEY[2]      ; 1.000        ; 0.000      ; 4.000      ;
+; -2.930 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:AC|inst3 ; KEY[2]       ; KEY[2]      ; 1.000        ; 0.000      ; 3.968      ;
+; -2.768 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[3]       ; KEY[2]      ; 1.000        ; -0.262     ; 3.544      ;
+; -2.717 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[1]       ; KEY[2]      ; 1.000        ; 0.323      ; 4.078      ;
+; -2.353 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[1]       ; KEY[2]      ; 1.000        ; 0.034      ; 3.425      ;
+; -2.144 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[0]       ; KEY[2]      ; 1.000        ; 0.363      ; 3.545      ;
+; -2.085 ; bus_ula:inst|registrador_4bits:A|inst2  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[0]       ; KEY[2]      ; 1.000        ; 0.627      ; 3.750      ;
+; -2.008 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[3]       ; KEY[2]      ; 1.000        ; 0.027      ; 3.073      ;
+; -1.990 ; bus_ula:inst|registrador_4bits:B|inst1  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[1]       ; KEY[2]      ; 1.000        ; 0.323      ; 3.351      ;
+; -1.872 ; bus_ula:inst|registrador_4bits:A|inst   ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[0]       ; KEY[2]      ; 1.000        ; 0.363      ; 3.273      ;
+; -1.849 ; bus_ula:inst|registrador_4bits:B|inst2  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[1]       ; KEY[2]      ; 1.000        ; 0.323      ; 3.210      ;
+; -1.780 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[0]       ; KEY[2]      ; 1.000        ; 0.074      ; 2.892      ;
+; -1.746 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:AC|inst3 ; KEY[1]       ; KEY[2]      ; 1.000        ; 0.323      ; 3.107      ;
+; -1.722 ; bus_ula:inst|registrador_4bits:A|inst2  ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[0]       ; KEY[2]      ; 1.000        ; 0.338      ; 3.098      ;
+; -1.593 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[1]       ; KEY[2]      ; 1.000        ; 0.323      ; 2.954      ;
+; -1.572 ; bus_ula:inst|registrador_4bits:A|inst1  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[0]       ; KEY[2]      ; 1.000        ; 0.363      ; 2.973      ;
+; -1.519 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:AC|inst3 ; KEY[3]       ; KEY[2]      ; 1.000        ; 0.027      ; 2.584      ;
+; -1.486 ; bus_ula:inst|registrador_4bits:B|inst2  ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[1]       ; KEY[2]      ; 1.000        ; 0.034      ; 2.558      ;
+; -1.326 ; bus_ula:inst|registrador_4bits:B|inst   ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[1]       ; KEY[2]      ; 1.000        ; 0.323      ; 2.687      ;
+; -1.085 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:AC|inst3 ; KEY[0]       ; KEY[2]      ; 1.000        ; 0.363      ; 2.486      ;
+; -1.020 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[0]       ; KEY[2]      ; 1.000        ; 0.363      ; 2.421      ;
+; -0.961 ; bus_ula:inst|registrador_4bits:A|inst2  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[0]       ; KEY[2]      ; 1.000        ; 0.627      ; 2.626      ;
+; -0.861 ; bus_ula:inst|registrador_4bits:B|inst1  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[1]       ; KEY[2]      ; 1.000        ; 0.323      ; 2.222      ;
+; -0.725 ; bus_ula:inst|registrador_4bits:B|inst2  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[1]       ; KEY[2]      ; 1.000        ; 0.323      ; 2.086      ;
+; -0.708 ; bus_ula:inst|registrador_4bits:A|inst1  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[0]       ; KEY[2]      ; 1.000        ; 0.363      ; 2.109      ;
++--------+-----------------------------------------+-----------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Setup: 'KEY[0]'                                                                                                                                      ;
++--------+-----------------------------------------+----------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node                               ; To Node                                ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+-----------------------------------------+----------------------------------------+--------------+-------------+--------------+------------+------------+
+; -1.133 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:A|inst1 ; KEY[2]       ; KEY[0]      ; 1.000        ; -0.363     ; 1.808      ;
+; -1.088 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:A|inst3 ; KEY[2]       ; KEY[0]      ; 1.000        ; -0.363     ; 1.763      ;
+; -0.836 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:A|inst2 ; KEY[2]       ; KEY[0]      ; 1.000        ; -0.338     ; 1.536      ;
+; -0.537 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:A|inst  ; KEY[2]       ; KEY[0]      ; 1.000        ; -0.363     ; 1.212      ;
++--------+-----------------------------------------+----------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Setup: 'KEY[1]'                                                                                                                                      ;
++--------+-----------------------------------------+----------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node                               ; To Node                                ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+-----------------------------------------+----------------------------------------+--------------+-------------+--------------+------------+------------+
+; -1.111 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:B|inst  ; KEY[2]       ; KEY[1]      ; 1.000        ; -0.323     ; 1.826      ;
+; -0.768 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:B|inst2 ; KEY[2]       ; KEY[1]      ; 1.000        ; -0.034     ; 1.772      ;
+; -0.458 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:B|inst1 ; KEY[2]       ; KEY[1]      ; 1.000        ; -0.323     ; 1.173      ;
+; -0.434 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:B|inst3 ; KEY[2]       ; KEY[1]      ; 1.000        ; -0.323     ; 1.149      ;
++--------+-----------------------------------------+----------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Hold: 'KEY[3]'                                                                                                                                       ;
++-------+-----------------------------------------+-----------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                               ; To Node                                 ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+-----------------------------------------+-----------------------------------------+--------------+-------------+--------------+------------+------------+
+; 0.445 ; bus_ula:inst|registrador_4bits:FL|inst3 ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[3]       ; KEY[3]      ; 0.000        ; 0.000      ; 0.731      ;
+; 1.281 ; bus_ula:inst|registrador_4bits:B|inst   ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.296      ; 1.863      ;
+; 1.762 ; bus_ula:inst|registrador_4bits:B|inst   ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.296      ; 2.344      ;
+; 1.942 ; bus_ula:inst|registrador_4bits:A|inst1  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.336      ; 2.564      ;
+; 2.163 ; bus_ula:inst|registrador_4bits:A|inst   ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.336      ; 2.785      ;
+; 2.219 ; bus_ula:inst|registrador_4bits:B|inst2  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.296      ; 2.801      ;
+; 2.225 ; bus_ula:inst|registrador_4bits:B|inst   ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.296      ; 2.807      ;
+; 2.328 ; bus_ula:inst|registrador_4bits:A|inst   ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.336      ; 2.950      ;
+; 2.330 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.342      ; 2.958      ;
+; 2.360 ; bus_ula:inst|registrador_4bits:B|inst1  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.296      ; 2.942      ;
+; 2.409 ; bus_ula:inst|registrador_4bits:B|inst   ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.302      ; 2.997      ;
+; 2.422 ; bus_ula:inst|registrador_4bits:A|inst1  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.336      ; 3.044      ;
+; 2.455 ; bus_ula:inst|registrador_4bits:A|inst2  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.600      ; 3.341      ;
+; 2.471 ; bus_ula:inst|registrador_4bits:A|inst1  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.336      ; 3.093      ;
+; 2.514 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.336      ; 3.136      ;
+; 2.550 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[2]       ; KEY[3]      ; 0.000        ; -0.027     ; 2.809      ;
+; 2.647 ; bus_ula:inst|registrador_4bits:A|inst1  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.342      ; 3.275      ;
+; 2.699 ; bus_ula:inst|registrador_4bits:B|inst2  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.296      ; 3.281      ;
+; 2.748 ; bus_ula:inst|registrador_4bits:B|inst2  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.296      ; 3.330      ;
+; 2.764 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[3]       ; KEY[3]      ; 0.000        ; 0.006      ; 3.056      ;
+; 2.771 ; bus_ula:inst|registrador_4bits:A|inst   ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.336      ; 3.393      ;
+; 2.788 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[2]       ; KEY[3]      ; 0.000        ; -0.027     ; 3.047      ;
+; 2.801 ; bus_ula:inst|registrador_4bits:B|inst2  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.302      ; 3.389      ;
+; 2.840 ; bus_ula:inst|registrador_4bits:B|inst1  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.296      ; 3.422      ;
+; 2.858 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[2]       ; KEY[3]      ; 0.000        ; 0.262      ; 3.406      ;
+; 2.889 ; bus_ula:inst|registrador_4bits:B|inst1  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.296      ; 3.471      ;
+; 2.935 ; bus_ula:inst|registrador_4bits:A|inst2  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.600      ; 3.821      ;
+; 2.949 ; bus_ula:inst|registrador_4bits:A|inst   ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.342      ; 3.577      ;
+; 2.984 ; bus_ula:inst|registrador_4bits:A|inst2  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.600      ; 3.870      ;
+; 2.991 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.302      ; 3.579      ;
+; 2.994 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.336      ; 3.616      ;
+; 3.028 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[2]       ; KEY[3]      ; 0.000        ; -0.027     ; 3.287      ;
+; 3.031 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[2]       ; KEY[3]      ; 0.000        ; -0.027     ; 3.290      ;
+; 3.037 ; bus_ula:inst|registrador_4bits:A|inst2  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.606      ; 3.929      ;
+; 3.043 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.336      ; 3.665      ;
+; 3.065 ; bus_ula:inst|registrador_4bits:B|inst1  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.302      ; 3.653      ;
+; 3.087 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.296      ; 3.669      ;
+; 3.108 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[2]       ; KEY[3]      ; 0.000        ; -0.027     ; 3.367      ;
+; 3.173 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[2]       ; KEY[3]      ; 0.000        ; 0.262      ; 3.721      ;
+; 3.176 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[2]       ; KEY[3]      ; 0.000        ; -0.021     ; 3.441      ;
+; 3.317 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[2]       ; KEY[3]      ; 0.000        ; -0.027     ; 3.576      ;
+; 3.338 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[2]       ; KEY[3]      ; 0.000        ; -0.027     ; 3.597      ;
+; 3.344 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[2]       ; KEY[3]      ; 0.000        ; 0.262      ; 3.892      ;
+; 3.350 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[2]       ; KEY[3]      ; 0.000        ; -0.027     ; 3.609      ;
+; 3.351 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[2]       ; KEY[3]      ; 0.000        ; 0.268      ; 3.905      ;
+; 3.502 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[3]       ; KEY[3]      ; 0.000        ; 0.000      ; 3.788      ;
+; 3.514 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[2]       ; KEY[3]      ; 0.000        ; -0.027     ; 3.773      ;
+; 3.516 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[2]       ; KEY[3]      ; 0.000        ; -0.021     ; 3.781      ;
+; 3.528 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[2]       ; KEY[3]      ; 0.000        ; -0.021     ; 3.793      ;
+; 3.567 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.296      ; 4.149      ;
+; 3.616 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.296      ; 4.198      ;
+; 3.982 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[3]       ; KEY[3]      ; 0.000        ; 0.000      ; 4.268      ;
+; 4.031 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[3]       ; KEY[3]      ; 0.000        ; 0.000      ; 4.317      ;
++-------+-----------------------------------------+-----------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Hold: 'KEY[1]'                                                                                                                                      ;
++-------+-----------------------------------------+----------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                               ; To Node                                ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+-----------------------------------------+----------------------------------------+--------------+-------------+--------------+------------+------------+
+; 1.186 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:B|inst3 ; KEY[2]       ; KEY[1]      ; 0.000        ; -0.323     ; 1.149      ;
+; 1.210 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:B|inst1 ; KEY[2]       ; KEY[1]      ; 0.000        ; -0.323     ; 1.173      ;
+; 1.520 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:B|inst2 ; KEY[2]       ; KEY[1]      ; 0.000        ; -0.034     ; 1.772      ;
+; 1.863 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:B|inst  ; KEY[2]       ; KEY[1]      ; 0.000        ; -0.323     ; 1.826      ;
++-------+-----------------------------------------+----------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Hold: 'KEY[0]'                                                                                                                                      ;
++-------+-----------------------------------------+----------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                               ; To Node                                ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+-----------------------------------------+----------------------------------------+--------------+-------------+--------------+------------+------------+
+; 1.289 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:A|inst  ; KEY[2]       ; KEY[0]      ; 0.000        ; -0.363     ; 1.212      ;
+; 1.588 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:A|inst2 ; KEY[2]       ; KEY[0]      ; 0.000        ; -0.338     ; 1.536      ;
+; 1.840 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:A|inst3 ; KEY[2]       ; KEY[0]      ; 0.000        ; -0.363     ; 1.763      ;
+; 1.885 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:A|inst1 ; KEY[2]       ; KEY[0]      ; 0.000        ; -0.363     ; 1.808      ;
++-------+-----------------------------------------+----------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Hold: 'KEY[2]'                                                                                                                                       ;
++-------+-----------------------------------------+-----------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                               ; To Node                                 ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+-----------------------------------------+-----------------------------------------+--------------+-------------+--------------+------------+------------+
+; 1.460 ; bus_ula:inst|registrador_4bits:A|inst1  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[0]       ; KEY[2]      ; 0.000        ; 0.363      ; 2.109      ;
+; 1.477 ; bus_ula:inst|registrador_4bits:B|inst2  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[1]       ; KEY[2]      ; 0.000        ; 0.323      ; 2.086      ;
+; 1.613 ; bus_ula:inst|registrador_4bits:B|inst1  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[1]       ; KEY[2]      ; 0.000        ; 0.323      ; 2.222      ;
+; 1.713 ; bus_ula:inst|registrador_4bits:A|inst2  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[0]       ; KEY[2]      ; 0.000        ; 0.627      ; 2.626      ;
+; 1.772 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[0]       ; KEY[2]      ; 0.000        ; 0.363      ; 2.421      ;
+; 1.837 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:AC|inst3 ; KEY[0]       ; KEY[2]      ; 0.000        ; 0.363      ; 2.486      ;
+; 2.078 ; bus_ula:inst|registrador_4bits:B|inst   ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[1]       ; KEY[2]      ; 0.000        ; 0.323      ; 2.687      ;
+; 2.238 ; bus_ula:inst|registrador_4bits:B|inst2  ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[1]       ; KEY[2]      ; 0.000        ; 0.034      ; 2.558      ;
+; 2.271 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:AC|inst3 ; KEY[3]       ; KEY[2]      ; 0.000        ; 0.027      ; 2.584      ;
+; 2.306 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[2]       ; KEY[2]      ; 0.000        ; 0.000      ; 2.592      ;
+; 2.324 ; bus_ula:inst|registrador_4bits:A|inst1  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[0]       ; KEY[2]      ; 0.000        ; 0.363      ; 2.973      ;
+; 2.345 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[1]       ; KEY[2]      ; 0.000        ; 0.323      ; 2.954      ;
+; 2.400 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[2]       ; KEY[2]      ; 0.000        ; 0.289      ; 2.975      ;
+; 2.474 ; bus_ula:inst|registrador_4bits:A|inst2  ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[0]       ; KEY[2]      ; 0.000        ; 0.338      ; 3.098      ;
+; 2.498 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:AC|inst3 ; KEY[1]       ; KEY[2]      ; 0.000        ; 0.323      ; 3.107      ;
+; 2.532 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[0]       ; KEY[2]      ; 0.000        ; 0.074      ; 2.892      ;
+; 2.601 ; bus_ula:inst|registrador_4bits:B|inst2  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[1]       ; KEY[2]      ; 0.000        ; 0.323      ; 3.210      ;
+; 2.622 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[2]       ; KEY[2]      ; 0.000        ; 0.000      ; 2.908      ;
+; 2.624 ; bus_ula:inst|registrador_4bits:A|inst   ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[0]       ; KEY[2]      ; 0.000        ; 0.363      ; 3.273      ;
+; 2.655 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[2]       ; KEY[2]      ; 0.000        ; 0.000      ; 2.941      ;
+; 2.683 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:AC|inst3 ; KEY[2]       ; KEY[2]      ; 0.000        ; 0.000      ; 2.969      ;
+; 2.742 ; bus_ula:inst|registrador_4bits:B|inst1  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[1]       ; KEY[2]      ; 0.000        ; 0.323      ; 3.351      ;
+; 2.760 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[3]       ; KEY[2]      ; 0.000        ; 0.027      ; 3.073      ;
+; 2.837 ; bus_ula:inst|registrador_4bits:A|inst2  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[0]       ; KEY[2]      ; 0.000        ; 0.627      ; 3.750      ;
+; 2.896 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[0]       ; KEY[2]      ; 0.000        ; 0.363      ; 3.545      ;
+; 3.026 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[2]       ; KEY[2]      ; 0.000        ; 0.289      ; 3.601      ;
+; 3.026 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:AC|inst3 ; KEY[2]       ; KEY[2]      ; 0.000        ; 0.289      ; 3.601      ;
+; 3.105 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[1]       ; KEY[2]      ; 0.000        ; 0.034      ; 3.425      ;
+; 3.170 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[2]       ; KEY[2]      ; 0.000        ; 0.000      ; 3.456      ;
+; 3.191 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[2]       ; KEY[2]      ; 0.000        ; 0.000      ; 3.477      ;
+; 3.196 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:AC|inst3 ; KEY[2]       ; KEY[2]      ; 0.000        ; 0.000      ; 3.482      ;
+; 3.203 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[2]       ; KEY[2]      ; 0.000        ; 0.000      ; 3.489      ;
+; 3.223 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:AC|inst3 ; KEY[2]       ; KEY[2]      ; 0.000        ; 0.000      ; 3.509      ;
+; 3.378 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[2]       ; KEY[2]      ; 0.000        ; -0.289     ; 3.375      ;
+; 3.469 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[1]       ; KEY[2]      ; 0.000        ; 0.323      ; 4.078      ;
+; 3.510 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[2]       ; KEY[2]      ; 0.000        ; 0.000      ; 3.796      ;
+; 3.520 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[3]       ; KEY[2]      ; 0.000        ; -0.262     ; 3.544      ;
+; 3.853 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[2]       ; KEY[2]      ; 0.000        ; -0.289     ; 3.850      ;
+; 3.884 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[3]       ; KEY[2]      ; 0.000        ; 0.027      ; 4.197      ;
+; 4.036 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[2]       ; KEY[2]      ; 0.000        ; -0.289     ; 4.033      ;
++-------+-----------------------------------------+-----------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Minimum Pulse Width: 'KEY[0]'                                                                                 ;
++--------+--------------+----------------+------------------+--------+------------+----------------------------------------+
+; Slack  ; Actual Width ; Required Width ; Type             ; Clock  ; Clock Edge ; Target                                 ;
++--------+--------------+----------------+------------------+--------+------------+----------------------------------------+
+; -1.469 ; 1.000        ; 2.469          ; Port Rate        ; KEY[0] ; Rise       ; KEY[0]                                 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; KEY[0] ; Rise       ; bus_ula:inst|registrador_4bits:A|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; KEY[0] ; Rise       ; bus_ula:inst|registrador_4bits:A|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; KEY[0] ; Rise       ; bus_ula:inst|registrador_4bits:A|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; KEY[0] ; Rise       ; bus_ula:inst|registrador_4bits:A|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; KEY[0] ; Rise       ; bus_ula:inst|registrador_4bits:A|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; KEY[0] ; Rise       ; bus_ula:inst|registrador_4bits:A|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; KEY[0] ; Rise       ; bus_ula:inst|registrador_4bits:A|inst3 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; KEY[0] ; Rise       ; bus_ula:inst|registrador_4bits:A|inst3 ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[0] ; Rise       ; KEY[0]|combout                         ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[0] ; Rise       ; KEY[0]|combout                         ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[0] ; Rise       ; inst|A|inst1|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[0] ; Rise       ; inst|A|inst1|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[0] ; Rise       ; inst|A|inst2|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[0] ; Rise       ; inst|A|inst2|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[0] ; Rise       ; inst|A|inst3|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[0] ; Rise       ; inst|A|inst3|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[0] ; Rise       ; inst|A|inst|clk                        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[0] ; Rise       ; inst|A|inst|clk                        ;
++--------+--------------+----------------+------------------+--------+------------+----------------------------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Minimum Pulse Width: 'KEY[1]'                                                                                 ;
++--------+--------------+----------------+------------------+--------+------------+----------------------------------------+
+; Slack  ; Actual Width ; Required Width ; Type             ; Clock  ; Clock Edge ; Target                                 ;
++--------+--------------+----------------+------------------+--------+------------+----------------------------------------+
+; -1.469 ; 1.000        ; 2.469          ; Port Rate        ; KEY[1] ; Rise       ; KEY[1]                                 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; KEY[1] ; Rise       ; bus_ula:inst|registrador_4bits:B|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; KEY[1] ; Rise       ; bus_ula:inst|registrador_4bits:B|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; KEY[1] ; Rise       ; bus_ula:inst|registrador_4bits:B|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; KEY[1] ; Rise       ; bus_ula:inst|registrador_4bits:B|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; KEY[1] ; Rise       ; bus_ula:inst|registrador_4bits:B|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; KEY[1] ; Rise       ; bus_ula:inst|registrador_4bits:B|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; KEY[1] ; Rise       ; bus_ula:inst|registrador_4bits:B|inst3 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; KEY[1] ; Rise       ; bus_ula:inst|registrador_4bits:B|inst3 ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[1] ; Rise       ; KEY[1]|combout                         ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[1] ; Rise       ; KEY[1]|combout                         ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[1] ; Rise       ; inst|B|inst1|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[1] ; Rise       ; inst|B|inst1|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[1] ; Rise       ; inst|B|inst2|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[1] ; Rise       ; inst|B|inst2|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[1] ; Rise       ; inst|B|inst3|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[1] ; Rise       ; inst|B|inst3|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[1] ; Rise       ; inst|B|inst|clk                        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[1] ; Rise       ; inst|B|inst|clk                        ;
++--------+--------------+----------------+------------------+--------+------------+----------------------------------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Minimum Pulse Width: 'KEY[2]'                                                                                  ;
++--------+--------------+----------------+------------------+--------+------------+-----------------------------------------+
+; Slack  ; Actual Width ; Required Width ; Type             ; Clock  ; Clock Edge ; Target                                  ;
++--------+--------------+----------------+------------------+--------+------------+-----------------------------------------+
+; -1.469 ; 1.000        ; 2.469          ; Port Rate        ; KEY[2] ; Rise       ; KEY[2]                                  ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; KEY[2] ; Rise       ; bus_ula:inst|registrador_4bits:AC|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; KEY[2] ; Rise       ; bus_ula:inst|registrador_4bits:AC|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; KEY[2] ; Rise       ; bus_ula:inst|registrador_4bits:AC|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; KEY[2] ; Rise       ; bus_ula:inst|registrador_4bits:AC|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; KEY[2] ; Rise       ; bus_ula:inst|registrador_4bits:AC|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; KEY[2] ; Rise       ; bus_ula:inst|registrador_4bits:AC|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; KEY[2] ; Rise       ; bus_ula:inst|registrador_4bits:AC|inst3 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; KEY[2] ; Rise       ; bus_ula:inst|registrador_4bits:AC|inst3 ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[2] ; Rise       ; KEY[2]|combout                          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[2] ; Rise       ; KEY[2]|combout                          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[2] ; Rise       ; inst|AC|inst1|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[2] ; Rise       ; inst|AC|inst1|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[2] ; Rise       ; inst|AC|inst2|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[2] ; Rise       ; inst|AC|inst2|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[2] ; Rise       ; inst|AC|inst3|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[2] ; Rise       ; inst|AC|inst3|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[2] ; Rise       ; inst|AC|inst|clk                        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[2] ; Rise       ; inst|AC|inst|clk                        ;
++--------+--------------+----------------+------------------+--------+------------+-----------------------------------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------+
+; Slow Model Minimum Pulse Width: 'KEY[3]'                                                                                  ;
++--------+--------------+----------------+------------------+--------+------------+-----------------------------------------+
+; Slack  ; Actual Width ; Required Width ; Type             ; Clock  ; Clock Edge ; Target                                  ;
++--------+--------------+----------------+------------------+--------+------------+-----------------------------------------+
+; -1.469 ; 1.000        ; 2.469          ; Port Rate        ; KEY[3] ; Rise       ; KEY[3]                                  ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; KEY[3] ; Rise       ; bus_ula:inst|registrador_4bits:FL|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; KEY[3] ; Rise       ; bus_ula:inst|registrador_4bits:FL|inst  ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; KEY[3] ; Rise       ; bus_ula:inst|registrador_4bits:FL|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; KEY[3] ; Rise       ; bus_ula:inst|registrador_4bits:FL|inst1 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; KEY[3] ; Rise       ; bus_ula:inst|registrador_4bits:FL|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; KEY[3] ; Rise       ; bus_ula:inst|registrador_4bits:FL|inst2 ;
+; -0.611 ; 0.500        ; 1.111          ; High Pulse Width ; KEY[3] ; Rise       ; bus_ula:inst|registrador_4bits:FL|inst3 ;
+; -0.611 ; 0.500        ; 1.111          ; Low Pulse Width  ; KEY[3] ; Rise       ; bus_ula:inst|registrador_4bits:FL|inst3 ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[3] ; Rise       ; KEY[3]|combout                          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[3] ; Rise       ; KEY[3]|combout                          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[3] ; Rise       ; inst|FL|inst1|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[3] ; Rise       ; inst|FL|inst1|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[3] ; Rise       ; inst|FL|inst2|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[3] ; Rise       ; inst|FL|inst2|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[3] ; Rise       ; inst|FL|inst3|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[3] ; Rise       ; inst|FL|inst3|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[3] ; Rise       ; inst|FL|inst|clk                        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[3] ; Rise       ; inst|FL|inst|clk                        ;
++--------+--------------+----------------+------------------+--------+------------+-----------------------------------------+
+
+
++-----------------------------------------------------------------------+
+; Setup Times                                                           ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; SW[*]     ; KEY[0]     ; 2.771 ; 2.771 ; Rise       ; KEY[0]          ;
+;  SW[0]    ; KEY[0]     ; 0.819 ; 0.819 ; Rise       ; KEY[0]          ;
+;  SW[1]    ; KEY[0]     ; 0.591 ; 0.591 ; Rise       ; KEY[0]          ;
+;  SW[2]    ; KEY[0]     ; 0.821 ; 0.821 ; Rise       ; KEY[0]          ;
+;  SW[3]    ; KEY[0]     ; 1.103 ; 1.103 ; Rise       ; KEY[0]          ;
+;  SW[4]    ; KEY[0]     ; 1.880 ; 1.880 ; Rise       ; KEY[0]          ;
+;  SW[8]    ; KEY[0]     ; 2.771 ; 2.771 ; Rise       ; KEY[0]          ;
+;  SW[9]    ; KEY[0]     ; 2.465 ; 2.465 ; Rise       ; KEY[0]          ;
+; SW[*]     ; KEY[1]     ; 2.468 ; 2.468 ; Rise       ; KEY[1]          ;
+;  SW[0]    ; KEY[1]     ; 0.165 ; 0.165 ; Rise       ; KEY[1]          ;
+;  SW[1]    ; KEY[1]     ; 0.523 ; 0.523 ; Rise       ; KEY[1]          ;
+;  SW[2]    ; KEY[1]     ; 0.146 ; 0.146 ; Rise       ; KEY[1]          ;
+;  SW[3]    ; KEY[1]     ; 1.677 ; 1.677 ; Rise       ; KEY[1]          ;
+;  SW[5]    ; KEY[1]     ; 2.261 ; 2.261 ; Rise       ; KEY[1]          ;
+;  SW[8]    ; KEY[1]     ; 2.468 ; 2.468 ; Rise       ; KEY[1]          ;
+;  SW[9]    ; KEY[1]     ; 2.397 ; 2.397 ; Rise       ; KEY[1]          ;
+; SW[*]     ; KEY[2]     ; 6.344 ; 6.344 ; Rise       ; KEY[2]          ;
+;  SW[0]    ; KEY[2]     ; 4.309 ; 4.309 ; Rise       ; KEY[2]          ;
+;  SW[1]    ; KEY[2]     ; 4.467 ; 4.467 ; Rise       ; KEY[2]          ;
+;  SW[2]    ; KEY[2]     ; 4.021 ; 4.021 ; Rise       ; KEY[2]          ;
+;  SW[3]    ; KEY[2]     ; 5.078 ; 5.078 ; Rise       ; KEY[2]          ;
+;  SW[6]    ; KEY[2]     ; 1.885 ; 1.885 ; Rise       ; KEY[2]          ;
+;  SW[8]    ; KEY[2]     ; 2.312 ; 2.312 ; Rise       ; KEY[2]          ;
+;  SW[9]    ; KEY[2]     ; 6.344 ; 6.344 ; Rise       ; KEY[2]          ;
+; SW[*]     ; KEY[3]     ; 6.830 ; 6.830 ; Rise       ; KEY[3]          ;
+;  SW[0]    ; KEY[3]     ; 4.795 ; 4.795 ; Rise       ; KEY[3]          ;
+;  SW[1]    ; KEY[3]     ; 4.953 ; 4.953 ; Rise       ; KEY[3]          ;
+;  SW[2]    ; KEY[3]     ; 4.507 ; 4.507 ; Rise       ; KEY[3]          ;
+;  SW[3]    ; KEY[3]     ; 5.564 ; 5.564 ; Rise       ; KEY[3]          ;
+;  SW[7]    ; KEY[3]     ; 1.161 ; 1.161 ; Rise       ; KEY[3]          ;
+;  SW[8]    ; KEY[3]     ; 1.975 ; 1.975 ; Rise       ; KEY[3]          ;
+;  SW[9]    ; KEY[3]     ; 6.830 ; 6.830 ; Rise       ; KEY[3]          ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Hold Times                                                              ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; SW[*]     ; KEY[0]     ; -0.343 ; -0.343 ; Rise       ; KEY[0]          ;
+;  SW[0]    ; KEY[0]     ; -0.571 ; -0.571 ; Rise       ; KEY[0]          ;
+;  SW[1]    ; KEY[0]     ; -0.343 ; -0.343 ; Rise       ; KEY[0]          ;
+;  SW[2]    ; KEY[0]     ; -0.573 ; -0.573 ; Rise       ; KEY[0]          ;
+;  SW[3]    ; KEY[0]     ; -0.855 ; -0.855 ; Rise       ; KEY[0]          ;
+;  SW[4]    ; KEY[0]     ; -1.399 ; -1.399 ; Rise       ; KEY[0]          ;
+;  SW[8]    ; KEY[0]     ; -1.322 ; -1.322 ; Rise       ; KEY[0]          ;
+;  SW[9]    ; KEY[0]     ; -0.913 ; -0.913 ; Rise       ; KEY[0]          ;
+; SW[*]     ; KEY[1]     ; 0.102  ; 0.102  ; Rise       ; KEY[1]          ;
+;  SW[0]    ; KEY[1]     ; 0.083  ; 0.083  ; Rise       ; KEY[1]          ;
+;  SW[1]    ; KEY[1]     ; -0.275 ; -0.275 ; Rise       ; KEY[1]          ;
+;  SW[2]    ; KEY[1]     ; 0.102  ; 0.102  ; Rise       ; KEY[1]          ;
+;  SW[3]    ; KEY[1]     ; -1.429 ; -1.429 ; Rise       ; KEY[1]          ;
+;  SW[5]    ; KEY[1]     ; -2.013 ; -2.013 ; Rise       ; KEY[1]          ;
+;  SW[8]    ; KEY[1]     ; -1.191 ; -1.191 ; Rise       ; KEY[1]          ;
+;  SW[9]    ; KEY[1]     ; -0.870 ; -0.870 ; Rise       ; KEY[1]          ;
+; SW[*]     ; KEY[2]     ; -0.928 ; -0.928 ; Rise       ; KEY[2]          ;
+;  SW[0]    ; KEY[2]     ; -1.389 ; -1.389 ; Rise       ; KEY[2]          ;
+;  SW[1]    ; KEY[2]     ; -1.152 ; -1.152 ; Rise       ; KEY[2]          ;
+;  SW[2]    ; KEY[2]     ; -1.315 ; -1.315 ; Rise       ; KEY[2]          ;
+;  SW[3]    ; KEY[2]     ; -1.870 ; -1.870 ; Rise       ; KEY[2]          ;
+;  SW[6]    ; KEY[2]     ; -1.345 ; -1.345 ; Rise       ; KEY[2]          ;
+;  SW[8]    ; KEY[2]     ; -0.928 ; -0.928 ; Rise       ; KEY[2]          ;
+;  SW[9]    ; KEY[2]     ; -2.048 ; -2.048 ; Rise       ; KEY[2]          ;
+; SW[*]     ; KEY[3]     ; -0.569 ; -0.569 ; Rise       ; KEY[3]          ;
+;  SW[0]    ; KEY[3]     ; -1.762 ; -1.762 ; Rise       ; KEY[3]          ;
+;  SW[1]    ; KEY[3]     ; -1.610 ; -1.610 ; Rise       ; KEY[3]          ;
+;  SW[2]    ; KEY[3]     ; -1.243 ; -1.243 ; Rise       ; KEY[3]          ;
+;  SW[3]    ; KEY[3]     ; -2.173 ; -2.173 ; Rise       ; KEY[3]          ;
+;  SW[7]    ; KEY[3]     ; -0.569 ; -0.569 ; Rise       ; KEY[3]          ;
+;  SW[8]    ; KEY[3]     ; -0.626 ; -0.626 ; Rise       ; KEY[3]          ;
+;  SW[9]    ; KEY[3]     ; -2.209 ; -2.209 ; Rise       ; KEY[3]          ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Clock to Output Times                                                   ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; HEX3[*]   ; KEY[0]     ; 12.445 ; 12.445 ; Rise       ; KEY[0]          ;
+;  HEX3[0]  ; KEY[0]     ; 12.252 ; 12.252 ; Rise       ; KEY[0]          ;
+;  HEX3[1]  ; KEY[0]     ; 12.445 ; 12.445 ; Rise       ; KEY[0]          ;
+;  HEX3[2]  ; KEY[0]     ; 12.444 ; 12.444 ; Rise       ; KEY[0]          ;
+;  HEX3[3]  ; KEY[0]     ; 12.279 ; 12.279 ; Rise       ; KEY[0]          ;
+;  HEX3[4]  ; KEY[0]     ; 12.263 ; 12.263 ; Rise       ; KEY[0]          ;
+;  HEX3[5]  ; KEY[0]     ; 11.922 ; 11.922 ; Rise       ; KEY[0]          ;
+;  HEX3[6]  ; KEY[0]     ; 12.270 ; 12.270 ; Rise       ; KEY[0]          ;
+; HEX2[*]   ; KEY[1]     ; 12.725 ; 12.725 ; Rise       ; KEY[1]          ;
+;  HEX2[0]  ; KEY[1]     ; 12.334 ; 12.334 ; Rise       ; KEY[1]          ;
+;  HEX2[1]  ; KEY[1]     ; 12.696 ; 12.696 ; Rise       ; KEY[1]          ;
+;  HEX2[2]  ; KEY[1]     ; 12.686 ; 12.686 ; Rise       ; KEY[1]          ;
+;  HEX2[3]  ; KEY[1]     ; 12.725 ; 12.725 ; Rise       ; KEY[1]          ;
+;  HEX2[4]  ; KEY[1]     ; 12.710 ; 12.710 ; Rise       ; KEY[1]          ;
+;  HEX2[5]  ; KEY[1]     ; 12.703 ; 12.703 ; Rise       ; KEY[1]          ;
+;  HEX2[6]  ; KEY[1]     ; 12.716 ; 12.716 ; Rise       ; KEY[1]          ;
+; HEX0[*]   ; KEY[2]     ; 14.081 ; 14.081 ; Rise       ; KEY[2]          ;
+;  HEX0[0]  ; KEY[2]     ; 12.270 ; 12.270 ; Rise       ; KEY[2]          ;
+;  HEX0[1]  ; KEY[2]     ; 12.298 ; 12.298 ; Rise       ; KEY[2]          ;
+;  HEX0[2]  ; KEY[2]     ; 13.456 ; 13.456 ; Rise       ; KEY[2]          ;
+;  HEX0[3]  ; KEY[2]     ; 14.081 ; 14.081 ; Rise       ; KEY[2]          ;
+;  HEX0[4]  ; KEY[2]     ; 12.651 ; 12.651 ; Rise       ; KEY[2]          ;
+;  HEX0[5]  ; KEY[2]     ; 12.631 ; 12.631 ; Rise       ; KEY[2]          ;
+;  HEX0[6]  ; KEY[2]     ; 13.437 ; 13.437 ; Rise       ; KEY[2]          ;
+; HEX1[*]   ; KEY[2]     ; 12.358 ; 12.358 ; Rise       ; KEY[2]          ;
+;  HEX1[0]  ; KEY[2]     ; 11.520 ; 11.520 ; Rise       ; KEY[2]          ;
+;  HEX1[1]  ; KEY[2]     ; 11.308 ; 11.308 ; Rise       ; KEY[2]          ;
+;  HEX1[2]  ; KEY[2]     ; 11.117 ; 11.117 ; Rise       ; KEY[2]          ;
+;  HEX1[3]  ; KEY[2]     ; 12.195 ; 12.195 ; Rise       ; KEY[2]          ;
+;  HEX1[4]  ; KEY[2]     ; 11.208 ; 11.208 ; Rise       ; KEY[2]          ;
+;  HEX1[5]  ; KEY[2]     ; 11.792 ; 11.792 ; Rise       ; KEY[2]          ;
+;  HEX1[6]  ; KEY[2]     ; 12.358 ; 12.358 ; Rise       ; KEY[2]          ;
+; LEDR[*]   ; KEY[2]     ; 7.586  ; 7.586  ; Rise       ; KEY[2]          ;
+;  LEDR[0]  ; KEY[2]     ; 6.873  ; 6.873  ; Rise       ; KEY[2]          ;
+;  LEDR[1]  ; KEY[2]     ; 6.658  ; 6.658  ; Rise       ; KEY[2]          ;
+;  LEDR[2]  ; KEY[2]     ; 7.586  ; 7.586  ; Rise       ; KEY[2]          ;
+;  LEDR[3]  ; KEY[2]     ; 7.544  ; 7.544  ; Rise       ; KEY[2]          ;
+; LEDG[*]   ; KEY[3]     ; 7.199  ; 7.199  ; Rise       ; KEY[3]          ;
+;  LEDG[0]  ; KEY[3]     ; 7.187  ; 7.187  ; Rise       ; KEY[3]          ;
+;  LEDG[1]  ; KEY[3]     ; 7.199  ; 7.199  ; Rise       ; KEY[3]          ;
+;  LEDG[2]  ; KEY[3]     ; 7.163  ; 7.163  ; Rise       ; KEY[3]          ;
+;  LEDG[3]  ; KEY[3]     ; 7.190  ; 7.190  ; Rise       ; KEY[3]          ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Minimum Clock to Output Times                                           ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; HEX3[*]   ; KEY[0]     ; 10.279 ; 10.279 ; Rise       ; KEY[0]          ;
+;  HEX3[0]  ; KEY[0]     ; 10.608 ; 10.608 ; Rise       ; KEY[0]          ;
+;  HEX3[1]  ; KEY[0]     ; 10.810 ; 10.810 ; Rise       ; KEY[0]          ;
+;  HEX3[2]  ; KEY[0]     ; 10.773 ; 10.773 ; Rise       ; KEY[0]          ;
+;  HEX3[3]  ; KEY[0]     ; 10.636 ; 10.636 ; Rise       ; KEY[0]          ;
+;  HEX3[4]  ; KEY[0]     ; 10.623 ; 10.623 ; Rise       ; KEY[0]          ;
+;  HEX3[5]  ; KEY[0]     ; 10.279 ; 10.279 ; Rise       ; KEY[0]          ;
+;  HEX3[6]  ; KEY[0]     ; 10.628 ; 10.628 ; Rise       ; KEY[0]          ;
+; HEX2[*]   ; KEY[1]     ; 9.967  ; 9.967  ; Rise       ; KEY[1]          ;
+;  HEX2[0]  ; KEY[1]     ; 9.967  ; 9.967  ; Rise       ; KEY[1]          ;
+;  HEX2[1]  ; KEY[1]     ; 10.327 ; 10.327 ; Rise       ; KEY[1]          ;
+;  HEX2[2]  ; KEY[1]     ; 10.343 ; 10.343 ; Rise       ; KEY[1]          ;
+;  HEX2[3]  ; KEY[1]     ; 10.349 ; 10.349 ; Rise       ; KEY[1]          ;
+;  HEX2[4]  ; KEY[1]     ; 10.334 ; 10.334 ; Rise       ; KEY[1]          ;
+;  HEX2[5]  ; KEY[1]     ; 10.328 ; 10.328 ; Rise       ; KEY[1]          ;
+;  HEX2[6]  ; KEY[1]     ; 10.345 ; 10.345 ; Rise       ; KEY[1]          ;
+; HEX0[*]   ; KEY[2]     ; 10.648 ; 10.648 ; Rise       ; KEY[2]          ;
+;  HEX0[0]  ; KEY[2]     ; 10.648 ; 10.648 ; Rise       ; KEY[2]          ;
+;  HEX0[1]  ; KEY[2]     ; 10.673 ; 10.673 ; Rise       ; KEY[2]          ;
+;  HEX0[2]  ; KEY[2]     ; 11.484 ; 11.484 ; Rise       ; KEY[2]          ;
+;  HEX0[3]  ; KEY[2]     ; 10.900 ; 10.900 ; Rise       ; KEY[2]          ;
+;  HEX0[4]  ; KEY[2]     ; 11.031 ; 11.031 ; Rise       ; KEY[2]          ;
+;  HEX0[5]  ; KEY[2]     ; 11.040 ; 11.040 ; Rise       ; KEY[2]          ;
+;  HEX0[6]  ; KEY[2]     ; 11.505 ; 11.505 ; Rise       ; KEY[2]          ;
+; HEX1[*]   ; KEY[2]     ; 9.826  ; 9.826  ; Rise       ; KEY[2]          ;
+;  HEX1[0]  ; KEY[2]     ; 10.265 ; 10.265 ; Rise       ; KEY[2]          ;
+;  HEX1[1]  ; KEY[2]     ; 10.021 ; 10.021 ; Rise       ; KEY[2]          ;
+;  HEX1[2]  ; KEY[2]     ; 9.826  ; 9.826  ; Rise       ; KEY[2]          ;
+;  HEX1[3]  ; KEY[2]     ; 10.911 ; 10.911 ; Rise       ; KEY[2]          ;
+;  HEX1[4]  ; KEY[2]     ; 9.963  ; 9.963  ; Rise       ; KEY[2]          ;
+;  HEX1[5]  ; KEY[2]     ; 10.541 ; 10.541 ; Rise       ; KEY[2]          ;
+;  HEX1[6]  ; KEY[2]     ; 11.070 ; 11.070 ; Rise       ; KEY[2]          ;
+; LEDR[*]   ; KEY[2]     ; 6.658  ; 6.658  ; Rise       ; KEY[2]          ;
+;  LEDR[0]  ; KEY[2]     ; 6.873  ; 6.873  ; Rise       ; KEY[2]          ;
+;  LEDR[1]  ; KEY[2]     ; 6.658  ; 6.658  ; Rise       ; KEY[2]          ;
+;  LEDR[2]  ; KEY[2]     ; 7.586  ; 7.586  ; Rise       ; KEY[2]          ;
+;  LEDR[3]  ; KEY[2]     ; 7.544  ; 7.544  ; Rise       ; KEY[2]          ;
+; LEDG[*]   ; KEY[3]     ; 7.163  ; 7.163  ; Rise       ; KEY[3]          ;
+;  LEDG[0]  ; KEY[3]     ; 7.187  ; 7.187  ; Rise       ; KEY[3]          ;
+;  LEDG[1]  ; KEY[3]     ; 7.199  ; 7.199  ; Rise       ; KEY[3]          ;
+;  LEDG[2]  ; KEY[3]     ; 7.163  ; 7.163  ; Rise       ; KEY[3]          ;
+;  LEDG[3]  ; KEY[3]     ; 7.190  ; 7.190  ; Rise       ; KEY[3]          ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++--------------------------------------------------------------+
+; Propagation Delay                                            ;
++------------+-------------+--------+--------+--------+--------+
+; Input Port ; Output Port ; RR     ; RF     ; FR     ; FF     ;
++------------+-------------+--------+--------+--------+--------+
+; SW[0]      ; HEX0[0]     ; 9.940  ; 9.940  ; 9.940  ; 9.940  ;
+; SW[0]      ; HEX0[1]     ; 9.967  ; 9.967  ; 9.967  ; 9.967  ;
+; SW[0]      ; HEX0[2]     ;        ; 11.124 ; 11.124 ;        ;
+; SW[0]      ; HEX0[3]     ; 11.050 ; 11.050 ; 11.050 ; 11.050 ;
+; SW[0]      ; HEX0[4]     ; 10.328 ;        ;        ; 10.328 ;
+; SW[0]      ; HEX0[5]     ; 10.333 ;        ;        ; 10.333 ;
+; SW[0]      ; HEX0[6]     ; 11.110 ; 10.798 ; 10.798 ; 11.110 ;
+; SW[1]      ; HEX0[0]     ; 9.400  ; 9.400  ; 9.400  ; 9.400  ;
+; SW[1]      ; HEX0[1]     ; 9.425  ; 9.425  ; 9.425  ; 9.425  ;
+; SW[1]      ; HEX0[2]     ; 11.337 ; 10.583 ; 10.583 ; 11.337 ;
+; SW[1]      ; HEX0[3]     ; 12.074 ; 12.074 ; 12.074 ; 12.074 ;
+; SW[1]      ; HEX0[4]     ;        ; 9.783  ; 9.783  ;        ;
+; SW[1]      ; HEX0[5]     ; 9.792  ; 9.792  ; 9.792  ; 9.792  ;
+; SW[1]      ; HEX0[6]     ; 10.564 ; 10.564 ; 10.564 ; 10.564 ;
+; SW[2]      ; HEX0[0]     ; 10.963 ; 10.963 ; 10.963 ; 10.963 ;
+; SW[2]      ; HEX0[1]     ; 10.991 ;        ;        ; 10.991 ;
+; SW[2]      ; HEX0[2]     ; 12.149 ; 11.735 ; 11.735 ; 12.149 ;
+; SW[2]      ; HEX0[3]     ; 10.872 ; 10.872 ; 10.872 ; 10.872 ;
+; SW[2]      ; HEX0[4]     ; 11.344 ; 11.344 ; 11.344 ; 11.344 ;
+; SW[2]      ; HEX0[5]     ; 11.324 ; 11.324 ; 11.324 ; 11.324 ;
+; SW[2]      ; HEX0[6]     ; 12.130 ; 12.130 ; 12.130 ; 12.130 ;
+; SW[3]      ; HEX0[0]     ; 11.429 ; 11.429 ; 11.429 ; 11.429 ;
+; SW[3]      ; HEX0[1]     ; 11.491 ; 11.491 ; 11.491 ; 11.491 ;
+; SW[3]      ; HEX0[2]     ; 12.646 ; 12.207 ; 12.207 ; 12.646 ;
+; SW[3]      ; HEX0[3]     ; 12.565 ; 12.565 ; 12.565 ; 12.565 ;
+; SW[3]      ; HEX0[4]     ;        ; 11.815 ; 11.815 ;        ;
+; SW[3]      ; HEX0[5]     ; 11.804 ; 11.804 ; 11.804 ; 11.804 ;
+; SW[3]      ; HEX0[6]     ; 12.320 ; 11.814 ; 11.814 ; 12.320 ;
+; SW[9]      ; HEX0[0]     ; 11.929 ; 11.929 ; 11.929 ; 11.929 ;
+; SW[9]      ; HEX0[1]     ; 11.957 ; 11.957 ; 11.957 ; 11.957 ;
+; SW[9]      ; HEX0[2]     ; 13.214 ; 13.214 ; 13.214 ; 13.214 ;
+; SW[9]      ; HEX0[3]     ; 13.951 ; 13.951 ; 13.951 ; 13.951 ;
+; SW[9]      ; HEX0[4]     ; 12.310 ; 12.310 ; 12.310 ; 12.310 ;
+; SW[9]      ; HEX0[5]     ; 12.290 ; 12.290 ; 12.290 ; 12.290 ;
+; SW[9]      ; HEX0[6]     ; 13.096 ; 13.096 ; 13.096 ; 13.096 ;
++------------+-------------+--------+--------+--------+--------+
+
+
++--------------------------------------------------------------+
+; Minimum Propagation Delay                                    ;
++------------+-------------+--------+--------+--------+--------+
+; Input Port ; Output Port ; RR     ; RF     ; FR     ; FF     ;
++------------+-------------+--------+--------+--------+--------+
+; SW[0]      ; HEX0[0]     ; 9.940  ; 9.940  ; 9.940  ; 9.940  ;
+; SW[0]      ; HEX0[1]     ; 9.967  ; 9.967  ; 9.967  ; 9.967  ;
+; SW[0]      ; HEX0[2]     ;        ; 10.777 ; 10.777 ;        ;
+; SW[0]      ; HEX0[3]     ; 10.541 ; 10.541 ; 10.541 ; 10.541 ;
+; SW[0]      ; HEX0[4]     ; 10.328 ;        ;        ; 10.328 ;
+; SW[0]      ; HEX0[5]     ; 10.333 ;        ;        ; 10.333 ;
+; SW[0]      ; HEX0[6]     ; 11.110 ; 10.798 ; 10.798 ; 11.110 ;
+; SW[1]      ; HEX0[0]     ; 9.400  ; 9.400  ; 9.400  ; 9.400  ;
+; SW[1]      ; HEX0[1]     ; 9.425  ; 9.425  ; 9.425  ; 9.425  ;
+; SW[1]      ; HEX0[2]     ; 10.236 ; 10.583 ; 10.583 ; 10.236 ;
+; SW[1]      ; HEX0[3]     ; 9.652  ; 9.652  ; 9.652  ; 9.652  ;
+; SW[1]      ; HEX0[4]     ;        ; 9.783  ; 9.783  ;        ;
+; SW[1]      ; HEX0[5]     ; 9.792  ; 9.792  ; 9.792  ; 9.792  ;
+; SW[1]      ; HEX0[6]     ; 10.564 ; 10.257 ; 10.257 ; 10.564 ;
+; SW[2]      ; HEX0[0]     ; 10.963 ; 10.963 ; 10.963 ; 10.963 ;
+; SW[2]      ; HEX0[1]     ; 10.991 ;        ;        ; 10.991 ;
+; SW[2]      ; HEX0[2]     ; 10.101 ; 11.735 ; 11.735 ; 10.101 ;
+; SW[2]      ; HEX0[3]     ; 10.838 ; 10.838 ; 10.838 ; 10.838 ;
+; SW[2]      ; HEX0[4]     ; 11.344 ; 11.344 ; 11.344 ; 11.344 ;
+; SW[2]      ; HEX0[5]     ; 11.324 ; 11.324 ; 11.324 ; 11.324 ;
+; SW[2]      ; HEX0[6]     ; 11.823 ; 12.130 ; 12.130 ; 11.823 ;
+; SW[3]      ; HEX0[0]     ; 11.429 ; 11.429 ; 11.429 ; 11.429 ;
+; SW[3]      ; HEX0[1]     ; 11.491 ; 11.491 ; 11.491 ; 11.491 ;
+; SW[3]      ; HEX0[2]     ; 11.834 ; 12.207 ; 12.207 ; 11.834 ;
+; SW[3]      ; HEX0[3]     ; 12.565 ; 12.565 ; 12.565 ; 12.565 ;
+; SW[3]      ; HEX0[4]     ;        ; 11.815 ; 11.815 ;        ;
+; SW[3]      ; HEX0[5]     ; 11.804 ; 11.804 ; 11.804 ; 11.804 ;
+; SW[3]      ; HEX0[6]     ; 12.320 ; 11.814 ; 11.814 ; 12.320 ;
+; SW[9]      ; HEX0[0]     ; 10.901 ; 10.901 ; 10.901 ; 10.901 ;
+; SW[9]      ; HEX0[1]     ; 10.928 ; 10.928 ; 10.928 ; 10.928 ;
+; SW[9]      ; HEX0[2]     ; 11.425 ; 11.425 ; 11.425 ; 11.425 ;
+; SW[9]      ; HEX0[3]     ; 11.502 ; 11.502 ; 11.502 ; 11.502 ;
+; SW[9]      ; HEX0[4]     ; 11.289 ; 11.289 ; 11.289 ; 11.289 ;
+; SW[9]      ; HEX0[5]     ; 11.294 ; 11.294 ; 11.294 ; 11.294 ;
+; SW[9]      ; HEX0[6]     ; 11.759 ; 11.759 ; 11.759 ; 11.759 ;
++------------+-------------+--------+--------+--------+--------+
+
+
++---------------------------------+
+; Fast Model Setup Summary        ;
++--------+--------+---------------+
+; Clock  ; Slack  ; End Point TNS ;
++--------+--------+---------------+
+; KEY[3] ; -1.250 ; -4.450        ;
+; KEY[2] ; -1.099 ; -3.227        ;
+; KEY[0] ; 0.132  ; 0.000         ;
+; KEY[1] ; 0.146  ; 0.000         ;
++--------+--------+---------------+
+
+
++--------------------------------+
+; Fast Model Hold Summary        ;
++--------+-------+---------------+
+; Clock  ; Slack ; End Point TNS ;
++--------+-------+---------------+
+; KEY[3] ; 0.215 ; 0.000         ;
+; KEY[1] ; 0.445 ; 0.000         ;
+; KEY[0] ; 0.512 ; 0.000         ;
+; KEY[2] ; 0.563 ; 0.000         ;
++--------+-------+---------------+
+
+
+-------------------------------
+; Fast Model Recovery Summary ;
+-------------------------------
+No paths to report.
+
+
+------------------------------
+; Fast Model Removal Summary ;
+------------------------------
+No paths to report.
+
+
++----------------------------------------+
+; Fast Model Minimum Pulse Width Summary ;
++--------+--------+----------------------+
+; Clock  ; Slack  ; End Point TNS        ;
++--------+--------+----------------------+
+; KEY[0] ; -1.222 ; -5.222               ;
+; KEY[1] ; -1.222 ; -5.222               ;
+; KEY[2] ; -1.222 ; -5.222               ;
+; KEY[3] ; -1.222 ; -5.222               ;
++--------+--------+----------------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Setup: 'KEY[3]'                                                                                                                                       ;
++--------+-----------------------------------------+-----------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node                               ; To Node                                 ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+-----------------------------------------+-----------------------------------------+--------------+-------------+--------------+------------+------------+
+; -1.250 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[2]       ; KEY[3]      ; 1.000        ; 0.099      ; 2.381      ;
+; -1.208 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[2]       ; KEY[3]      ; 1.000        ; -0.010     ; 2.230      ;
+; -1.193 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[2]       ; KEY[3]      ; 1.000        ; -0.010     ; 2.215      ;
+; -1.166 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[2]       ; KEY[3]      ; 1.000        ; 0.096      ; 2.294      ;
+; -1.137 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[2]       ; KEY[3]      ; 1.000        ; -0.010     ; 2.159      ;
+; -1.124 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[2]       ; KEY[3]      ; 1.000        ; -0.013     ; 2.143      ;
+; -1.109 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[2]       ; KEY[3]      ; 1.000        ; -0.013     ; 2.128      ;
+; -1.102 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[2]       ; KEY[3]      ; 1.000        ; 0.096      ; 2.230      ;
+; -1.060 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[2]       ; KEY[3]      ; 1.000        ; -0.013     ; 2.079      ;
+; -1.053 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[2]       ; KEY[3]      ; 1.000        ; -0.013     ; 2.072      ;
+; -1.045 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[2]       ; KEY[3]      ; 1.000        ; -0.013     ; 2.064      ;
+; -0.989 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[2]       ; KEY[3]      ; 1.000        ; -0.013     ; 2.008      ;
+; -0.932 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[2]       ; KEY[3]      ; 1.000        ; 0.096      ; 2.060      ;
+; -0.890 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[2]       ; KEY[3]      ; 1.000        ; -0.013     ; 1.909      ;
+; -0.875 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[2]       ; KEY[3]      ; 1.000        ; -0.013     ; 1.894      ;
+; -0.819 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[2]       ; KEY[3]      ; 1.000        ; -0.013     ; 1.838      ;
+; -0.699 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[3]       ; KEY[3]      ; 1.000        ; 0.003      ; 1.734      ;
+; -0.615 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[3]       ; KEY[3]      ; 1.000        ; 0.000      ; 1.647      ;
+; -0.551 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[3]       ; KEY[3]      ; 1.000        ; 0.000      ; 1.583      ;
+; -0.546 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.108      ; 1.686      ;
+; -0.462 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.105      ; 1.599      ;
+; -0.398 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.105      ; 1.535      ;
+; -0.381 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[3]       ; KEY[3]      ; 1.000        ; 0.000      ; 1.413      ;
+; -0.376 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.136      ; 1.544      ;
+; -0.341 ; bus_ula:inst|registrador_4bits:A|inst2  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.231      ; 1.604      ;
+; -0.292 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.133      ; 1.457      ;
+; -0.283 ; bus_ula:inst|registrador_4bits:B|inst2  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.108      ; 1.423      ;
+; -0.282 ; bus_ula:inst|registrador_4bits:B|inst1  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.108      ; 1.422      ;
+; -0.257 ; bus_ula:inst|registrador_4bits:A|inst2  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.228      ; 1.517      ;
+; -0.228 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.133      ; 1.393      ;
+; -0.228 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.105      ; 1.365      ;
+; -0.212 ; bus_ula:inst|registrador_4bits:B|inst1  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.105      ; 1.349      ;
+; -0.198 ; bus_ula:inst|registrador_4bits:B|inst2  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.105      ; 1.335      ;
+; -0.193 ; bus_ula:inst|registrador_4bits:A|inst2  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.228      ; 1.453      ;
+; -0.185 ; bus_ula:inst|registrador_4bits:A|inst   ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.136      ; 1.353      ;
+; -0.174 ; bus_ula:inst|registrador_4bits:A|inst   ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.133      ; 1.339      ;
+; -0.150 ; bus_ula:inst|registrador_4bits:A|inst1  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.136      ; 1.318      ;
+; -0.148 ; bus_ula:inst|registrador_4bits:B|inst1  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.105      ; 1.285      ;
+; -0.134 ; bus_ula:inst|registrador_4bits:B|inst2  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.105      ; 1.271      ;
+; -0.079 ; bus_ula:inst|registrador_4bits:A|inst1  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.133      ; 1.244      ;
+; -0.058 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.133      ; 1.223      ;
+; -0.024 ; bus_ula:inst|registrador_4bits:B|inst   ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.108      ; 1.164      ;
+; -0.023 ; bus_ula:inst|registrador_4bits:A|inst2  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.228      ; 1.283      ;
+; -0.015 ; bus_ula:inst|registrador_4bits:A|inst1  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.133      ; 1.180      ;
+; -0.012 ; bus_ula:inst|registrador_4bits:B|inst   ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.105      ; 1.149      ;
+; 0.022  ; bus_ula:inst|registrador_4bits:B|inst1  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.105      ; 1.115      ;
+; 0.027  ; bus_ula:inst|registrador_4bits:A|inst   ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.133      ; 1.138      ;
+; 0.036  ; bus_ula:inst|registrador_4bits:B|inst2  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.105      ; 1.101      ;
+; 0.085  ; bus_ula:inst|registrador_4bits:A|inst   ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.133      ; 1.080      ;
+; 0.155  ; bus_ula:inst|registrador_4bits:A|inst1  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[0]       ; KEY[3]      ; 1.000        ; 0.133      ; 1.010      ;
+; 0.195  ; bus_ula:inst|registrador_4bits:B|inst   ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.105      ; 0.942      ;
+; 0.366  ; bus_ula:inst|registrador_4bits:B|inst   ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[1]       ; KEY[3]      ; 1.000        ; 0.105      ; 0.771      ;
+; 0.665  ; bus_ula:inst|registrador_4bits:FL|inst3 ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[3]       ; KEY[3]      ; 1.000        ; 0.000      ; 0.367      ;
++--------+-----------------------------------------+-----------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Setup: 'KEY[2]'                                                                                                                                       ;
++--------+-----------------------------------------+-----------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack  ; From Node                               ; To Node                                 ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++--------+-----------------------------------------+-----------------------------------------+--------------+-------------+--------------+------------+------------+
+; -1.099 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[2]       ; KEY[2]      ; 1.000        ; 0.109      ; 2.240      ;
+; -1.057 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[2]       ; KEY[2]      ; 1.000        ; 0.000      ; 2.089      ;
+; -1.042 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[2]       ; KEY[2]      ; 1.000        ; 0.000      ; 2.074      ;
+; -0.986 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[2]       ; KEY[2]      ; 1.000        ; 0.000      ; 2.018      ;
+; -0.936 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[2]       ; KEY[2]      ; 1.000        ; 0.000      ; 1.968      ;
+; -0.894 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[2]       ; KEY[2]      ; 1.000        ; -0.109     ; 1.817      ;
+; -0.879 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[2]       ; KEY[2]      ; 1.000        ; -0.109     ; 1.802      ;
+; -0.823 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[2]       ; KEY[2]      ; 1.000        ; -0.109     ; 1.746      ;
+; -0.666 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[2]       ; KEY[2]      ; 1.000        ; 0.109      ; 1.807      ;
+; -0.624 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[2]       ; KEY[2]      ; 1.000        ; 0.000      ; 1.656      ;
+; -0.609 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[2]       ; KEY[2]      ; 1.000        ; 0.000      ; 1.641      ;
+; -0.553 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[2]       ; KEY[2]      ; 1.000        ; 0.000      ; 1.585      ;
+; -0.548 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[3]       ; KEY[2]      ; 1.000        ; 0.013      ; 1.593      ;
+; -0.526 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:AC|inst3 ; KEY[2]       ; KEY[2]      ; 1.000        ; 0.109      ; 1.667      ;
+; -0.509 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:AC|inst3 ; KEY[2]       ; KEY[2]      ; 1.000        ; 0.000      ; 1.541      ;
+; -0.486 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:AC|inst3 ; KEY[2]       ; KEY[2]      ; 1.000        ; 0.000      ; 1.518      ;
+; -0.484 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:AC|inst3 ; KEY[2]       ; KEY[2]      ; 1.000        ; 0.000      ; 1.516      ;
+; -0.395 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[1]       ; KEY[2]      ; 1.000        ; 0.118      ; 1.545      ;
+; -0.385 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[3]       ; KEY[2]      ; 1.000        ; -0.096     ; 1.321      ;
+; -0.232 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[1]       ; KEY[2]      ; 1.000        ; 0.009      ; 1.273      ;
+; -0.225 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[0]       ; KEY[2]      ; 1.000        ; 0.146      ; 1.403      ;
+; -0.190 ; bus_ula:inst|registrador_4bits:A|inst2  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[0]       ; KEY[2]      ; 1.000        ; 0.241      ; 1.463      ;
+; -0.145 ; bus_ula:inst|registrador_4bits:B|inst1  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[1]       ; KEY[2]      ; 1.000        ; 0.118      ; 1.295      ;
+; -0.131 ; bus_ula:inst|registrador_4bits:B|inst2  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[1]       ; KEY[2]      ; 1.000        ; 0.118      ; 1.281      ;
+; -0.115 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[3]       ; KEY[2]      ; 1.000        ; 0.013      ; 1.160      ;
+; -0.107 ; bus_ula:inst|registrador_4bits:A|inst   ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[0]       ; KEY[2]      ; 1.000        ; 0.146      ; 1.285      ;
+; -0.062 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[0]       ; KEY[2]      ; 1.000        ; 0.037      ; 1.131      ;
+; -0.043 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:AC|inst3 ; KEY[1]       ; KEY[2]      ; 1.000        ; 0.118      ; 1.193      ;
+; -0.027 ; bus_ula:inst|registrador_4bits:A|inst2  ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[0]       ; KEY[2]      ; 1.000        ; 0.132      ; 1.191      ;
+; -0.012 ; bus_ula:inst|registrador_4bits:A|inst1  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[0]       ; KEY[2]      ; 1.000        ; 0.146      ; 1.190      ;
+; 0.025  ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:AC|inst3 ; KEY[3]       ; KEY[2]      ; 1.000        ; 0.013      ; 1.020      ;
+; 0.031  ; bus_ula:inst|registrador_4bits:B|inst2  ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[1]       ; KEY[2]      ; 1.000        ; 0.009      ; 1.010      ;
+; 0.038  ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[1]       ; KEY[2]      ; 1.000        ; 0.118      ; 1.112      ;
+; 0.055  ; bus_ula:inst|registrador_4bits:B|inst   ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[1]       ; KEY[2]      ; 1.000        ; 0.118      ; 1.095      ;
+; 0.168  ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:AC|inst3 ; KEY[0]       ; KEY[2]      ; 1.000        ; 0.146      ; 1.010      ;
+; 0.208  ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[0]       ; KEY[2]      ; 1.000        ; 0.146      ; 0.970      ;
+; 0.243  ; bus_ula:inst|registrador_4bits:A|inst2  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[0]       ; KEY[2]      ; 1.000        ; 0.241      ; 1.030      ;
+; 0.288  ; bus_ula:inst|registrador_4bits:B|inst1  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[1]       ; KEY[2]      ; 1.000        ; 0.118      ; 0.862      ;
+; 0.302  ; bus_ula:inst|registrador_4bits:B|inst2  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[1]       ; KEY[2]      ; 1.000        ; 0.118      ; 0.848      ;
+; 0.317  ; bus_ula:inst|registrador_4bits:A|inst1  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[0]       ; KEY[2]      ; 1.000        ; 0.146      ; 0.861      ;
++--------+-----------------------------------------+-----------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Setup: 'KEY[0]'                                                                                                                                     ;
++-------+-----------------------------------------+----------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                               ; To Node                                ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+-----------------------------------------+----------------------------------------+--------------+-------------+--------------+------------+------------+
+; 0.132 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:A|inst1 ; KEY[2]       ; KEY[0]      ; 1.000        ; -0.146     ; 0.754      ;
+; 0.158 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:A|inst3 ; KEY[2]       ; KEY[0]      ; 1.000        ; -0.146     ; 0.728      ;
+; 0.253 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:A|inst2 ; KEY[2]       ; KEY[0]      ; 1.000        ; -0.132     ; 0.647      ;
+; 0.368 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:A|inst  ; KEY[2]       ; KEY[0]      ; 1.000        ; -0.146     ; 0.518      ;
++-------+-----------------------------------------+----------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Setup: 'KEY[1]'                                                                                                                                     ;
++-------+-----------------------------------------+----------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                               ; To Node                                ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+-----------------------------------------+----------------------------------------+--------------+-------------+--------------+------------+------------+
+; 0.146 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:B|inst  ; KEY[2]       ; KEY[1]      ; 1.000        ; -0.118     ; 0.768      ;
+; 0.289 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:B|inst2 ; KEY[2]       ; KEY[1]      ; 1.000        ; -0.009     ; 0.734      ;
+; 0.423 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:B|inst1 ; KEY[2]       ; KEY[1]      ; 1.000        ; -0.118     ; 0.491      ;
+; 0.435 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:B|inst3 ; KEY[2]       ; KEY[1]      ; 1.000        ; -0.118     ; 0.479      ;
++-------+-----------------------------------------+----------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Hold: 'KEY[3]'                                                                                                                                       ;
++-------+-----------------------------------------+-----------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                               ; To Node                                 ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+-----------------------------------------+-----------------------------------------+--------------+-------------+--------------+------------+------------+
+; 0.215 ; bus_ula:inst|registrador_4bits:FL|inst3 ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[3]       ; KEY[3]      ; 0.000        ; 0.000      ; 0.367      ;
+; 0.514 ; bus_ula:inst|registrador_4bits:B|inst   ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.105      ; 0.771      ;
+; 0.685 ; bus_ula:inst|registrador_4bits:B|inst   ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.105      ; 0.942      ;
+; 0.725 ; bus_ula:inst|registrador_4bits:A|inst1  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.133      ; 1.010      ;
+; 0.795 ; bus_ula:inst|registrador_4bits:A|inst   ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.133      ; 1.080      ;
+; 0.844 ; bus_ula:inst|registrador_4bits:B|inst2  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.105      ; 1.101      ;
+; 0.853 ; bus_ula:inst|registrador_4bits:A|inst   ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.133      ; 1.138      ;
+; 0.858 ; bus_ula:inst|registrador_4bits:B|inst1  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.105      ; 1.115      ;
+; 0.863 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.136      ; 1.151      ;
+; 0.892 ; bus_ula:inst|registrador_4bits:B|inst   ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.105      ; 1.149      ;
+; 0.895 ; bus_ula:inst|registrador_4bits:A|inst1  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.133      ; 1.180      ;
+; 0.903 ; bus_ula:inst|registrador_4bits:A|inst2  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.228      ; 1.283      ;
+; 0.904 ; bus_ula:inst|registrador_4bits:B|inst   ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.108      ; 1.164      ;
+; 0.936 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[2]       ; KEY[3]      ; 0.000        ; -0.013     ; 1.075      ;
+; 0.938 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.133      ; 1.223      ;
+; 0.959 ; bus_ula:inst|registrador_4bits:A|inst1  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.133      ; 1.244      ;
+; 0.969 ; bus_ula:inst|registrador_4bits:A|inst1  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.136      ; 1.257      ;
+; 1.006 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[3]       ; KEY[3]      ; 0.000        ; 0.003      ; 1.161      ;
+; 1.014 ; bus_ula:inst|registrador_4bits:B|inst2  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.105      ; 1.271      ;
+; 1.023 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[2]       ; KEY[3]      ; 0.000        ; -0.013     ; 1.162      ;
+; 1.028 ; bus_ula:inst|registrador_4bits:B|inst1  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.105      ; 1.285      ;
+; 1.040 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[2]       ; KEY[3]      ; 0.000        ; 0.096      ; 1.288      ;
+; 1.049 ; bus_ula:inst|registrador_4bits:B|inst2  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.108      ; 1.309      ;
+; 1.054 ; bus_ula:inst|registrador_4bits:A|inst   ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.133      ; 1.339      ;
+; 1.065 ; bus_ula:inst|registrador_4bits:A|inst   ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.136      ; 1.353      ;
+; 1.073 ; bus_ula:inst|registrador_4bits:A|inst2  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.228      ; 1.453      ;
+; 1.074 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.108      ; 1.334      ;
+; 1.078 ; bus_ula:inst|registrador_4bits:B|inst2  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.105      ; 1.335      ;
+; 1.092 ; bus_ula:inst|registrador_4bits:B|inst1  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.105      ; 1.349      ;
+; 1.093 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[2]       ; KEY[3]      ; 0.000        ; -0.013     ; 1.232      ;
+; 1.102 ; bus_ula:inst|registrador_4bits:B|inst1  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.108      ; 1.362      ;
+; 1.107 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[2]       ; KEY[3]      ; 0.000        ; -0.013     ; 1.246      ;
+; 1.108 ; bus_ula:inst|registrador_4bits:A|inst2  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.231      ; 1.491      ;
+; 1.108 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.133      ; 1.393      ;
+; 1.108 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.105      ; 1.365      ;
+; 1.129 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[2]       ; KEY[3]      ; 0.000        ; -0.013     ; 1.268      ;
+; 1.137 ; bus_ula:inst|registrador_4bits:A|inst2  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.228      ; 1.517      ;
+; 1.161 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[2]       ; KEY[3]      ; 0.000        ; -0.010     ; 1.303      ;
+; 1.172 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[0]       ; KEY[3]      ; 0.000        ; 0.133      ; 1.457      ;
+; 1.185 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[2]       ; KEY[3]      ; 0.000        ; 0.096      ; 1.433      ;
+; 1.196 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[2]       ; KEY[3]      ; 0.000        ; 0.099      ; 1.447      ;
+; 1.211 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[2]       ; KEY[3]      ; 0.000        ; 0.096      ; 1.459      ;
+; 1.252 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[2]       ; KEY[3]      ; 0.000        ; -0.013     ; 1.391      ;
+; 1.257 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[2]       ; KEY[3]      ; 0.000        ; -0.013     ; 1.396      ;
+; 1.261 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:FL|inst1 ; KEY[3]       ; KEY[3]      ; 0.000        ; 0.000      ; 1.413      ;
+; 1.263 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[2]       ; KEY[3]      ; 0.000        ; -0.010     ; 1.405      ;
+; 1.264 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[2]       ; KEY[3]      ; 0.000        ; -0.013     ; 1.403      ;
+; 1.269 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[2]       ; KEY[3]      ; 0.000        ; -0.013     ; 1.408      ;
+; 1.275 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:FL|inst3 ; KEY[2]       ; KEY[3]      ; 0.000        ; -0.010     ; 1.417      ;
+; 1.278 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.105      ; 1.535      ;
+; 1.342 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[1]       ; KEY[3]      ; 0.000        ; 0.105      ; 1.599      ;
+; 1.431 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:FL|inst  ; KEY[3]       ; KEY[3]      ; 0.000        ; 0.000      ; 1.583      ;
+; 1.495 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:FL|inst2 ; KEY[3]       ; KEY[3]      ; 0.000        ; 0.000      ; 1.647      ;
++-------+-----------------------------------------+-----------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Hold: 'KEY[1]'                                                                                                                                      ;
++-------+-----------------------------------------+----------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                               ; To Node                                ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+-----------------------------------------+----------------------------------------+--------------+-------------+--------------+------------+------------+
+; 0.445 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:B|inst3 ; KEY[2]       ; KEY[1]      ; 0.000        ; -0.118     ; 0.479      ;
+; 0.457 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:B|inst1 ; KEY[2]       ; KEY[1]      ; 0.000        ; -0.118     ; 0.491      ;
+; 0.591 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:B|inst2 ; KEY[2]       ; KEY[1]      ; 0.000        ; -0.009     ; 0.734      ;
+; 0.734 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:B|inst  ; KEY[2]       ; KEY[1]      ; 0.000        ; -0.118     ; 0.768      ;
++-------+-----------------------------------------+----------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Hold: 'KEY[0]'                                                                                                                                      ;
++-------+-----------------------------------------+----------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                               ; To Node                                ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+-----------------------------------------+----------------------------------------+--------------+-------------+--------------+------------+------------+
+; 0.512 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:A|inst  ; KEY[2]       ; KEY[0]      ; 0.000        ; -0.146     ; 0.518      ;
+; 0.627 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:A|inst2 ; KEY[2]       ; KEY[0]      ; 0.000        ; -0.132     ; 0.647      ;
+; 0.722 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:A|inst3 ; KEY[2]       ; KEY[0]      ; 0.000        ; -0.146     ; 0.728      ;
+; 0.748 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:A|inst1 ; KEY[2]       ; KEY[0]      ; 0.000        ; -0.146     ; 0.754      ;
++-------+-----------------------------------------+----------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Hold: 'KEY[2]'                                                                                                                                       ;
++-------+-----------------------------------------+-----------------------------------------+--------------+-------------+--------------+------------+------------+
+; Slack ; From Node                               ; To Node                                 ; Launch Clock ; Latch Clock ; Relationship ; Clock Skew ; Data Delay ;
++-------+-----------------------------------------+-----------------------------------------+--------------+-------------+--------------+------------+------------+
+; 0.563 ; bus_ula:inst|registrador_4bits:A|inst1  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[0]       ; KEY[2]      ; 0.000        ; 0.146      ; 0.861      ;
+; 0.578 ; bus_ula:inst|registrador_4bits:B|inst2  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[1]       ; KEY[2]      ; 0.000        ; 0.118      ; 0.848      ;
+; 0.592 ; bus_ula:inst|registrador_4bits:B|inst1  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[1]       ; KEY[2]      ; 0.000        ; 0.118      ; 0.862      ;
+; 0.637 ; bus_ula:inst|registrador_4bits:A|inst2  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[0]       ; KEY[2]      ; 0.000        ; 0.241      ; 1.030      ;
+; 0.672 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[0]       ; KEY[2]      ; 0.000        ; 0.146      ; 0.970      ;
+; 0.712 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:AC|inst3 ; KEY[0]       ; KEY[2]      ; 0.000        ; 0.146      ; 1.010      ;
+; 0.825 ; bus_ula:inst|registrador_4bits:B|inst   ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[1]       ; KEY[2]      ; 0.000        ; 0.118      ; 1.095      ;
+; 0.842 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[1]       ; KEY[2]      ; 0.000        ; 0.118      ; 1.112      ;
+; 0.849 ; bus_ula:inst|registrador_4bits:B|inst2  ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[1]       ; KEY[2]      ; 0.000        ; 0.009      ; 1.010      ;
+; 0.855 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:AC|inst3 ; KEY[3]       ; KEY[2]      ; 0.000        ; 0.013      ; 1.020      ;
+; 0.861 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[2]       ; KEY[2]      ; 0.000        ; 0.000      ; 1.013      ;
+; 0.864 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[2]       ; KEY[2]      ; 0.000        ; 0.109      ; 1.125      ;
+; 0.892 ; bus_ula:inst|registrador_4bits:A|inst1  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[0]       ; KEY[2]      ; 0.000        ; 0.146      ; 1.190      ;
+; 0.907 ; bus_ula:inst|registrador_4bits:A|inst2  ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[0]       ; KEY[2]      ; 0.000        ; 0.132      ; 1.191      ;
+; 0.923 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:AC|inst3 ; KEY[1]       ; KEY[2]      ; 0.000        ; 0.118      ; 1.193      ;
+; 0.942 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[0]       ; KEY[2]      ; 0.000        ; 0.037      ; 1.131      ;
+; 0.956 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[2]       ; KEY[2]      ; 0.000        ; 0.000      ; 1.108      ;
+; 0.962 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[2]       ; KEY[2]      ; 0.000        ; 0.000      ; 1.114      ;
+; 0.987 ; bus_ula:inst|registrador_4bits:A|inst   ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[0]       ; KEY[2]      ; 0.000        ; 0.146      ; 1.285      ;
+; 0.995 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:AC|inst1 ; KEY[3]       ; KEY[2]      ; 0.000        ; 0.013      ; 1.160      ;
+; 1.010 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:AC|inst3 ; KEY[2]       ; KEY[2]      ; 0.000        ; 0.000      ; 1.162      ;
+; 1.011 ; bus_ula:inst|registrador_4bits:B|inst2  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[1]       ; KEY[2]      ; 0.000        ; 0.118      ; 1.281      ;
+; 1.025 ; bus_ula:inst|registrador_4bits:B|inst1  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[1]       ; KEY[2]      ; 0.000        ; 0.118      ; 1.295      ;
+; 1.070 ; bus_ula:inst|registrador_4bits:A|inst2  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[0]       ; KEY[2]      ; 0.000        ; 0.241      ; 1.463      ;
+; 1.105 ; bus_ula:inst|registrador_4bits:A|inst3  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[0]       ; KEY[2]      ; 0.000        ; 0.146      ; 1.403      ;
+; 1.112 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[1]       ; KEY[2]      ; 0.000        ; 0.009      ; 1.273      ;
+; 1.118 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[2]       ; KEY[2]      ; 0.000        ; 0.109      ; 1.379      ;
+; 1.149 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:AC|inst3 ; KEY[2]       ; KEY[2]      ; 0.000        ; 0.109      ; 1.410      ;
+; 1.185 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[2]       ; KEY[2]      ; 0.000        ; 0.000      ; 1.337      ;
+; 1.185 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:AC|inst3 ; KEY[2]       ; KEY[2]      ; 0.000        ; 0.000      ; 1.337      ;
+; 1.190 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[2]       ; KEY[2]      ; 0.000        ; 0.000      ; 1.342      ;
+; 1.197 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[2]       ; KEY[2]      ; 0.000        ; 0.000      ; 1.349      ;
+; 1.206 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:AC|inst3 ; KEY[2]       ; KEY[2]      ; 0.000        ; 0.000      ; 1.358      ;
+; 1.240 ; bus_ula:inst|registrador_4bits:AC|inst  ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[2]       ; KEY[2]      ; 0.000        ; -0.109     ; 1.283      ;
+; 1.265 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[3]       ; KEY[2]      ; 0.000        ; -0.096     ; 1.321      ;
+; 1.271 ; bus_ula:inst|registrador_4bits:AC|inst2 ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[2]       ; KEY[2]      ; 0.000        ; 0.000      ; 1.423      ;
+; 1.275 ; bus_ula:inst|registrador_4bits:B|inst3  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[1]       ; KEY[2]      ; 0.000        ; 0.118      ; 1.545      ;
+; 1.393 ; bus_ula:inst|registrador_4bits:AC|inst1 ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[2]       ; KEY[2]      ; 0.000        ; -0.109     ; 1.436      ;
+; 1.428 ; bus_ula:inst|registrador_4bits:FL|inst  ; bus_ula:inst|registrador_4bits:AC|inst  ; KEY[3]       ; KEY[2]      ; 0.000        ; 0.013      ; 1.593      ;
+; 1.451 ; bus_ula:inst|registrador_4bits:AC|inst3 ; bus_ula:inst|registrador_4bits:AC|inst2 ; KEY[2]       ; KEY[2]      ; 0.000        ; -0.109     ; 1.494      ;
++-------+-----------------------------------------+-----------------------------------------+--------------+-------------+--------------+------------+------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Minimum Pulse Width: 'KEY[0]'                                                                                 ;
++--------+--------------+----------------+------------------+--------+------------+----------------------------------------+
+; Slack  ; Actual Width ; Required Width ; Type             ; Clock  ; Clock Edge ; Target                                 ;
++--------+--------------+----------------+------------------+--------+------------+----------------------------------------+
+; -1.222 ; 1.000        ; 2.222          ; Port Rate        ; KEY[0] ; Rise       ; KEY[0]                                 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; KEY[0] ; Rise       ; bus_ula:inst|registrador_4bits:A|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; KEY[0] ; Rise       ; bus_ula:inst|registrador_4bits:A|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; KEY[0] ; Rise       ; bus_ula:inst|registrador_4bits:A|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; KEY[0] ; Rise       ; bus_ula:inst|registrador_4bits:A|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; KEY[0] ; Rise       ; bus_ula:inst|registrador_4bits:A|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; KEY[0] ; Rise       ; bus_ula:inst|registrador_4bits:A|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; KEY[0] ; Rise       ; bus_ula:inst|registrador_4bits:A|inst3 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; KEY[0] ; Rise       ; bus_ula:inst|registrador_4bits:A|inst3 ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[0] ; Rise       ; KEY[0]|combout                         ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[0] ; Rise       ; KEY[0]|combout                         ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[0] ; Rise       ; inst|A|inst1|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[0] ; Rise       ; inst|A|inst1|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[0] ; Rise       ; inst|A|inst2|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[0] ; Rise       ; inst|A|inst2|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[0] ; Rise       ; inst|A|inst3|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[0] ; Rise       ; inst|A|inst3|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[0] ; Rise       ; inst|A|inst|clk                        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[0] ; Rise       ; inst|A|inst|clk                        ;
++--------+--------------+----------------+------------------+--------+------------+----------------------------------------+
+
+
++--------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Minimum Pulse Width: 'KEY[1]'                                                                                 ;
++--------+--------------+----------------+------------------+--------+------------+----------------------------------------+
+; Slack  ; Actual Width ; Required Width ; Type             ; Clock  ; Clock Edge ; Target                                 ;
++--------+--------------+----------------+------------------+--------+------------+----------------------------------------+
+; -1.222 ; 1.000        ; 2.222          ; Port Rate        ; KEY[1] ; Rise       ; KEY[1]                                 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; KEY[1] ; Rise       ; bus_ula:inst|registrador_4bits:B|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; KEY[1] ; Rise       ; bus_ula:inst|registrador_4bits:B|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; KEY[1] ; Rise       ; bus_ula:inst|registrador_4bits:B|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; KEY[1] ; Rise       ; bus_ula:inst|registrador_4bits:B|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; KEY[1] ; Rise       ; bus_ula:inst|registrador_4bits:B|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; KEY[1] ; Rise       ; bus_ula:inst|registrador_4bits:B|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; KEY[1] ; Rise       ; bus_ula:inst|registrador_4bits:B|inst3 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; KEY[1] ; Rise       ; bus_ula:inst|registrador_4bits:B|inst3 ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[1] ; Rise       ; KEY[1]|combout                         ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[1] ; Rise       ; KEY[1]|combout                         ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[1] ; Rise       ; inst|B|inst1|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[1] ; Rise       ; inst|B|inst1|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[1] ; Rise       ; inst|B|inst2|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[1] ; Rise       ; inst|B|inst2|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[1] ; Rise       ; inst|B|inst3|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[1] ; Rise       ; inst|B|inst3|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[1] ; Rise       ; inst|B|inst|clk                        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[1] ; Rise       ; inst|B|inst|clk                        ;
++--------+--------------+----------------+------------------+--------+------------+----------------------------------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Minimum Pulse Width: 'KEY[2]'                                                                                  ;
++--------+--------------+----------------+------------------+--------+------------+-----------------------------------------+
+; Slack  ; Actual Width ; Required Width ; Type             ; Clock  ; Clock Edge ; Target                                  ;
++--------+--------------+----------------+------------------+--------+------------+-----------------------------------------+
+; -1.222 ; 1.000        ; 2.222          ; Port Rate        ; KEY[2] ; Rise       ; KEY[2]                                  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; KEY[2] ; Rise       ; bus_ula:inst|registrador_4bits:AC|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; KEY[2] ; Rise       ; bus_ula:inst|registrador_4bits:AC|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; KEY[2] ; Rise       ; bus_ula:inst|registrador_4bits:AC|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; KEY[2] ; Rise       ; bus_ula:inst|registrador_4bits:AC|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; KEY[2] ; Rise       ; bus_ula:inst|registrador_4bits:AC|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; KEY[2] ; Rise       ; bus_ula:inst|registrador_4bits:AC|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; KEY[2] ; Rise       ; bus_ula:inst|registrador_4bits:AC|inst3 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; KEY[2] ; Rise       ; bus_ula:inst|registrador_4bits:AC|inst3 ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[2] ; Rise       ; KEY[2]|combout                          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[2] ; Rise       ; KEY[2]|combout                          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[2] ; Rise       ; inst|AC|inst1|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[2] ; Rise       ; inst|AC|inst1|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[2] ; Rise       ; inst|AC|inst2|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[2] ; Rise       ; inst|AC|inst2|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[2] ; Rise       ; inst|AC|inst3|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[2] ; Rise       ; inst|AC|inst3|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[2] ; Rise       ; inst|AC|inst|clk                        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[2] ; Rise       ; inst|AC|inst|clk                        ;
++--------+--------------+----------------+------------------+--------+------------+-----------------------------------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------+
+; Fast Model Minimum Pulse Width: 'KEY[3]'                                                                                  ;
++--------+--------------+----------------+------------------+--------+------------+-----------------------------------------+
+; Slack  ; Actual Width ; Required Width ; Type             ; Clock  ; Clock Edge ; Target                                  ;
++--------+--------------+----------------+------------------+--------+------------+-----------------------------------------+
+; -1.222 ; 1.000        ; 2.222          ; Port Rate        ; KEY[3] ; Rise       ; KEY[3]                                  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; KEY[3] ; Rise       ; bus_ula:inst|registrador_4bits:FL|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; KEY[3] ; Rise       ; bus_ula:inst|registrador_4bits:FL|inst  ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; KEY[3] ; Rise       ; bus_ula:inst|registrador_4bits:FL|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; KEY[3] ; Rise       ; bus_ula:inst|registrador_4bits:FL|inst1 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; KEY[3] ; Rise       ; bus_ula:inst|registrador_4bits:FL|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; KEY[3] ; Rise       ; bus_ula:inst|registrador_4bits:FL|inst2 ;
+; -0.500 ; 0.500        ; 1.000          ; High Pulse Width ; KEY[3] ; Rise       ; bus_ula:inst|registrador_4bits:FL|inst3 ;
+; -0.500 ; 0.500        ; 1.000          ; Low Pulse Width  ; KEY[3] ; Rise       ; bus_ula:inst|registrador_4bits:FL|inst3 ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[3] ; Rise       ; KEY[3]|combout                          ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[3] ; Rise       ; KEY[3]|combout                          ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[3] ; Rise       ; inst|FL|inst1|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[3] ; Rise       ; inst|FL|inst1|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[3] ; Rise       ; inst|FL|inst2|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[3] ; Rise       ; inst|FL|inst2|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[3] ; Rise       ; inst|FL|inst3|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[3] ; Rise       ; inst|FL|inst3|clk                       ;
+; 0.500  ; 0.500        ; 0.000          ; High Pulse Width ; KEY[3] ; Rise       ; inst|FL|inst|clk                        ;
+; 0.500  ; 0.500        ; 0.000          ; Low Pulse Width  ; KEY[3] ; Rise       ; inst|FL|inst|clk                        ;
++--------+--------------+----------------+------------------+--------+------------+-----------------------------------------+
+
+
++-------------------------------------------------------------------------+
+; Setup Times                                                             ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; SW[*]     ; KEY[0]     ; 1.083  ; 1.083  ; Rise       ; KEY[0]          ;
+;  SW[0]    ; KEY[0]     ; 0.182  ; 0.182  ; Rise       ; KEY[0]          ;
+;  SW[1]    ; KEY[0]     ; 0.109  ; 0.109  ; Rise       ; KEY[0]          ;
+;  SW[2]    ; KEY[0]     ; 0.204  ; 0.204  ; Rise       ; KEY[0]          ;
+;  SW[3]    ; KEY[0]     ; 0.400  ; 0.400  ; Rise       ; KEY[0]          ;
+;  SW[4]    ; KEY[0]     ; 0.710  ; 0.710  ; Rise       ; KEY[0]          ;
+;  SW[8]    ; KEY[0]     ; 1.083  ; 1.083  ; Rise       ; KEY[0]          ;
+;  SW[9]    ; KEY[0]     ; 0.885  ; 0.885  ; Rise       ; KEY[0]          ;
+; SW[*]     ; KEY[1]     ; 0.988  ; 0.988  ; Rise       ; KEY[1]          ;
+;  SW[0]    ; KEY[1]     ; -0.095 ; -0.095 ; Rise       ; KEY[1]          ;
+;  SW[1]    ; KEY[1]     ; 0.073  ; 0.073  ; Rise       ; KEY[1]          ;
+;  SW[2]    ; KEY[1]     ; -0.087 ; -0.087 ; Rise       ; KEY[1]          ;
+;  SW[3]    ; KEY[1]     ; 0.622  ; 0.622  ; Rise       ; KEY[1]          ;
+;  SW[5]    ; KEY[1]     ; 0.845  ; 0.845  ; Rise       ; KEY[1]          ;
+;  SW[8]    ; KEY[1]     ; 0.988  ; 0.988  ; Rise       ; KEY[1]          ;
+;  SW[9]    ; KEY[1]     ; 0.849  ; 0.849  ; Rise       ; KEY[1]          ;
+; SW[*]     ; KEY[2]     ; 2.237  ; 2.237  ; Rise       ; KEY[2]          ;
+;  SW[0]    ; KEY[2]     ; 1.401  ; 1.401  ; Rise       ; KEY[2]          ;
+;  SW[1]    ; KEY[2]     ; 1.462  ; 1.462  ; Rise       ; KEY[2]          ;
+;  SW[2]    ; KEY[2]     ; 1.322  ; 1.322  ; Rise       ; KEY[2]          ;
+;  SW[3]    ; KEY[2]     ; 1.816  ; 1.816  ; Rise       ; KEY[2]          ;
+;  SW[6]    ; KEY[2]     ; 0.732  ; 0.732  ; Rise       ; KEY[2]          ;
+;  SW[8]    ; KEY[2]     ; 0.907  ; 0.907  ; Rise       ; KEY[2]          ;
+;  SW[9]    ; KEY[2]     ; 2.237  ; 2.237  ; Rise       ; KEY[2]          ;
+; SW[*]     ; KEY[3]     ; 2.388  ; 2.388  ; Rise       ; KEY[3]          ;
+;  SW[0]    ; KEY[3]     ; 1.552  ; 1.552  ; Rise       ; KEY[3]          ;
+;  SW[1]    ; KEY[3]     ; 1.613  ; 1.613  ; Rise       ; KEY[3]          ;
+;  SW[2]    ; KEY[3]     ; 1.473  ; 1.473  ; Rise       ; KEY[3]          ;
+;  SW[3]    ; KEY[3]     ; 1.967  ; 1.967  ; Rise       ; KEY[3]          ;
+;  SW[7]    ; KEY[3]     ; 0.485  ; 0.485  ; Rise       ; KEY[3]          ;
+;  SW[8]    ; KEY[3]     ; 0.758  ; 0.758  ; Rise       ; KEY[3]          ;
+;  SW[9]    ; KEY[3]     ; 2.388  ; 2.388  ; Rise       ; KEY[3]          ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Hold Times                                                              ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; SW[*]     ; KEY[0]     ; 0.011  ; 0.011  ; Rise       ; KEY[0]          ;
+;  SW[0]    ; KEY[0]     ; -0.062 ; -0.062 ; Rise       ; KEY[0]          ;
+;  SW[1]    ; KEY[0]     ; 0.011  ; 0.011  ; Rise       ; KEY[0]          ;
+;  SW[2]    ; KEY[0]     ; -0.084 ; -0.084 ; Rise       ; KEY[0]          ;
+;  SW[3]    ; KEY[0]     ; -0.280 ; -0.280 ; Rise       ; KEY[0]          ;
+;  SW[4]    ; KEY[0]     ; -0.505 ; -0.505 ; Rise       ; KEY[0]          ;
+;  SW[8]    ; KEY[0]     ; -0.459 ; -0.459 ; Rise       ; KEY[0]          ;
+;  SW[9]    ; KEY[0]     ; -0.294 ; -0.294 ; Rise       ; KEY[0]          ;
+; SW[*]     ; KEY[1]     ; 0.215  ; 0.215  ; Rise       ; KEY[1]          ;
+;  SW[0]    ; KEY[1]     ; 0.215  ; 0.215  ; Rise       ; KEY[1]          ;
+;  SW[1]    ; KEY[1]     ; 0.047  ; 0.047  ; Rise       ; KEY[1]          ;
+;  SW[2]    ; KEY[1]     ; 0.207  ; 0.207  ; Rise       ; KEY[1]          ;
+;  SW[3]    ; KEY[1]     ; -0.502 ; -0.502 ; Rise       ; KEY[1]          ;
+;  SW[5]    ; KEY[1]     ; -0.725 ; -0.725 ; Rise       ; KEY[1]          ;
+;  SW[8]    ; KEY[1]     ; -0.403 ; -0.403 ; Rise       ; KEY[1]          ;
+;  SW[9]    ; KEY[1]     ; -0.264 ; -0.264 ; Rise       ; KEY[1]          ;
+; SW[*]     ; KEY[2]     ; -0.227 ; -0.227 ; Rise       ; KEY[2]          ;
+;  SW[0]    ; KEY[2]     ; -0.306 ; -0.306 ; Rise       ; KEY[2]          ;
+;  SW[1]    ; KEY[2]     ; -0.227 ; -0.227 ; Rise       ; KEY[2]          ;
+;  SW[2]    ; KEY[2]     ; -0.292 ; -0.292 ; Rise       ; KEY[2]          ;
+;  SW[3]    ; KEY[2]     ; -0.627 ; -0.627 ; Rise       ; KEY[2]          ;
+;  SW[6]    ; KEY[2]     ; -0.503 ; -0.503 ; Rise       ; KEY[2]          ;
+;  SW[8]    ; KEY[2]     ; -0.310 ; -0.310 ; Rise       ; KEY[2]          ;
+;  SW[9]    ; KEY[2]     ; -0.689 ; -0.689 ; Rise       ; KEY[2]          ;
+; SW[*]     ; KEY[3]     ; -0.148 ; -0.148 ; Rise       ; KEY[3]          ;
+;  SW[0]    ; KEY[3]     ; -0.437 ; -0.437 ; Rise       ; KEY[3]          ;
+;  SW[1]    ; KEY[3]     ; -0.403 ; -0.403 ; Rise       ; KEY[3]          ;
+;  SW[2]    ; KEY[3]     ; -0.272 ; -0.272 ; Rise       ; KEY[3]          ;
+;  SW[3]    ; KEY[3]     ; -0.733 ; -0.733 ; Rise       ; KEY[3]          ;
+;  SW[7]    ; KEY[3]     ; -0.148 ; -0.148 ; Rise       ; KEY[3]          ;
+;  SW[8]    ; KEY[3]     ; -0.197 ; -0.197 ; Rise       ; KEY[3]          ;
+;  SW[9]    ; KEY[3]     ; -0.741 ; -0.741 ; Rise       ; KEY[3]          ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++-----------------------------------------------------------------------+
+; Clock to Output Times                                                 ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; HEX3[*]   ; KEY[0]     ; 5.520 ; 5.520 ; Rise       ; KEY[0]          ;
+;  HEX3[0]  ; KEY[0]     ; 5.370 ; 5.370 ; Rise       ; KEY[0]          ;
+;  HEX3[1]  ; KEY[0]     ; 5.520 ; 5.520 ; Rise       ; KEY[0]          ;
+;  HEX3[2]  ; KEY[0]     ; 5.518 ; 5.518 ; Rise       ; KEY[0]          ;
+;  HEX3[3]  ; KEY[0]     ; 5.395 ; 5.395 ; Rise       ; KEY[0]          ;
+;  HEX3[4]  ; KEY[0]     ; 5.381 ; 5.381 ; Rise       ; KEY[0]          ;
+;  HEX3[5]  ; KEY[0]     ; 5.249 ; 5.249 ; Rise       ; KEY[0]          ;
+;  HEX3[6]  ; KEY[0]     ; 5.393 ; 5.393 ; Rise       ; KEY[0]          ;
+; HEX2[*]   ; KEY[1]     ; 5.712 ; 5.712 ; Rise       ; KEY[1]          ;
+;  HEX2[0]  ; KEY[1]     ; 5.546 ; 5.546 ; Rise       ; KEY[1]          ;
+;  HEX2[1]  ; KEY[1]     ; 5.678 ; 5.678 ; Rise       ; KEY[1]          ;
+;  HEX2[2]  ; KEY[1]     ; 5.707 ; 5.707 ; Rise       ; KEY[1]          ;
+;  HEX2[3]  ; KEY[1]     ; 5.712 ; 5.712 ; Rise       ; KEY[1]          ;
+;  HEX2[4]  ; KEY[1]     ; 5.705 ; 5.705 ; Rise       ; KEY[1]          ;
+;  HEX2[5]  ; KEY[1]     ; 5.697 ; 5.697 ; Rise       ; KEY[1]          ;
+;  HEX2[6]  ; KEY[1]     ; 5.709 ; 5.709 ; Rise       ; KEY[1]          ;
+; HEX0[*]   ; KEY[2]     ; 6.170 ; 6.170 ; Rise       ; KEY[2]          ;
+;  HEX0[0]  ; KEY[2]     ; 5.532 ; 5.532 ; Rise       ; KEY[2]          ;
+;  HEX0[1]  ; KEY[2]     ; 5.560 ; 5.560 ; Rise       ; KEY[2]          ;
+;  HEX0[2]  ; KEY[2]     ; 5.972 ; 5.972 ; Rise       ; KEY[2]          ;
+;  HEX0[3]  ; KEY[2]     ; 6.170 ; 6.170 ; Rise       ; KEY[2]          ;
+;  HEX0[4]  ; KEY[2]     ; 5.702 ; 5.702 ; Rise       ; KEY[2]          ;
+;  HEX0[5]  ; KEY[2]     ; 5.710 ; 5.710 ; Rise       ; KEY[2]          ;
+;  HEX0[6]  ; KEY[2]     ; 5.981 ; 5.981 ; Rise       ; KEY[2]          ;
+; HEX1[*]   ; KEY[2]     ; 5.585 ; 5.585 ; Rise       ; KEY[2]          ;
+;  HEX1[0]  ; KEY[2]     ; 5.244 ; 5.244 ; Rise       ; KEY[2]          ;
+;  HEX1[1]  ; KEY[2]     ; 5.086 ; 5.086 ; Rise       ; KEY[2]          ;
+;  HEX1[2]  ; KEY[2]     ; 5.016 ; 5.016 ; Rise       ; KEY[2]          ;
+;  HEX1[3]  ; KEY[2]     ; 5.384 ; 5.384 ; Rise       ; KEY[2]          ;
+;  HEX1[4]  ; KEY[2]     ; 5.053 ; 5.053 ; Rise       ; KEY[2]          ;
+;  HEX1[5]  ; KEY[2]     ; 5.280 ; 5.280 ; Rise       ; KEY[2]          ;
+;  HEX1[6]  ; KEY[2]     ; 5.585 ; 5.585 ; Rise       ; KEY[2]          ;
+; LEDR[*]   ; KEY[2]     ; 3.591 ; 3.591 ; Rise       ; KEY[2]          ;
+;  LEDR[0]  ; KEY[2]     ; 3.298 ; 3.298 ; Rise       ; KEY[2]          ;
+;  LEDR[1]  ; KEY[2]     ; 3.222 ; 3.222 ; Rise       ; KEY[2]          ;
+;  LEDR[2]  ; KEY[2]     ; 3.591 ; 3.591 ; Rise       ; KEY[2]          ;
+;  LEDR[3]  ; KEY[2]     ; 3.574 ; 3.574 ; Rise       ; KEY[2]          ;
+; LEDG[*]   ; KEY[3]     ; 3.437 ; 3.437 ; Rise       ; KEY[3]          ;
+;  LEDG[0]  ; KEY[3]     ; 3.430 ; 3.430 ; Rise       ; KEY[3]          ;
+;  LEDG[1]  ; KEY[3]     ; 3.437 ; 3.437 ; Rise       ; KEY[3]          ;
+;  LEDG[2]  ; KEY[3]     ; 3.418 ; 3.418 ; Rise       ; KEY[3]          ;
+;  LEDG[3]  ; KEY[3]     ; 3.431 ; 3.431 ; Rise       ; KEY[3]          ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-----------------------------------------------------------------------+
+; Minimum Clock to Output Times                                         ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; HEX3[*]   ; KEY[0]     ; 4.729 ; 4.729 ; Rise       ; KEY[0]          ;
+;  HEX3[0]  ; KEY[0]     ; 4.853 ; 4.853 ; Rise       ; KEY[0]          ;
+;  HEX3[1]  ; KEY[0]     ; 5.000 ; 5.000 ; Rise       ; KEY[0]          ;
+;  HEX3[2]  ; KEY[0]     ; 4.995 ; 4.995 ; Rise       ; KEY[0]          ;
+;  HEX3[3]  ; KEY[0]     ; 4.872 ; 4.872 ; Rise       ; KEY[0]          ;
+;  HEX3[4]  ; KEY[0]     ; 4.866 ; 4.866 ; Rise       ; KEY[0]          ;
+;  HEX3[5]  ; KEY[0]     ; 4.729 ; 4.729 ; Rise       ; KEY[0]          ;
+;  HEX3[6]  ; KEY[0]     ; 4.875 ; 4.875 ; Rise       ; KEY[0]          ;
+; HEX2[*]   ; KEY[1]     ; 4.585 ; 4.585 ; Rise       ; KEY[1]          ;
+;  HEX2[0]  ; KEY[1]     ; 4.585 ; 4.585 ; Rise       ; KEY[1]          ;
+;  HEX2[1]  ; KEY[1]     ; 4.725 ; 4.725 ; Rise       ; KEY[1]          ;
+;  HEX2[2]  ; KEY[1]     ; 4.746 ; 4.746 ; Rise       ; KEY[1]          ;
+;  HEX2[3]  ; KEY[1]     ; 4.751 ; 4.751 ; Rise       ; KEY[1]          ;
+;  HEX2[4]  ; KEY[1]     ; 4.738 ; 4.738 ; Rise       ; KEY[1]          ;
+;  HEX2[5]  ; KEY[1]     ; 4.730 ; 4.730 ; Rise       ; KEY[1]          ;
+;  HEX2[6]  ; KEY[1]     ; 4.752 ; 4.752 ; Rise       ; KEY[1]          ;
+; HEX0[*]   ; KEY[2]     ; 4.882 ; 4.882 ; Rise       ; KEY[2]          ;
+;  HEX0[0]  ; KEY[2]     ; 4.882 ; 4.882 ; Rise       ; KEY[2]          ;
+;  HEX0[1]  ; KEY[2]     ; 4.909 ; 4.909 ; Rise       ; KEY[2]          ;
+;  HEX0[2]  ; KEY[2]     ; 5.232 ; 5.232 ; Rise       ; KEY[2]          ;
+;  HEX0[3]  ; KEY[2]     ; 4.989 ; 4.989 ; Rise       ; KEY[2]          ;
+;  HEX0[4]  ; KEY[2]     ; 5.054 ; 5.054 ; Rise       ; KEY[2]          ;
+;  HEX0[5]  ; KEY[2]     ; 5.062 ; 5.062 ; Rise       ; KEY[2]          ;
+;  HEX0[6]  ; KEY[2]     ; 5.225 ; 5.225 ; Rise       ; KEY[2]          ;
+; HEX1[*]   ; KEY[2]     ; 4.557 ; 4.557 ; Rise       ; KEY[2]          ;
+;  HEX1[0]  ; KEY[2]     ; 4.787 ; 4.787 ; Rise       ; KEY[2]          ;
+;  HEX1[1]  ; KEY[2]     ; 4.625 ; 4.625 ; Rise       ; KEY[2]          ;
+;  HEX1[2]  ; KEY[2]     ; 4.557 ; 4.557 ; Rise       ; KEY[2]          ;
+;  HEX1[3]  ; KEY[2]     ; 4.927 ; 4.927 ; Rise       ; KEY[2]          ;
+;  HEX1[4]  ; KEY[2]     ; 4.595 ; 4.595 ; Rise       ; KEY[2]          ;
+;  HEX1[5]  ; KEY[2]     ; 4.823 ; 4.823 ; Rise       ; KEY[2]          ;
+;  HEX1[6]  ; KEY[2]     ; 5.127 ; 5.127 ; Rise       ; KEY[2]          ;
+; LEDR[*]   ; KEY[2]     ; 3.222 ; 3.222 ; Rise       ; KEY[2]          ;
+;  LEDR[0]  ; KEY[2]     ; 3.298 ; 3.298 ; Rise       ; KEY[2]          ;
+;  LEDR[1]  ; KEY[2]     ; 3.222 ; 3.222 ; Rise       ; KEY[2]          ;
+;  LEDR[2]  ; KEY[2]     ; 3.591 ; 3.591 ; Rise       ; KEY[2]          ;
+;  LEDR[3]  ; KEY[2]     ; 3.574 ; 3.574 ; Rise       ; KEY[2]          ;
+; LEDG[*]   ; KEY[3]     ; 3.418 ; 3.418 ; Rise       ; KEY[3]          ;
+;  LEDG[0]  ; KEY[3]     ; 3.430 ; 3.430 ; Rise       ; KEY[3]          ;
+;  LEDG[1]  ; KEY[3]     ; 3.437 ; 3.437 ; Rise       ; KEY[3]          ;
+;  LEDG[2]  ; KEY[3]     ; 3.418 ; 3.418 ; Rise       ; KEY[3]          ;
+;  LEDG[3]  ; KEY[3]     ; 3.431 ; 3.431 ; Rise       ; KEY[3]          ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++----------------------------------------------------------+
+; Propagation Delay                                        ;
++------------+-------------+-------+-------+-------+-------+
+; Input Port ; Output Port ; RR    ; RF    ; FR    ; FF    ;
++------------+-------------+-------+-------+-------+-------+
+; SW[0]      ; HEX0[0]     ; 4.486 ; 4.486 ; 4.486 ; 4.486 ;
+; SW[0]      ; HEX0[1]     ; 4.515 ; 4.515 ; 4.515 ; 4.515 ;
+; SW[0]      ; HEX0[2]     ;       ; 4.925 ; 4.925 ;       ;
+; SW[0]      ; HEX0[3]     ; 4.883 ; 4.883 ; 4.883 ; 4.883 ;
+; SW[0]      ; HEX0[4]     ; 4.661 ;       ;       ; 4.661 ;
+; SW[0]      ; HEX0[5]     ; 4.666 ;       ;       ; 4.666 ;
+; SW[0]      ; HEX0[6]     ; 4.941 ; 4.827 ; 4.827 ; 4.941 ;
+; SW[1]      ; HEX0[0]     ; 4.245 ; 4.245 ; 4.245 ; 4.245 ;
+; SW[1]      ; HEX0[1]     ; 4.272 ; 4.272 ; 4.272 ; 4.272 ;
+; SW[1]      ; HEX0[2]     ; 5.002 ; 4.686 ; 4.686 ; 5.002 ;
+; SW[1]      ; HEX0[3]     ; 5.241 ; 5.241 ; 5.241 ; 5.241 ;
+; SW[1]      ; HEX0[4]     ;       ; 4.417 ; 4.417 ;       ;
+; SW[1]      ; HEX0[5]     ; 4.425 ; 4.425 ; 4.425 ; 4.425 ;
+; SW[1]      ; HEX0[6]     ; 4.695 ; 4.695 ; 4.695 ; 4.695 ;
+; SW[2]      ; HEX0[0]     ; 4.868 ; 4.868 ; 4.868 ; 4.868 ;
+; SW[2]      ; HEX0[1]     ; 4.896 ;       ;       ; 4.896 ;
+; SW[2]      ; HEX0[2]     ; 5.308 ; 5.193 ; 5.193 ; 5.308 ;
+; SW[2]      ; HEX0[3]     ; 4.856 ; 4.856 ; 4.856 ; 4.856 ;
+; SW[2]      ; HEX0[4]     ; 5.038 ; 5.038 ; 5.038 ; 5.038 ;
+; SW[2]      ; HEX0[5]     ; 5.046 ; 5.046 ; 5.046 ; 5.046 ;
+; SW[2]      ; HEX0[6]     ; 5.317 ; 5.317 ; 5.317 ; 5.317 ;
+; SW[3]      ; HEX0[0]     ; 5.134 ; 5.134 ; 5.134 ; 5.134 ;
+; SW[3]      ; HEX0[1]     ; 5.166 ; 5.166 ; 5.166 ; 5.166 ;
+; SW[3]      ; HEX0[2]     ; 5.584 ; 5.462 ; 5.462 ; 5.584 ;
+; SW[3]      ; HEX0[3]     ; 5.527 ; 5.527 ; 5.527 ; 5.527 ;
+; SW[3]      ; HEX0[4]     ;       ; 5.314 ; 5.314 ;       ;
+; SW[3]      ; HEX0[5]     ; 5.307 ; 5.307 ; 5.307 ; 5.307 ;
+; SW[3]      ; HEX0[6]     ; 5.486 ; 5.308 ; 5.308 ; 5.486 ;
+; SW[9]      ; HEX0[0]     ; 5.337 ; 5.337 ; 5.337 ; 5.337 ;
+; SW[9]      ; HEX0[1]     ; 5.365 ; 5.365 ; 5.365 ; 5.365 ;
+; SW[9]      ; HEX0[2]     ; 5.777 ; 5.777 ; 5.777 ; 5.777 ;
+; SW[9]      ; HEX0[3]     ; 6.016 ; 6.016 ; 6.016 ; 6.016 ;
+; SW[9]      ; HEX0[4]     ; 5.507 ; 5.507 ; 5.507 ; 5.507 ;
+; SW[9]      ; HEX0[5]     ; 5.515 ; 5.515 ; 5.515 ; 5.515 ;
+; SW[9]      ; HEX0[6]     ; 5.786 ; 5.786 ; 5.786 ; 5.786 ;
++------------+-------------+-------+-------+-------+-------+
+
+
++----------------------------------------------------------+
+; Minimum Propagation Delay                                ;
++------------+-------------+-------+-------+-------+-------+
+; Input Port ; Output Port ; RR    ; RF    ; FR    ; FF    ;
++------------+-------------+-------+-------+-------+-------+
+; SW[0]      ; HEX0[0]     ; 4.486 ; 4.486 ; 4.486 ; 4.486 ;
+; SW[0]      ; HEX0[1]     ; 4.515 ; 4.515 ; 4.515 ; 4.515 ;
+; SW[0]      ; HEX0[2]     ;       ; 4.808 ; 4.808 ;       ;
+; SW[0]      ; HEX0[3]     ; 4.710 ; 4.710 ; 4.710 ; 4.710 ;
+; SW[0]      ; HEX0[4]     ; 4.661 ;       ;       ; 4.661 ;
+; SW[0]      ; HEX0[5]     ; 4.666 ;       ;       ; 4.666 ;
+; SW[0]      ; HEX0[6]     ; 4.941 ; 4.827 ; 4.827 ; 4.941 ;
+; SW[1]      ; HEX0[0]     ; 4.245 ; 4.245 ; 4.245 ; 4.245 ;
+; SW[1]      ; HEX0[1]     ; 4.272 ; 4.272 ; 4.272 ; 4.272 ;
+; SW[1]      ; HEX0[2]     ; 4.595 ; 4.686 ; 4.686 ; 4.595 ;
+; SW[1]      ; HEX0[3]     ; 4.352 ; 4.352 ; 4.352 ; 4.352 ;
+; SW[1]      ; HEX0[4]     ;       ; 4.417 ; 4.417 ;       ;
+; SW[1]      ; HEX0[5]     ; 4.425 ; 4.425 ; 4.425 ; 4.425 ;
+; SW[1]      ; HEX0[6]     ; 4.695 ; 4.588 ; 4.588 ; 4.695 ;
+; SW[2]      ; HEX0[0]     ; 4.868 ; 4.868 ; 4.868 ; 4.868 ;
+; SW[2]      ; HEX0[1]     ; 4.896 ;       ;       ; 4.896 ;
+; SW[2]      ; HEX0[2]     ; 4.566 ; 5.193 ; 5.193 ; 4.566 ;
+; SW[2]      ; HEX0[3]     ; 4.805 ; 4.805 ; 4.805 ; 4.805 ;
+; SW[2]      ; HEX0[4]     ; 5.038 ; 5.038 ; 5.038 ; 5.038 ;
+; SW[2]      ; HEX0[5]     ; 5.046 ; 5.046 ; 5.046 ; 5.046 ;
+; SW[2]      ; HEX0[6]     ; 5.210 ; 5.317 ; 5.317 ; 5.210 ;
+; SW[3]      ; HEX0[0]     ; 5.134 ; 5.134 ; 5.134 ; 5.134 ;
+; SW[3]      ; HEX0[1]     ; 5.166 ; 5.166 ; 5.166 ; 5.166 ;
+; SW[3]      ; HEX0[2]     ; 5.295 ; 5.462 ; 5.462 ; 5.295 ;
+; SW[3]      ; HEX0[3]     ; 5.527 ; 5.527 ; 5.527 ; 5.527 ;
+; SW[3]      ; HEX0[4]     ;       ; 5.314 ; 5.314 ;       ;
+; SW[3]      ; HEX0[5]     ; 5.307 ; 5.307 ; 5.307 ; 5.307 ;
+; SW[3]      ; HEX0[6]     ; 5.486 ; 5.308 ; 5.308 ; 5.486 ;
+; SW[9]      ; HEX0[0]     ; 4.971 ; 4.971 ; 4.971 ; 4.971 ;
+; SW[9]      ; HEX0[1]     ; 5.000 ; 5.000 ; 5.000 ; 5.000 ;
+; SW[9]      ; HEX0[2]     ; 5.163 ; 5.163 ; 5.163 ; 5.163 ;
+; SW[9]      ; HEX0[3]     ; 5.127 ; 5.127 ; 5.127 ; 5.127 ;
+; SW[9]      ; HEX0[4]     ; 5.146 ; 5.146 ; 5.146 ; 5.146 ;
+; SW[9]      ; HEX0[5]     ; 5.151 ; 5.151 ; 5.151 ; 5.151 ;
+; SW[9]      ; HEX0[6]     ; 5.312 ; 5.312 ; 5.312 ; 5.312 ;
++------------+-------------+-------+-------+-------+-------+
+
+
++-------------------------------------------------------------------------------+
+; Multicorner Timing Analysis Summary                                           ;
++------------------+---------+-------+----------+---------+---------------------+
+; Clock            ; Setup   ; Hold  ; Recovery ; Removal ; Minimum Pulse Width ;
++------------------+---------+-------+----------+---------+---------------------+
+; Worst-case Slack ; -5.201  ; 0.215 ; N/A      ; N/A     ; -1.469              ;
+;  KEY[0]          ; -1.133  ; 0.512 ; N/A      ; N/A     ; -1.469              ;
+;  KEY[1]          ; -1.111  ; 0.445 ; N/A      ; N/A     ; -1.469              ;
+;  KEY[2]          ; -4.715  ; 0.563 ; N/A      ; N/A     ; -1.469              ;
+;  KEY[3]          ; -5.201  ; 0.215 ; N/A      ; N/A     ; -1.469              ;
+; Design-wide TNS  ; -41.333 ; 0.0   ; 0.0      ; 0.0     ; -25.428             ;
+;  KEY[0]          ; -3.594  ; 0.000 ; N/A      ; N/A     ; -6.357              ;
+;  KEY[1]          ; -2.771  ; 0.000 ; N/A      ; N/A     ; -6.357              ;
+;  KEY[2]          ; -15.759 ; 0.000 ; N/A      ; N/A     ; -6.357              ;
+;  KEY[3]          ; -19.209 ; 0.000 ; N/A      ; N/A     ; -6.357              ;
++------------------+---------+-------+----------+---------+---------------------+
+
+
++-----------------------------------------------------------------------+
+; Setup Times                                                           ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; SW[*]     ; KEY[0]     ; 2.771 ; 2.771 ; Rise       ; KEY[0]          ;
+;  SW[0]    ; KEY[0]     ; 0.819 ; 0.819 ; Rise       ; KEY[0]          ;
+;  SW[1]    ; KEY[0]     ; 0.591 ; 0.591 ; Rise       ; KEY[0]          ;
+;  SW[2]    ; KEY[0]     ; 0.821 ; 0.821 ; Rise       ; KEY[0]          ;
+;  SW[3]    ; KEY[0]     ; 1.103 ; 1.103 ; Rise       ; KEY[0]          ;
+;  SW[4]    ; KEY[0]     ; 1.880 ; 1.880 ; Rise       ; KEY[0]          ;
+;  SW[8]    ; KEY[0]     ; 2.771 ; 2.771 ; Rise       ; KEY[0]          ;
+;  SW[9]    ; KEY[0]     ; 2.465 ; 2.465 ; Rise       ; KEY[0]          ;
+; SW[*]     ; KEY[1]     ; 2.468 ; 2.468 ; Rise       ; KEY[1]          ;
+;  SW[0]    ; KEY[1]     ; 0.165 ; 0.165 ; Rise       ; KEY[1]          ;
+;  SW[1]    ; KEY[1]     ; 0.523 ; 0.523 ; Rise       ; KEY[1]          ;
+;  SW[2]    ; KEY[1]     ; 0.146 ; 0.146 ; Rise       ; KEY[1]          ;
+;  SW[3]    ; KEY[1]     ; 1.677 ; 1.677 ; Rise       ; KEY[1]          ;
+;  SW[5]    ; KEY[1]     ; 2.261 ; 2.261 ; Rise       ; KEY[1]          ;
+;  SW[8]    ; KEY[1]     ; 2.468 ; 2.468 ; Rise       ; KEY[1]          ;
+;  SW[9]    ; KEY[1]     ; 2.397 ; 2.397 ; Rise       ; KEY[1]          ;
+; SW[*]     ; KEY[2]     ; 6.344 ; 6.344 ; Rise       ; KEY[2]          ;
+;  SW[0]    ; KEY[2]     ; 4.309 ; 4.309 ; Rise       ; KEY[2]          ;
+;  SW[1]    ; KEY[2]     ; 4.467 ; 4.467 ; Rise       ; KEY[2]          ;
+;  SW[2]    ; KEY[2]     ; 4.021 ; 4.021 ; Rise       ; KEY[2]          ;
+;  SW[3]    ; KEY[2]     ; 5.078 ; 5.078 ; Rise       ; KEY[2]          ;
+;  SW[6]    ; KEY[2]     ; 1.885 ; 1.885 ; Rise       ; KEY[2]          ;
+;  SW[8]    ; KEY[2]     ; 2.312 ; 2.312 ; Rise       ; KEY[2]          ;
+;  SW[9]    ; KEY[2]     ; 6.344 ; 6.344 ; Rise       ; KEY[2]          ;
+; SW[*]     ; KEY[3]     ; 6.830 ; 6.830 ; Rise       ; KEY[3]          ;
+;  SW[0]    ; KEY[3]     ; 4.795 ; 4.795 ; Rise       ; KEY[3]          ;
+;  SW[1]    ; KEY[3]     ; 4.953 ; 4.953 ; Rise       ; KEY[3]          ;
+;  SW[2]    ; KEY[3]     ; 4.507 ; 4.507 ; Rise       ; KEY[3]          ;
+;  SW[3]    ; KEY[3]     ; 5.564 ; 5.564 ; Rise       ; KEY[3]          ;
+;  SW[7]    ; KEY[3]     ; 1.161 ; 1.161 ; Rise       ; KEY[3]          ;
+;  SW[8]    ; KEY[3]     ; 1.975 ; 1.975 ; Rise       ; KEY[3]          ;
+;  SW[9]    ; KEY[3]     ; 6.830 ; 6.830 ; Rise       ; KEY[3]          ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Hold Times                                                              ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; SW[*]     ; KEY[0]     ; 0.011  ; 0.011  ; Rise       ; KEY[0]          ;
+;  SW[0]    ; KEY[0]     ; -0.062 ; -0.062 ; Rise       ; KEY[0]          ;
+;  SW[1]    ; KEY[0]     ; 0.011  ; 0.011  ; Rise       ; KEY[0]          ;
+;  SW[2]    ; KEY[0]     ; -0.084 ; -0.084 ; Rise       ; KEY[0]          ;
+;  SW[3]    ; KEY[0]     ; -0.280 ; -0.280 ; Rise       ; KEY[0]          ;
+;  SW[4]    ; KEY[0]     ; -0.505 ; -0.505 ; Rise       ; KEY[0]          ;
+;  SW[8]    ; KEY[0]     ; -0.459 ; -0.459 ; Rise       ; KEY[0]          ;
+;  SW[9]    ; KEY[0]     ; -0.294 ; -0.294 ; Rise       ; KEY[0]          ;
+; SW[*]     ; KEY[1]     ; 0.215  ; 0.215  ; Rise       ; KEY[1]          ;
+;  SW[0]    ; KEY[1]     ; 0.215  ; 0.215  ; Rise       ; KEY[1]          ;
+;  SW[1]    ; KEY[1]     ; 0.047  ; 0.047  ; Rise       ; KEY[1]          ;
+;  SW[2]    ; KEY[1]     ; 0.207  ; 0.207  ; Rise       ; KEY[1]          ;
+;  SW[3]    ; KEY[1]     ; -0.502 ; -0.502 ; Rise       ; KEY[1]          ;
+;  SW[5]    ; KEY[1]     ; -0.725 ; -0.725 ; Rise       ; KEY[1]          ;
+;  SW[8]    ; KEY[1]     ; -0.403 ; -0.403 ; Rise       ; KEY[1]          ;
+;  SW[9]    ; KEY[1]     ; -0.264 ; -0.264 ; Rise       ; KEY[1]          ;
+; SW[*]     ; KEY[2]     ; -0.227 ; -0.227 ; Rise       ; KEY[2]          ;
+;  SW[0]    ; KEY[2]     ; -0.306 ; -0.306 ; Rise       ; KEY[2]          ;
+;  SW[1]    ; KEY[2]     ; -0.227 ; -0.227 ; Rise       ; KEY[2]          ;
+;  SW[2]    ; KEY[2]     ; -0.292 ; -0.292 ; Rise       ; KEY[2]          ;
+;  SW[3]    ; KEY[2]     ; -0.627 ; -0.627 ; Rise       ; KEY[2]          ;
+;  SW[6]    ; KEY[2]     ; -0.503 ; -0.503 ; Rise       ; KEY[2]          ;
+;  SW[8]    ; KEY[2]     ; -0.310 ; -0.310 ; Rise       ; KEY[2]          ;
+;  SW[9]    ; KEY[2]     ; -0.689 ; -0.689 ; Rise       ; KEY[2]          ;
+; SW[*]     ; KEY[3]     ; -0.148 ; -0.148 ; Rise       ; KEY[3]          ;
+;  SW[0]    ; KEY[3]     ; -0.437 ; -0.437 ; Rise       ; KEY[3]          ;
+;  SW[1]    ; KEY[3]     ; -0.403 ; -0.403 ; Rise       ; KEY[3]          ;
+;  SW[2]    ; KEY[3]     ; -0.272 ; -0.272 ; Rise       ; KEY[3]          ;
+;  SW[3]    ; KEY[3]     ; -0.733 ; -0.733 ; Rise       ; KEY[3]          ;
+;  SW[7]    ; KEY[3]     ; -0.148 ; -0.148 ; Rise       ; KEY[3]          ;
+;  SW[8]    ; KEY[3]     ; -0.197 ; -0.197 ; Rise       ; KEY[3]          ;
+;  SW[9]    ; KEY[3]     ; -0.741 ; -0.741 ; Rise       ; KEY[3]          ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++-------------------------------------------------------------------------+
+; Clock to Output Times                                                   ;
++-----------+------------+--------+--------+------------+-----------------+
+; Data Port ; Clock Port ; Rise   ; Fall   ; Clock Edge ; Clock Reference ;
++-----------+------------+--------+--------+------------+-----------------+
+; HEX3[*]   ; KEY[0]     ; 12.445 ; 12.445 ; Rise       ; KEY[0]          ;
+;  HEX3[0]  ; KEY[0]     ; 12.252 ; 12.252 ; Rise       ; KEY[0]          ;
+;  HEX3[1]  ; KEY[0]     ; 12.445 ; 12.445 ; Rise       ; KEY[0]          ;
+;  HEX3[2]  ; KEY[0]     ; 12.444 ; 12.444 ; Rise       ; KEY[0]          ;
+;  HEX3[3]  ; KEY[0]     ; 12.279 ; 12.279 ; Rise       ; KEY[0]          ;
+;  HEX3[4]  ; KEY[0]     ; 12.263 ; 12.263 ; Rise       ; KEY[0]          ;
+;  HEX3[5]  ; KEY[0]     ; 11.922 ; 11.922 ; Rise       ; KEY[0]          ;
+;  HEX3[6]  ; KEY[0]     ; 12.270 ; 12.270 ; Rise       ; KEY[0]          ;
+; HEX2[*]   ; KEY[1]     ; 12.725 ; 12.725 ; Rise       ; KEY[1]          ;
+;  HEX2[0]  ; KEY[1]     ; 12.334 ; 12.334 ; Rise       ; KEY[1]          ;
+;  HEX2[1]  ; KEY[1]     ; 12.696 ; 12.696 ; Rise       ; KEY[1]          ;
+;  HEX2[2]  ; KEY[1]     ; 12.686 ; 12.686 ; Rise       ; KEY[1]          ;
+;  HEX2[3]  ; KEY[1]     ; 12.725 ; 12.725 ; Rise       ; KEY[1]          ;
+;  HEX2[4]  ; KEY[1]     ; 12.710 ; 12.710 ; Rise       ; KEY[1]          ;
+;  HEX2[5]  ; KEY[1]     ; 12.703 ; 12.703 ; Rise       ; KEY[1]          ;
+;  HEX2[6]  ; KEY[1]     ; 12.716 ; 12.716 ; Rise       ; KEY[1]          ;
+; HEX0[*]   ; KEY[2]     ; 14.081 ; 14.081 ; Rise       ; KEY[2]          ;
+;  HEX0[0]  ; KEY[2]     ; 12.270 ; 12.270 ; Rise       ; KEY[2]          ;
+;  HEX0[1]  ; KEY[2]     ; 12.298 ; 12.298 ; Rise       ; KEY[2]          ;
+;  HEX0[2]  ; KEY[2]     ; 13.456 ; 13.456 ; Rise       ; KEY[2]          ;
+;  HEX0[3]  ; KEY[2]     ; 14.081 ; 14.081 ; Rise       ; KEY[2]          ;
+;  HEX0[4]  ; KEY[2]     ; 12.651 ; 12.651 ; Rise       ; KEY[2]          ;
+;  HEX0[5]  ; KEY[2]     ; 12.631 ; 12.631 ; Rise       ; KEY[2]          ;
+;  HEX0[6]  ; KEY[2]     ; 13.437 ; 13.437 ; Rise       ; KEY[2]          ;
+; HEX1[*]   ; KEY[2]     ; 12.358 ; 12.358 ; Rise       ; KEY[2]          ;
+;  HEX1[0]  ; KEY[2]     ; 11.520 ; 11.520 ; Rise       ; KEY[2]          ;
+;  HEX1[1]  ; KEY[2]     ; 11.308 ; 11.308 ; Rise       ; KEY[2]          ;
+;  HEX1[2]  ; KEY[2]     ; 11.117 ; 11.117 ; Rise       ; KEY[2]          ;
+;  HEX1[3]  ; KEY[2]     ; 12.195 ; 12.195 ; Rise       ; KEY[2]          ;
+;  HEX1[4]  ; KEY[2]     ; 11.208 ; 11.208 ; Rise       ; KEY[2]          ;
+;  HEX1[5]  ; KEY[2]     ; 11.792 ; 11.792 ; Rise       ; KEY[2]          ;
+;  HEX1[6]  ; KEY[2]     ; 12.358 ; 12.358 ; Rise       ; KEY[2]          ;
+; LEDR[*]   ; KEY[2]     ; 7.586  ; 7.586  ; Rise       ; KEY[2]          ;
+;  LEDR[0]  ; KEY[2]     ; 6.873  ; 6.873  ; Rise       ; KEY[2]          ;
+;  LEDR[1]  ; KEY[2]     ; 6.658  ; 6.658  ; Rise       ; KEY[2]          ;
+;  LEDR[2]  ; KEY[2]     ; 7.586  ; 7.586  ; Rise       ; KEY[2]          ;
+;  LEDR[3]  ; KEY[2]     ; 7.544  ; 7.544  ; Rise       ; KEY[2]          ;
+; LEDG[*]   ; KEY[3]     ; 7.199  ; 7.199  ; Rise       ; KEY[3]          ;
+;  LEDG[0]  ; KEY[3]     ; 7.187  ; 7.187  ; Rise       ; KEY[3]          ;
+;  LEDG[1]  ; KEY[3]     ; 7.199  ; 7.199  ; Rise       ; KEY[3]          ;
+;  LEDG[2]  ; KEY[3]     ; 7.163  ; 7.163  ; Rise       ; KEY[3]          ;
+;  LEDG[3]  ; KEY[3]     ; 7.190  ; 7.190  ; Rise       ; KEY[3]          ;
++-----------+------------+--------+--------+------------+-----------------+
+
+
++-----------------------------------------------------------------------+
+; Minimum Clock to Output Times                                         ;
++-----------+------------+-------+-------+------------+-----------------+
+; Data Port ; Clock Port ; Rise  ; Fall  ; Clock Edge ; Clock Reference ;
++-----------+------------+-------+-------+------------+-----------------+
+; HEX3[*]   ; KEY[0]     ; 4.729 ; 4.729 ; Rise       ; KEY[0]          ;
+;  HEX3[0]  ; KEY[0]     ; 4.853 ; 4.853 ; Rise       ; KEY[0]          ;
+;  HEX3[1]  ; KEY[0]     ; 5.000 ; 5.000 ; Rise       ; KEY[0]          ;
+;  HEX3[2]  ; KEY[0]     ; 4.995 ; 4.995 ; Rise       ; KEY[0]          ;
+;  HEX3[3]  ; KEY[0]     ; 4.872 ; 4.872 ; Rise       ; KEY[0]          ;
+;  HEX3[4]  ; KEY[0]     ; 4.866 ; 4.866 ; Rise       ; KEY[0]          ;
+;  HEX3[5]  ; KEY[0]     ; 4.729 ; 4.729 ; Rise       ; KEY[0]          ;
+;  HEX3[6]  ; KEY[0]     ; 4.875 ; 4.875 ; Rise       ; KEY[0]          ;
+; HEX2[*]   ; KEY[1]     ; 4.585 ; 4.585 ; Rise       ; KEY[1]          ;
+;  HEX2[0]  ; KEY[1]     ; 4.585 ; 4.585 ; Rise       ; KEY[1]          ;
+;  HEX2[1]  ; KEY[1]     ; 4.725 ; 4.725 ; Rise       ; KEY[1]          ;
+;  HEX2[2]  ; KEY[1]     ; 4.746 ; 4.746 ; Rise       ; KEY[1]          ;
+;  HEX2[3]  ; KEY[1]     ; 4.751 ; 4.751 ; Rise       ; KEY[1]          ;
+;  HEX2[4]  ; KEY[1]     ; 4.738 ; 4.738 ; Rise       ; KEY[1]          ;
+;  HEX2[5]  ; KEY[1]     ; 4.730 ; 4.730 ; Rise       ; KEY[1]          ;
+;  HEX2[6]  ; KEY[1]     ; 4.752 ; 4.752 ; Rise       ; KEY[1]          ;
+; HEX0[*]   ; KEY[2]     ; 4.882 ; 4.882 ; Rise       ; KEY[2]          ;
+;  HEX0[0]  ; KEY[2]     ; 4.882 ; 4.882 ; Rise       ; KEY[2]          ;
+;  HEX0[1]  ; KEY[2]     ; 4.909 ; 4.909 ; Rise       ; KEY[2]          ;
+;  HEX0[2]  ; KEY[2]     ; 5.232 ; 5.232 ; Rise       ; KEY[2]          ;
+;  HEX0[3]  ; KEY[2]     ; 4.989 ; 4.989 ; Rise       ; KEY[2]          ;
+;  HEX0[4]  ; KEY[2]     ; 5.054 ; 5.054 ; Rise       ; KEY[2]          ;
+;  HEX0[5]  ; KEY[2]     ; 5.062 ; 5.062 ; Rise       ; KEY[2]          ;
+;  HEX0[6]  ; KEY[2]     ; 5.225 ; 5.225 ; Rise       ; KEY[2]          ;
+; HEX1[*]   ; KEY[2]     ; 4.557 ; 4.557 ; Rise       ; KEY[2]          ;
+;  HEX1[0]  ; KEY[2]     ; 4.787 ; 4.787 ; Rise       ; KEY[2]          ;
+;  HEX1[1]  ; KEY[2]     ; 4.625 ; 4.625 ; Rise       ; KEY[2]          ;
+;  HEX1[2]  ; KEY[2]     ; 4.557 ; 4.557 ; Rise       ; KEY[2]          ;
+;  HEX1[3]  ; KEY[2]     ; 4.927 ; 4.927 ; Rise       ; KEY[2]          ;
+;  HEX1[4]  ; KEY[2]     ; 4.595 ; 4.595 ; Rise       ; KEY[2]          ;
+;  HEX1[5]  ; KEY[2]     ; 4.823 ; 4.823 ; Rise       ; KEY[2]          ;
+;  HEX1[6]  ; KEY[2]     ; 5.127 ; 5.127 ; Rise       ; KEY[2]          ;
+; LEDR[*]   ; KEY[2]     ; 3.222 ; 3.222 ; Rise       ; KEY[2]          ;
+;  LEDR[0]  ; KEY[2]     ; 3.298 ; 3.298 ; Rise       ; KEY[2]          ;
+;  LEDR[1]  ; KEY[2]     ; 3.222 ; 3.222 ; Rise       ; KEY[2]          ;
+;  LEDR[2]  ; KEY[2]     ; 3.591 ; 3.591 ; Rise       ; KEY[2]          ;
+;  LEDR[3]  ; KEY[2]     ; 3.574 ; 3.574 ; Rise       ; KEY[2]          ;
+; LEDG[*]   ; KEY[3]     ; 3.418 ; 3.418 ; Rise       ; KEY[3]          ;
+;  LEDG[0]  ; KEY[3]     ; 3.430 ; 3.430 ; Rise       ; KEY[3]          ;
+;  LEDG[1]  ; KEY[3]     ; 3.437 ; 3.437 ; Rise       ; KEY[3]          ;
+;  LEDG[2]  ; KEY[3]     ; 3.418 ; 3.418 ; Rise       ; KEY[3]          ;
+;  LEDG[3]  ; KEY[3]     ; 3.431 ; 3.431 ; Rise       ; KEY[3]          ;
++-----------+------------+-------+-------+------------+-----------------+
+
+
++--------------------------------------------------------------+
+; Progagation Delay                                            ;
++------------+-------------+--------+--------+--------+--------+
+; Input Port ; Output Port ; RR     ; RF     ; FR     ; FF     ;
++------------+-------------+--------+--------+--------+--------+
+; SW[0]      ; HEX0[0]     ; 9.940  ; 9.940  ; 9.940  ; 9.940  ;
+; SW[0]      ; HEX0[1]     ; 9.967  ; 9.967  ; 9.967  ; 9.967  ;
+; SW[0]      ; HEX0[2]     ;        ; 11.124 ; 11.124 ;        ;
+; SW[0]      ; HEX0[3]     ; 11.050 ; 11.050 ; 11.050 ; 11.050 ;
+; SW[0]      ; HEX0[4]     ; 10.328 ;        ;        ; 10.328 ;
+; SW[0]      ; HEX0[5]     ; 10.333 ;        ;        ; 10.333 ;
+; SW[0]      ; HEX0[6]     ; 11.110 ; 10.798 ; 10.798 ; 11.110 ;
+; SW[1]      ; HEX0[0]     ; 9.400  ; 9.400  ; 9.400  ; 9.400  ;
+; SW[1]      ; HEX0[1]     ; 9.425  ; 9.425  ; 9.425  ; 9.425  ;
+; SW[1]      ; HEX0[2]     ; 11.337 ; 10.583 ; 10.583 ; 11.337 ;
+; SW[1]      ; HEX0[3]     ; 12.074 ; 12.074 ; 12.074 ; 12.074 ;
+; SW[1]      ; HEX0[4]     ;        ; 9.783  ; 9.783  ;        ;
+; SW[1]      ; HEX0[5]     ; 9.792  ; 9.792  ; 9.792  ; 9.792  ;
+; SW[1]      ; HEX0[6]     ; 10.564 ; 10.564 ; 10.564 ; 10.564 ;
+; SW[2]      ; HEX0[0]     ; 10.963 ; 10.963 ; 10.963 ; 10.963 ;
+; SW[2]      ; HEX0[1]     ; 10.991 ;        ;        ; 10.991 ;
+; SW[2]      ; HEX0[2]     ; 12.149 ; 11.735 ; 11.735 ; 12.149 ;
+; SW[2]      ; HEX0[3]     ; 10.872 ; 10.872 ; 10.872 ; 10.872 ;
+; SW[2]      ; HEX0[4]     ; 11.344 ; 11.344 ; 11.344 ; 11.344 ;
+; SW[2]      ; HEX0[5]     ; 11.324 ; 11.324 ; 11.324 ; 11.324 ;
+; SW[2]      ; HEX0[6]     ; 12.130 ; 12.130 ; 12.130 ; 12.130 ;
+; SW[3]      ; HEX0[0]     ; 11.429 ; 11.429 ; 11.429 ; 11.429 ;
+; SW[3]      ; HEX0[1]     ; 11.491 ; 11.491 ; 11.491 ; 11.491 ;
+; SW[3]      ; HEX0[2]     ; 12.646 ; 12.207 ; 12.207 ; 12.646 ;
+; SW[3]      ; HEX0[3]     ; 12.565 ; 12.565 ; 12.565 ; 12.565 ;
+; SW[3]      ; HEX0[4]     ;        ; 11.815 ; 11.815 ;        ;
+; SW[3]      ; HEX0[5]     ; 11.804 ; 11.804 ; 11.804 ; 11.804 ;
+; SW[3]      ; HEX0[6]     ; 12.320 ; 11.814 ; 11.814 ; 12.320 ;
+; SW[9]      ; HEX0[0]     ; 11.929 ; 11.929 ; 11.929 ; 11.929 ;
+; SW[9]      ; HEX0[1]     ; 11.957 ; 11.957 ; 11.957 ; 11.957 ;
+; SW[9]      ; HEX0[2]     ; 13.214 ; 13.214 ; 13.214 ; 13.214 ;
+; SW[9]      ; HEX0[3]     ; 13.951 ; 13.951 ; 13.951 ; 13.951 ;
+; SW[9]      ; HEX0[4]     ; 12.310 ; 12.310 ; 12.310 ; 12.310 ;
+; SW[9]      ; HEX0[5]     ; 12.290 ; 12.290 ; 12.290 ; 12.290 ;
+; SW[9]      ; HEX0[6]     ; 13.096 ; 13.096 ; 13.096 ; 13.096 ;
++------------+-------------+--------+--------+--------+--------+
+
+
++----------------------------------------------------------+
+; Minimum Progagation Delay                                ;
++------------+-------------+-------+-------+-------+-------+
+; Input Port ; Output Port ; RR    ; RF    ; FR    ; FF    ;
++------------+-------------+-------+-------+-------+-------+
+; SW[0]      ; HEX0[0]     ; 4.486 ; 4.486 ; 4.486 ; 4.486 ;
+; SW[0]      ; HEX0[1]     ; 4.515 ; 4.515 ; 4.515 ; 4.515 ;
+; SW[0]      ; HEX0[2]     ;       ; 4.808 ; 4.808 ;       ;
+; SW[0]      ; HEX0[3]     ; 4.710 ; 4.710 ; 4.710 ; 4.710 ;
+; SW[0]      ; HEX0[4]     ; 4.661 ;       ;       ; 4.661 ;
+; SW[0]      ; HEX0[5]     ; 4.666 ;       ;       ; 4.666 ;
+; SW[0]      ; HEX0[6]     ; 4.941 ; 4.827 ; 4.827 ; 4.941 ;
+; SW[1]      ; HEX0[0]     ; 4.245 ; 4.245 ; 4.245 ; 4.245 ;
+; SW[1]      ; HEX0[1]     ; 4.272 ; 4.272 ; 4.272 ; 4.272 ;
+; SW[1]      ; HEX0[2]     ; 4.595 ; 4.686 ; 4.686 ; 4.595 ;
+; SW[1]      ; HEX0[3]     ; 4.352 ; 4.352 ; 4.352 ; 4.352 ;
+; SW[1]      ; HEX0[4]     ;       ; 4.417 ; 4.417 ;       ;
+; SW[1]      ; HEX0[5]     ; 4.425 ; 4.425 ; 4.425 ; 4.425 ;
+; SW[1]      ; HEX0[6]     ; 4.695 ; 4.588 ; 4.588 ; 4.695 ;
+; SW[2]      ; HEX0[0]     ; 4.868 ; 4.868 ; 4.868 ; 4.868 ;
+; SW[2]      ; HEX0[1]     ; 4.896 ;       ;       ; 4.896 ;
+; SW[2]      ; HEX0[2]     ; 4.566 ; 5.193 ; 5.193 ; 4.566 ;
+; SW[2]      ; HEX0[3]     ; 4.805 ; 4.805 ; 4.805 ; 4.805 ;
+; SW[2]      ; HEX0[4]     ; 5.038 ; 5.038 ; 5.038 ; 5.038 ;
+; SW[2]      ; HEX0[5]     ; 5.046 ; 5.046 ; 5.046 ; 5.046 ;
+; SW[2]      ; HEX0[6]     ; 5.210 ; 5.317 ; 5.317 ; 5.210 ;
+; SW[3]      ; HEX0[0]     ; 5.134 ; 5.134 ; 5.134 ; 5.134 ;
+; SW[3]      ; HEX0[1]     ; 5.166 ; 5.166 ; 5.166 ; 5.166 ;
+; SW[3]      ; HEX0[2]     ; 5.295 ; 5.462 ; 5.462 ; 5.295 ;
+; SW[3]      ; HEX0[3]     ; 5.527 ; 5.527 ; 5.527 ; 5.527 ;
+; SW[3]      ; HEX0[4]     ;       ; 5.314 ; 5.314 ;       ;
+; SW[3]      ; HEX0[5]     ; 5.307 ; 5.307 ; 5.307 ; 5.307 ;
+; SW[3]      ; HEX0[6]     ; 5.486 ; 5.308 ; 5.308 ; 5.486 ;
+; SW[9]      ; HEX0[0]     ; 4.971 ; 4.971 ; 4.971 ; 4.971 ;
+; SW[9]      ; HEX0[1]     ; 5.000 ; 5.000 ; 5.000 ; 5.000 ;
+; SW[9]      ; HEX0[2]     ; 5.163 ; 5.163 ; 5.163 ; 5.163 ;
+; SW[9]      ; HEX0[3]     ; 5.127 ; 5.127 ; 5.127 ; 5.127 ;
+; SW[9]      ; HEX0[4]     ; 5.146 ; 5.146 ; 5.146 ; 5.146 ;
+; SW[9]      ; HEX0[5]     ; 5.151 ; 5.151 ; 5.151 ; 5.151 ;
+; SW[9]      ; HEX0[6]     ; 5.312 ; 5.312 ; 5.312 ; 5.312 ;
++------------+-------------+-------+-------+-------+-------+
+
+
++-------------------------------------------------------------------+
+; Setup Transfers                                                   ;
++------------+----------+----------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+----------+----------+----------+----------+
+; KEY[2]     ; KEY[0]   ; 4        ; 0        ; 0        ; 0        ;
+; KEY[2]     ; KEY[1]   ; 4        ; 0        ; 0        ; 0        ;
+; KEY[0]     ; KEY[2]   ; 10       ; 0        ; 0        ; 0        ;
+; KEY[1]     ; KEY[2]   ; 10       ; 0        ; 0        ; 0        ;
+; KEY[2]     ; KEY[2]   ; 94       ; 0        ; 0        ; 0        ;
+; KEY[3]     ; KEY[2]   ; 4        ; 0        ; 0        ; 0        ;
+; KEY[0]     ; KEY[3]   ; 22       ; 0        ; 0        ; 0        ;
+; KEY[1]     ; KEY[3]   ; 22       ; 0        ; 0        ; 0        ;
+; KEY[2]     ; KEY[3]   ; 196      ; 0        ; 0        ; 0        ;
+; KEY[3]     ; KEY[3]   ; 8        ; 0        ; 0        ; 0        ;
++------------+----------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
++-------------------------------------------------------------------+
+; Hold Transfers                                                    ;
++------------+----------+----------+----------+----------+----------+
+; From Clock ; To Clock ; RR Paths ; FR Paths ; RF Paths ; FF Paths ;
++------------+----------+----------+----------+----------+----------+
+; KEY[2]     ; KEY[0]   ; 4        ; 0        ; 0        ; 0        ;
+; KEY[2]     ; KEY[1]   ; 4        ; 0        ; 0        ; 0        ;
+; KEY[0]     ; KEY[2]   ; 10       ; 0        ; 0        ; 0        ;
+; KEY[1]     ; KEY[2]   ; 10       ; 0        ; 0        ; 0        ;
+; KEY[2]     ; KEY[2]   ; 94       ; 0        ; 0        ; 0        ;
+; KEY[3]     ; KEY[2]   ; 4        ; 0        ; 0        ; 0        ;
+; KEY[0]     ; KEY[3]   ; 22       ; 0        ; 0        ; 0        ;
+; KEY[1]     ; KEY[3]   ; 22       ; 0        ; 0        ; 0        ;
+; KEY[2]     ; KEY[3]   ; 196      ; 0        ; 0        ; 0        ;
+; KEY[3]     ; KEY[3]   ; 8        ; 0        ; 0        ; 0        ;
++------------+----------+----------+----------+----------+----------+
+Entries labeled "false path" only account for clock-to-clock false paths and not path-based false paths. As a result, actual path counts may be lower than reported.
+
+
+---------------
+; Report TCCS ;
+---------------
+No dedicated SERDES Transmitter circuitry present in device or used in design
+
+
+---------------
+; Report RSKM ;
+---------------
+No dedicated SERDES Receiver circuitry present in device or used in design
+
+
++------------------------------------------------+
+; Unconstrained Paths                            ;
++---------------------------------+-------+------+
+; Property                        ; Setup ; Hold ;
++---------------------------------+-------+------+
+; Illegal Clocks                  ; 0     ; 0    ;
+; Unconstrained Clocks            ; 0     ; 0    ;
+; Unconstrained Input Ports       ; 10    ; 10   ;
+; Unconstrained Input Port Paths  ; 123   ; 123  ;
+; Unconstrained Output Ports      ; 36    ; 36   ;
+; Unconstrained Output Port Paths ; 155   ; 155  ;
++---------------------------------+-------+------+
+
+
++------------------------------------+
+; TimeQuest Timing Analyzer Messages ;
++------------------------------------+
+Info: *******************************************************************
+Info: Running Quartus II 64-Bit TimeQuest Timing Analyzer
+    Info: Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+    Info: Processing started: Fri May 10 22:13:56 2024
+Info: Command: quartus_sta teste_ula_estendida -c teste_ula_estendida
+Info: qsta_default_script.tcl version: #1
+Warning (20028): Parallel compilation is not licensed and has been disabled
+Info (21077): Low junction temperature is 0 degrees C
+Info (21077): High junction temperature is 85 degrees C
+Critical Warning (332012): Synopsys Design Constraints File file not found: 'teste_ula_estendida.sdc'. A Synopsys Design Constraints File is required by the TimeQuest Timing Analyzer to get proper timing constraints. Without it, the Compiler will not properly optimize the design.
+Info (332142): No user constrained base clocks found in the design. Calling "derive_clocks -period 1.0"
+Info (332105): Deriving Clocks
+    Info (332105): create_clock -period 1.000 -name KEY[3] KEY[3]
+    Info (332105): create_clock -period 1.000 -name KEY[2] KEY[2]
+    Info (332105): create_clock -period 1.000 -name KEY[0] KEY[0]
+    Info (332105): create_clock -period 1.000 -name KEY[1] KEY[1]
+Info: Found TIMEQUEST_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
+Info: Analyzing Slow Model
+Critical Warning (332148): Timing requirements not met
+Info (332146): Worst-case setup slack is -5.201
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -5.201       -19.209 KEY[3] 
+    Info (332119):    -4.715       -15.759 KEY[2] 
+    Info (332119):    -1.133        -3.594 KEY[0] 
+    Info (332119):    -1.111        -2.771 KEY[1] 
+Info (332146): Worst-case hold slack is 0.445
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):     0.445         0.000 KEY[3] 
+    Info (332119):     1.186         0.000 KEY[1] 
+    Info (332119):     1.289         0.000 KEY[0] 
+    Info (332119):     1.460         0.000 KEY[2] 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is -1.469
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -1.469        -6.357 KEY[0] 
+    Info (332119):    -1.469        -6.357 KEY[1] 
+    Info (332119):    -1.469        -6.357 KEY[2] 
+    Info (332119):    -1.469        -6.357 KEY[3] 
+Info (332001): The selected device family is not supported by the report_metastability command.
+Info: Analyzing Fast Model
+Critical Warning (332148): Timing requirements not met
+Info (332146): Worst-case setup slack is -1.250
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -1.250        -4.450 KEY[3] 
+    Info (332119):    -1.099        -3.227 KEY[2] 
+    Info (332119):     0.132         0.000 KEY[0] 
+    Info (332119):     0.146         0.000 KEY[1] 
+Info (332146): Worst-case hold slack is 0.215
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):     0.215         0.000 KEY[3] 
+    Info (332119):     0.445         0.000 KEY[1] 
+    Info (332119):     0.512         0.000 KEY[0] 
+    Info (332119):     0.563         0.000 KEY[2] 
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332146): Worst-case minimum pulse width slack is -1.222
+    Info (332119):     Slack End Point TNS Clock 
+    Info (332119): ========= ============= =====================
+    Info (332119):    -1.222        -5.222 KEY[0] 
+    Info (332119):    -1.222        -5.222 KEY[1] 
+    Info (332119):    -1.222        -5.222 KEY[2] 
+    Info (332119):    -1.222        -5.222 KEY[3] 
+Info (332001): The selected device family is not supported by the report_metastability command.
+Info (332102): Design is not fully constrained for setup requirements
+Info (332102): Design is not fully constrained for hold requirements
+Info: Quartus II 64-Bit TimeQuest Timing Analyzer was successful. 0 errors, 4 warnings
+    Info: Peak virtual memory: 4538 megabytes
+    Info: Processing ended: Fri May 10 22:13:57 2024
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:00
+
+

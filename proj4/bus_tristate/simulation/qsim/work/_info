@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\User\Documents\EA773_PROJS\proj4\bus_tristate\simulation\qsim
+vbus_tristate
+Z1 ImBCX`FF`UZ3bV<HC9=1]_0
+Z2 VefCjBBhOTNYZSEM:KRBE53
+Z3 dC:\Users\User\Documents\EA773_PROJS\proj4\bus_tristate\simulation\qsim
+Z4 w1715387348
+Z5 8bus_tristate.vo
+Z6 Fbus_tristate.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 o-work work -O0
+!i10b 1
+Z9 !s100 Zg9KlYkImI?6GMH>5a4lm0
+!s85 0
+Z10 !s108 1715387350.575000
+Z11 !s107 bus_tristate.vo|
+Z12 !s90 -work|work|bus_tristate.vo|
+!s101 -O0
+vbus_tristate_vlg_check_tst
+!i10b 1
+!s100 0b]ENZb=XbLJR^[fCf04E2
+IdW:B6MY@dI<l7^f3KOnEY3
+VLk00nZhg:6BE2O9YMA@i_3
+R3
+Z13 w1715387347
+Z14 8bus_tristate.vt
+Z15 Fbus_tristate.vt
+L0 59
+R7
+r1
+!s85 0
+31
+Z16 !s108 1715387350.758000
+Z17 !s107 bus_tristate.vt|
+Z18 !s90 -work|work|bus_tristate.vt|
+!s101 -O0
+R8
+vbus_tristate_vlg_sample_tst
+!i10b 1
+!s100 <mTW3N3@WA[NEO_4N2l9D2
+I]1D[B9=BknEVS<5Y`kC<?2
+VZ]d3g0LM<]K3z:^N]imN=3
+R3
+R13
+R14
+R15
+L0 29
+R7
+r1
+!s85 0
+31
+R16
+R17
+R18
+!s101 -O0
+R8
+vbus_tristate_vlg_vec_tst
+!i10b 1
+!s100 c;k=]d^TmMQHYl^f0mD1U2
+I@1CLLn6QG9@MGd[4SaR:X2
+VjS3_mc@2XCc9KicYH4TY93
+R3
+R13
+R14
+R15
+L0 207
+R7
+r1
+!s85 0
+31
+R16
+R17
+R18
+!s101 -O0
+R8

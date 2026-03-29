@@ -1,0 +1,24 @@
+Quartus II Archive log --	C:/Users/User/Documents/EA773_PROJS/proj3/teste_contador_m256/teste_contador_m256.qarlog
+
+Archive:	C:/Users/User/Documents/EA773_PROJS/proj3/teste_contador_m256/teste_contador_m256.qar
+Date:		Sun Apr 28 11:22:42 2024
+Quartus II 64-Bit		13.0.1 Build 232 06/12/2013 SP 1 SJ Web Edition
+
+	=========== Files Selected: ===========
+C:/Users/User/Documents/EA773_PROJS/proj3/Contador_padrao/contador_padrao.bdf
+C:/Users/User/Documents/EA773_PROJS/proj3/clear/clear.bdf
+C:/Users/User/Documents/EA773_PROJS/proj3/contador_base/contador_base.bdf
+C:/Users/User/Documents/EA773_PROJS/proj3/contador_m16/contador_m16.bdf
+C:/Users/User/Documents/EA773_PROJS/proj3/contador_m256/bus_contador_m256.bdf
+C:/Users/User/Documents/EA773_PROJS/proj3/load/load.bdf
+C:/Users/User/Documents/EA773_PROJS/proj3/mux_contador/mux_contador.bdf
+C:/Users/User/Documents/EA773_PROJS/proj3/mux_simples/mux_simples.bdf
+C:/Users/User/Documents/EA773_PROJS/proj3/teste_contador_m256/incremental_db/compiled_partitions/teste_contador_m256.db_info
+C:/Users/User/Documents/EA773_PROJS/proj3/teste_contador_m256/teste_contador_m256.bdf
+C:/Users/User/Documents/EA773_PROJS/proj3/teste_contador_m256/teste_contador_m256.qpf
+C:/Users/User/Documents/EA773_PROJS/proj3/teste_contador_m256/teste_contador_m256.qsf
+c:/altera/13.0sp1/quartus/bin64/assignment_defaults.qdf
+	======= Total: 13 files to archive =======
+
+	================ Status: ===============
+All files archived successfully.

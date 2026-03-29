@@ -1,0 +1,388 @@
+$comment
+	File created using the following command:
+		vcd file rom_16x4_C_mod3_msb.msim.vcd -direction
+$end
+$date
+	Sat Jun 08 18:30:45 2024
+$end
+$version
+	ModelSim Version 10.1d
+$end
+$timescale
+	1ps
+$end
+$scope module rom_16x4_C_mod3_msb_vlg_vec_tst $end
+$var reg 4 ! addr [3:0] $end
+$var reg 1 " SEL $end
+$var wire 1 # d [3] $end
+$var wire 1 $ d [2] $end
+$var wire 1 % d [1] $end
+$var wire 1 & d [0] $end
+$var wire 1 ' sampler $end
+$scope module i1 $end
+$var wire 1 ( gnd $end
+$var wire 1 ) vcc $end
+$var wire 1 * unknown $end
+$var tri1 1 + devclrn $end
+$var tri1 1 , devpor $end
+$var tri1 1 - devoe $end
+$var wire 1 . SEL~combout $end
+$var wire 1 / inst2~1_combout $end
+$var wire 1 0 inst2~2_combout $end
+$var wire 1 1 inst8~1_combout $end
+$var wire 1 2 inst8~2_combout $end
+$var wire 1 3 inst4~1_combout $end
+$var wire 1 4 inst4~2_combout $end
+$var wire 1 5 inst5~1_combout $end
+$var wire 1 6 inst5~2_combout $end
+$var wire 1 7 addr~combout [3] $end
+$var wire 1 8 addr~combout [2] $end
+$var wire 1 9 addr~combout [1] $end
+$var wire 1 : addr~combout [0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b0 !
+0"
+z&
+z%
+z$
+z#
+x'
+0(
+1)
+x*
+1+
+1,
+1-
+0.
+0/
+10
+01
+12
+03
+14
+05
+16
+0:
+09
+08
+07
+$end
+#25000
+1"
+1.
+0'
+04
+02
+00
+1&
+1%
+1$
+1#
+0%
+0$
+0#
+#50000
+b1 !
+0"
+1:
+0.
+1'
+15
+1/
+14
+12
+10
+z&
+z%
+z$
+z#
+#75000
+1"
+1.
+0'
+06
+04
+02
+1&
+1%
+1$
+1#
+0&
+0%
+0$
+#100000
+b11 !
+b10 !
+0"
+0:
+19
+0.
+1'
+05
+13
+0/
+16
+14
+12
+z&
+z%
+z$
+z#
+#125000
+1"
+1.
+0'
+02
+00
+1&
+1%
+1$
+1#
+0$
+0#
+#150000
+b11 !
+0"
+1:
+0.
+1'
+15
+03
+1/
+12
+10
+z&
+z%
+z$
+z#
+#175000
+1"
+1.
+0'
+06
+04
+02
+1&
+1%
+1$
+1#
+0&
+0%
+0$
+#200000
+b111 !
+b101 !
+b100 !
+0"
+0:
+09
+18
+0.
+1'
+11
+0/
+16
+14
+12
+z&
+z%
+z$
+z#
+#225000
+1"
+1.
+0'
+06
+04
+00
+1&
+1%
+1$
+1#
+0&
+0%
+0#
+#250000
+b101 !
+0"
+1:
+0.
+1'
+16
+14
+10
+z&
+z%
+z$
+z#
+#275000
+1"
+1.
+0'
+06
+04
+00
+1&
+1%
+1$
+1#
+0&
+0%
+0#
+#300000
+b111 !
+b110 !
+0"
+0:
+19
+0.
+1'
+05
+01
+16
+14
+10
+z&
+z%
+z$
+z#
+#325000
+1"
+1.
+0'
+04
+02
+00
+1&
+1%
+1$
+1#
+0%
+0$
+0#
+#350000
+b111 !
+0"
+1:
+0.
+1'
+15
+1/
+14
+12
+10
+z&
+z%
+z$
+z#
+#375000
+1"
+1.
+0'
+06
+04
+02
+1&
+1%
+1$
+1#
+0&
+0%
+0$
+#400000
+b1111 !
+b1011 !
+b1001 !
+b1000 !
+0"
+0:
+09
+08
+17
+0.
+1'
+05
+13
+0/
+16
+14
+12
+z&
+z%
+z$
+z#
+#425000
+1"
+1.
+0'
+02
+00
+1&
+1%
+1$
+1#
+0$
+0#
+#450000
+b1001 !
+0"
+1:
+0.
+1'
+15
+03
+1/
+12
+10
+z&
+z%
+z$
+z#
+#475000
+1"
+1.
+0'
+06
+04
+02
+1&
+1%
+1$
+1#
+0&
+0%
+0$
+#500000
+b1011 !
+b1010 !
+0"
+0:
+19
+0.
+1'
+16
+14
+12
+z&
+z%
+z$
+z#
+#525000
+1"
+1.
+0'
+06
+04
+02
+1&
+1%
+1$
+1#
+0&
+0%
+0$
+#550000

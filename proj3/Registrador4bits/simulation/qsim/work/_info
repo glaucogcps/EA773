@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\User\Documents\EA773_PROJS\proj3\Registrador4bits\simulation\qsim
+vregistrador_4bits
+Z1 I7ak4zIGM9Oh6A=_mE>ZoW2
+Z2 VPI`H@YBmGlYgI8_EKM9B73
+Z3 dC:\Users\User\Documents\EA773_PROJS\proj3\Registrador4bits\simulation\qsim
+Z4 w1714316477
+Z5 8registrador_4bits.vo
+Z6 Fregistrador_4bits.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 o-work work -O0
+!i10b 1
+Z9 !s100 o<X94[E9>^CX`9E:8A:g>1
+!s85 0
+Z10 !s108 1714316481.274000
+Z11 !s107 registrador_4bits.vo|
+Z12 !s90 -work|work|registrador_4bits.vo|
+!s101 -O0
+vregistrador_4bits_vlg_check_tst
+!i10b 1
+!s100 F<0E3znAIgCQVDjL82=]z0
+IS5kK`I@E:f[9ziYh[dhJo0
+VGR35X2:6M[mBdHJ^8CUm=0
+R3
+Z13 w1714316476
+Z14 8registrador_4bits.vt
+Z15 Fregistrador_4bits.vt
+L0 63
+R7
+r1
+!s85 0
+31
+Z16 !s108 1714316481.486000
+Z17 !s107 registrador_4bits.vt|
+Z18 !s90 -work|work|registrador_4bits.vt|
+!s101 -O0
+R8
+vregistrador_4bits_vlg_sample_tst
+!i10b 1
+!s100 :hK^]_aDiB048EdJICfSi3
+IhlgEcd=go5iAXKOoYa=g93
+VU7:PUJmhgGE?:iGmj7Tb61
+R3
+R13
+R14
+R15
+L0 29
+R7
+r1
+!s85 0
+31
+R16
+R17
+R18
+!s101 -O0
+R8
+vregistrador_4bits_vlg_vec_tst
+!i10b 1
+!s100 ?NGZJ`1RZj>;TPQU6m^Ra1
+IfE?>YBW_cXSa2<=_iAeOZ3
+V70Ec?@3z?KzPGX[QmKM2>0
+R3
+R13
+R14
+R15
+L0 211
+R7
+r1
+!s85 0
+31
+R16
+R17
+R18
+!s101 -O0
+R8

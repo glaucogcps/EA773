@@ -1,0 +1,14 @@
+vendor_name = ModelSim
+source_file = 1, C:/Users/User/Documents/EA773_PROJS/Proj2/zera/zera.bdf
+source_file = 1, C:/Users/User/Documents/EA773_PROJS/Proj2/zera/Waveform.vwf
+source_file = 1, C:/Users/User/Documents/EA773_PROJS/Proj2/zera/db/zera.cbx.xml
+design_name = zera
+instance = comp, \zera~I , zera, zera, 1
+instance = comp, \i[3]~I , i[3], zera, 1
+instance = comp, \i[2]~I , i[2], zera, 1
+instance = comp, \i[1]~I , i[1], zera, 1
+instance = comp, \i[0]~I , i[0], zera, 1
+instance = comp, \o[3]~I , o[3], zera, 1
+instance = comp, \o[2]~I , o[2], zera, 1
+instance = comp, \o[1]~I , o[1], zera, 1
+instance = comp, \o[0]~I , o[0], zera, 1

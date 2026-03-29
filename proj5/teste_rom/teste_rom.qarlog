@@ -1,0 +1,51 @@
+Quartus II Archive log --	C:/Users/User/Documents/EA773_PROJS/proj5/teste_rom/teste_rom.qarlog
+
+Archive:	C:/Users/User/Documents/EA773_PROJS/proj5/teste_rom/teste_rom.qar
+Date:		Tue May 21 10:35:42 2024
+Quartus II 64-Bit		13.0.1 Build 232 06/12/2013 SP 1 SJ Web Edition
+
+	=========== Files Selected: ===========
+C:/Users/User/Documents/EA773_PROJS/proj3/Contador_padrao/contador_padrao.bdf
+C:/Users/User/Documents/EA773_PROJS/proj3/clear/clear.bdf
+C:/Users/User/Documents/EA773_PROJS/proj3/contador_base/contador_base.bdf
+C:/Users/User/Documents/EA773_PROJS/proj3/contador_m16/contador_m16.bdf
+C:/Users/User/Documents/EA773_PROJS/proj3/contador_m256/bus_contador_m256.bdf
+C:/Users/User/Documents/EA773_PROJS/proj3/load/load.bdf
+C:/Users/User/Documents/EA773_PROJS/proj3/mux_contador/mux_contador.bdf
+C:/Users/User/Documents/EA773_PROJS/proj3/mux_simples/mux_simples.bdf
+C:/Users/User/Documents/EA773_PROJS/proj5/decodificador2x4/decodificador2x4.bdf
+C:/Users/User/Documents/EA773_PROJS/proj5/decodificador4x16/decodificador_4x16.bdf
+C:/Users/User/Documents/EA773_PROJS/proj5/rom_16x4_mod0/rom_16x4_mod0.bdf
+C:/Users/User/Documents/EA773_PROJS/proj5/rom_16x4_mod1/rom_16x4_mod1.bdf
+C:/Users/User/Documents/EA773_PROJS/proj5/rom_16x4_mod2_lsb/rom_16x4_mod2_lsb.bdf
+C:/Users/User/Documents/EA773_PROJS/proj5/rom_16x4_mod2_msb/rom_16x4_mod2_msb.bdf
+C:/Users/User/Documents/EA773_PROJS/proj5/rom_16x4_mod3_lsb/rom_16x4_mod3_lsb.bdf
+C:/Users/User/Documents/EA773_PROJS/proj5/rom_16x4_mod3_msb/rom_16x4_mod3_msb.bdf
+C:/Users/User/Documents/EA773_PROJS/proj5/rom_16x8_mod0/rom_16x8_mod0.bdf
+C:/Users/User/Documents/EA773_PROJS/proj5/rom_16x8_mod1/rom_16x8_mod1.bdf
+C:/Users/User/Documents/EA773_PROJS/proj5/rom_16x8_mod2/rom_16x8_mod2.bdf
+C:/Users/User/Documents/EA773_PROJS/proj5/rom_16x8_mod3/rom_16x8_mod3.bdf
+C:/Users/User/Documents/EA773_PROJS/proj5/rom_32x8_mod0/rom_32x8_mod0.bdf
+C:/Users/User/Documents/EA773_PROJS/proj5/rom_32x8_mod1/rom_32x8_mod1.bdf
+C:/Users/User/Documents/EA773_PROJS/proj5/rom_32x8_mod2/rom_32x8_mod2.bdf
+C:/Users/User/Documents/EA773_PROJS/proj5/rom_32x8_mod3/rom_32x8_mod3.bdf
+C:/Users/User/Documents/EA773_PROJS/proj5/rom_4blocks/rom_4blocks.bdf
+C:/Users/User/Documents/EA773_PROJS/proj5/rom_64x8_mod0/rom_64x8_mod0.bdf
+C:/Users/User/Documents/EA773_PROJS/proj5/rom_64x8_mod1/rom_64x8_mod1.bdf
+C:/Users/User/Documents/EA773_PROJS/proj5/rom_64x8_mod2/rom_64x8_mod2.bdf
+C:/Users/User/Documents/EA773_PROJS/proj5/rom_64x8_mod3/rom_64x8_mod3.bdf
+C:/Users/User/Documents/EA773_PROJS/proj5/teste_rom/incremental_db/compiled_partitions/teste_rom.db_info
+C:/Users/User/Documents/EA773_PROJS/proj5/teste_rom/teste_rom.bdf
+C:/Users/User/Documents/EA773_PROJS/proj5/teste_rom/teste_rom.qpf
+C:/Users/User/Documents/EA773_PROJS/proj5/teste_rom/teste_rom.qsf
+c:/altera/13.0sp1/quartus/bin64/assignment_defaults.qdf
+	======= Total: 34 files to archive =======
+
+	================ Status: ===============
+All files archived successfully.
+
+
+******* Archived project restoration attempt on Tue May 21 10:35:56 2024
+Source archive file:	C:/Users/User/Documents/EA773_PROJS/proj5/teste_rom/teste_rom.qar
+Archive was extracted into	C:/Users/User/Documents/EA773_PROJS/proj5/teste_rom/teste_rom_restored/
+		 - successfully.

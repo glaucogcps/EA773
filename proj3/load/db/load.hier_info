@@ -1,0 +1,19 @@
+|load
+Jl[0] <= x[0].DB_MAX_OUTPUT_PORT_TYPE
+Jl[1] <= x[1].DB_MAX_OUTPUT_PORT_TYPE
+Jl[2] <= x[2].DB_MAX_OUTPUT_PORT_TYPE
+Jl[3] <= x[3].DB_MAX_OUTPUT_PORT_TYPE
+x[0] => Jl[0].DATAIN
+x[0] => inst[0].IN0
+x[1] => Jl[1].DATAIN
+x[1] => inst[1].IN0
+x[2] => Jl[2].DATAIN
+x[2] => inst[2].IN0
+x[3] => Jl[3].DATAIN
+x[3] => inst[3].IN0
+Kl[0] <= inst[0].DB_MAX_OUTPUT_PORT_TYPE
+Kl[1] <= inst[1].DB_MAX_OUTPUT_PORT_TYPE
+Kl[2] <= inst[2].DB_MAX_OUTPUT_PORT_TYPE
+Kl[3] <= inst[3].DB_MAX_OUTPUT_PORT_TYPE
+
+

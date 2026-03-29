@@ -1,0 +1,561 @@
+|teste_contador_m256
+LEDG[0] <= bus_contador_m256:inst.TC
+SW[0] => bus_contador_m256:inst.x[0]
+SW[1] => bus_contador_m256:inst.x[1]
+SW[2] => bus_contador_m256:inst.x[2]
+SW[3] => bus_contador_m256:inst.x[3]
+SW[4] => bus_contador_m256:inst.x[4]
+SW[5] => bus_contador_m256:inst.x[5]
+SW[6] => bus_contador_m256:inst.x[6]
+SW[7] => bus_contador_m256:inst.x[7]
+SW[8] => bus_contador_m256:inst.LD
+SW[9] => bus_contador_m256:inst.CLR
+KEY[0] => bus_contador_m256:inst.CLK
+LEDR[0] <= bus_contador_m256:inst.q[0]
+LEDR[1] <= bus_contador_m256:inst.q[1]
+LEDR[2] <= bus_contador_m256:inst.q[2]
+LEDR[3] <= bus_contador_m256:inst.q[3]
+LEDR[4] <= bus_contador_m256:inst.q[4]
+LEDR[5] <= bus_contador_m256:inst.q[5]
+LEDR[6] <= bus_contador_m256:inst.q[6]
+LEDR[7] <= bus_contador_m256:inst.q[7]
+
+
+|teste_contador_m256|bus_contador_m256:inst
+TC <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+CLR => inst4.IN0
+CLR => contador_m16:inst1.CLR
+CLR => contador_m16:inst.CLR
+E => contador_m16:inst1.E
+E => inst2.IN1
+LD => contador_m16:inst1.LD
+LD => inst4.IN2
+LD => contador_m16:inst.LD
+CLK => contador_m16:inst1.CLK
+CLK => contador_m16:inst.CLK
+x[0] => contador_m16:inst1.x[0]
+x[1] => contador_m16:inst1.x[1]
+x[2] => contador_m16:inst1.x[2]
+x[3] => contador_m16:inst1.x[3]
+x[4] => contador_m16:inst.x[0]
+x[5] => contador_m16:inst.x[1]
+x[6] => contador_m16:inst.x[2]
+x[7] => contador_m16:inst.x[3]
+q[0] <= contador_m16:inst1.q[0]
+q[1] <= contador_m16:inst1.q[1]
+q[2] <= contador_m16:inst1.q[2]
+q[3] <= contador_m16:inst1.q[3]
+q[4] <= contador_m16:inst.q[0]
+q[5] <= contador_m16:inst.q[1]
+q[6] <= contador_m16:inst.q[2]
+q[7] <= contador_m16:inst.q[3]
+
+
+|teste_contador_m256|bus_contador_m256:inst|contador_m16:inst
+TC <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+q[0] <= contador_base:inst.q[0]
+q[1] <= contador_base:inst.q[1]
+q[2] <= contador_base:inst.q[2]
+q[3] <= contador_base:inst.q[3]
+CLK => contador_base:inst.CLK
+E => mux_contador:inst15.E
+LD => mux_contador:inst15.LD
+CLR => mux_contador:inst15.CLR
+x[0] => load:inst16.x[0]
+x[1] => load:inst16.x[1]
+x[2] => load:inst16.x[2]
+x[3] => load:inst16.x[3]
+
+
+|teste_contador_m256|bus_contador_m256:inst|contador_m16:inst|contador_base:inst
+q[0] <= inst12.DB_MAX_OUTPUT_PORT_TYPE
+q[1] <= inst9.DB_MAX_OUTPUT_PORT_TYPE
+q[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+q[3] <= inst.DB_MAX_OUTPUT_PORT_TYPE
+K[0] => inst12.IN0
+K[1] => inst9.IN0
+K[2] => inst6.IN0
+K[3] => inst.IN0
+J[0] => inst12.IN1
+J[1] => inst9.IN1
+J[2] => inst6.IN1
+J[3] => inst.IN1
+CLK => inst.CLK
+CLK => inst6.CLK
+CLK => inst9.CLK
+CLK => inst12.CLK
+
+
+|teste_contador_m256|bus_contador_m256:inst|contador_m16:inst|mux_contador:inst15
+J[0] <= mux_simples:inst6.z
+J[1] <= mux_simples:inst4.z
+J[2] <= mux_simples:inst2.z
+J[3] <= mux_simples:inst.z
+E => mux_simples:inst6.E
+E => mux_simples:inst4.E
+E => mux_simples:inst2.E
+E => mux_simples:inst.E
+E => mux_simples:inst7.E
+E => mux_simples:inst5.E
+E => mux_simples:inst3.E
+E => mux_simples:inst1.E
+Jco[0] => mux_simples:inst6.co
+Jco[1] => mux_simples:inst4.co
+Jco[2] => mux_simples:inst2.co
+Jco[3] => mux_simples:inst.co
+Jclear[0] => mux_simples:inst6.clear
+Jclear[1] => mux_simples:inst4.clear
+Jclear[2] => mux_simples:inst2.clear
+Jclear[3] => mux_simples:inst.clear
+JL[0] => mux_simples:inst6.L
+JL[1] => mux_simples:inst4.L
+JL[2] => mux_simples:inst2.L
+JL[3] => mux_simples:inst.L
+LD => mux_simples:inst6.LD
+LD => mux_simples:inst4.LD
+LD => mux_simples:inst2.LD
+LD => mux_simples:inst.LD
+LD => mux_simples:inst7.LD
+LD => mux_simples:inst5.LD
+LD => mux_simples:inst3.LD
+LD => mux_simples:inst1.LD
+CLR => mux_simples:inst6.CLR
+CLR => mux_simples:inst4.CLR
+CLR => mux_simples:inst2.CLR
+CLR => mux_simples:inst.CLR
+CLR => mux_simples:inst7.CLR
+CLR => mux_simples:inst5.CLR
+CLR => mux_simples:inst3.CLR
+CLR => mux_simples:inst1.CLR
+K[0] <= mux_simples:inst7.z
+K[1] <= mux_simples:inst5.z
+K[2] <= mux_simples:inst3.z
+K[3] <= mux_simples:inst1.z
+Kco[0] => mux_simples:inst7.co
+Kco[1] => mux_simples:inst5.co
+Kco[2] => mux_simples:inst3.co
+Kco[3] => mux_simples:inst1.co
+Kclear[0] => mux_simples:inst7.clear
+Kclear[1] => mux_simples:inst5.clear
+Kclear[2] => mux_simples:inst3.clear
+Kclear[3] => mux_simples:inst1.clear
+KL[0] => mux_simples:inst7.L
+KL[1] => mux_simples:inst5.L
+KL[2] => mux_simples:inst3.L
+KL[3] => mux_simples:inst1.L
+
+
+|teste_contador_m256|bus_contador_m256:inst|contador_m16:inst|mux_contador:inst15|mux_simples:inst6
+z <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+clear => inst2.IN0
+CLR => inst2.IN1
+CLR => inst3.IN0
+E => inst2.IN2
+E => inst1.IN3
+E => inst.IN3
+L => inst1.IN0
+LD => inst1.IN1
+LD => inst4.IN0
+co => inst.IN0
+
+
+|teste_contador_m256|bus_contador_m256:inst|contador_m16:inst|mux_contador:inst15|mux_simples:inst4
+z <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+clear => inst2.IN0
+CLR => inst2.IN1
+CLR => inst3.IN0
+E => inst2.IN2
+E => inst1.IN3
+E => inst.IN3
+L => inst1.IN0
+LD => inst1.IN1
+LD => inst4.IN0
+co => inst.IN0
+
+
+|teste_contador_m256|bus_contador_m256:inst|contador_m16:inst|mux_contador:inst15|mux_simples:inst2
+z <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+clear => inst2.IN0
+CLR => inst2.IN1
+CLR => inst3.IN0
+E => inst2.IN2
+E => inst1.IN3
+E => inst.IN3
+L => inst1.IN0
+LD => inst1.IN1
+LD => inst4.IN0
+co => inst.IN0
+
+
+|teste_contador_m256|bus_contador_m256:inst|contador_m16:inst|mux_contador:inst15|mux_simples:inst
+z <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+clear => inst2.IN0
+CLR => inst2.IN1
+CLR => inst3.IN0
+E => inst2.IN2
+E => inst1.IN3
+E => inst.IN3
+L => inst1.IN0
+LD => inst1.IN1
+LD => inst4.IN0
+co => inst.IN0
+
+
+|teste_contador_m256|bus_contador_m256:inst|contador_m16:inst|mux_contador:inst15|mux_simples:inst7
+z <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+clear => inst2.IN0
+CLR => inst2.IN1
+CLR => inst3.IN0
+E => inst2.IN2
+E => inst1.IN3
+E => inst.IN3
+L => inst1.IN0
+LD => inst1.IN1
+LD => inst4.IN0
+co => inst.IN0
+
+
+|teste_contador_m256|bus_contador_m256:inst|contador_m16:inst|mux_contador:inst15|mux_simples:inst5
+z <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+clear => inst2.IN0
+CLR => inst2.IN1
+CLR => inst3.IN0
+E => inst2.IN2
+E => inst1.IN3
+E => inst.IN3
+L => inst1.IN0
+LD => inst1.IN1
+LD => inst4.IN0
+co => inst.IN0
+
+
+|teste_contador_m256|bus_contador_m256:inst|contador_m16:inst|mux_contador:inst15|mux_simples:inst3
+z <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+clear => inst2.IN0
+CLR => inst2.IN1
+CLR => inst3.IN0
+E => inst2.IN2
+E => inst1.IN3
+E => inst.IN3
+L => inst1.IN0
+LD => inst1.IN1
+LD => inst4.IN0
+co => inst.IN0
+
+
+|teste_contador_m256|bus_contador_m256:inst|contador_m16:inst|mux_contador:inst15|mux_simples:inst1
+z <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+clear => inst2.IN0
+CLR => inst2.IN1
+CLR => inst3.IN0
+E => inst2.IN2
+E => inst1.IN3
+E => inst.IN3
+L => inst1.IN0
+LD => inst1.IN1
+LD => inst4.IN0
+co => inst.IN0
+
+
+|teste_contador_m256|bus_contador_m256:inst|contador_m16:inst|clear:inst18
+Jcl[0] <= inst2[0].DB_MAX_OUTPUT_PORT_TYPE
+Jcl[1] <= inst2[1].DB_MAX_OUTPUT_PORT_TYPE
+Jcl[2] <= inst2[2].DB_MAX_OUTPUT_PORT_TYPE
+Jcl[3] <= inst2[3].DB_MAX_OUTPUT_PORT_TYPE
+Kcl[0] <= <VCC>
+Kcl[1] <= <VCC>
+Kcl[2] <= <VCC>
+Kcl[3] <= <VCC>
+
+
+|teste_contador_m256|bus_contador_m256:inst|contador_m16:inst|contador_padrao:inst17
+Jc[0] <= <VCC>
+Jc[1] <= q[0].DB_MAX_OUTPUT_PORT_TYPE
+Jc[2] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+Jc[3] <= inst.DB_MAX_OUTPUT_PORT_TYPE
+q[0] => Jc[1].DATAIN
+q[0] => Kc[1].DATAIN
+q[0] => inst.IN2
+q[0] => inst1.IN1
+q[1] => inst.IN1
+q[1] => inst1.IN0
+q[2] => inst.IN0
+Kc[0] <= <VCC>
+Kc[1] <= q[0].DB_MAX_OUTPUT_PORT_TYPE
+Kc[2] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+Kc[3] <= inst.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|teste_contador_m256|bus_contador_m256:inst|contador_m16:inst|load:inst16
+Jl[0] <= x[0].DB_MAX_OUTPUT_PORT_TYPE
+Jl[1] <= x[1].DB_MAX_OUTPUT_PORT_TYPE
+Jl[2] <= x[2].DB_MAX_OUTPUT_PORT_TYPE
+Jl[3] <= x[3].DB_MAX_OUTPUT_PORT_TYPE
+x[0] => Jl[0].DATAIN
+x[0] => inst[0].IN0
+x[1] => Jl[1].DATAIN
+x[1] => inst[1].IN0
+x[2] => Jl[2].DATAIN
+x[2] => inst[2].IN0
+x[3] => Jl[3].DATAIN
+x[3] => inst[3].IN0
+Kl[0] <= inst[0].DB_MAX_OUTPUT_PORT_TYPE
+Kl[1] <= inst[1].DB_MAX_OUTPUT_PORT_TYPE
+Kl[2] <= inst[2].DB_MAX_OUTPUT_PORT_TYPE
+Kl[3] <= inst[3].DB_MAX_OUTPUT_PORT_TYPE
+
+
+|teste_contador_m256|bus_contador_m256:inst|contador_m16:inst1
+TC <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+q[0] <= contador_base:inst.q[0]
+q[1] <= contador_base:inst.q[1]
+q[2] <= contador_base:inst.q[2]
+q[3] <= contador_base:inst.q[3]
+CLK => contador_base:inst.CLK
+E => mux_contador:inst15.E
+LD => mux_contador:inst15.LD
+CLR => mux_contador:inst15.CLR
+x[0] => load:inst16.x[0]
+x[1] => load:inst16.x[1]
+x[2] => load:inst16.x[2]
+x[3] => load:inst16.x[3]
+
+
+|teste_contador_m256|bus_contador_m256:inst|contador_m16:inst1|contador_base:inst
+q[0] <= inst12.DB_MAX_OUTPUT_PORT_TYPE
+q[1] <= inst9.DB_MAX_OUTPUT_PORT_TYPE
+q[2] <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+q[3] <= inst.DB_MAX_OUTPUT_PORT_TYPE
+K[0] => inst12.IN0
+K[1] => inst9.IN0
+K[2] => inst6.IN0
+K[3] => inst.IN0
+J[0] => inst12.IN1
+J[1] => inst9.IN1
+J[2] => inst6.IN1
+J[3] => inst.IN1
+CLK => inst.CLK
+CLK => inst6.CLK
+CLK => inst9.CLK
+CLK => inst12.CLK
+
+
+|teste_contador_m256|bus_contador_m256:inst|contador_m16:inst1|mux_contador:inst15
+J[0] <= mux_simples:inst6.z
+J[1] <= mux_simples:inst4.z
+J[2] <= mux_simples:inst2.z
+J[3] <= mux_simples:inst.z
+E => mux_simples:inst6.E
+E => mux_simples:inst4.E
+E => mux_simples:inst2.E
+E => mux_simples:inst.E
+E => mux_simples:inst7.E
+E => mux_simples:inst5.E
+E => mux_simples:inst3.E
+E => mux_simples:inst1.E
+Jco[0] => mux_simples:inst6.co
+Jco[1] => mux_simples:inst4.co
+Jco[2] => mux_simples:inst2.co
+Jco[3] => mux_simples:inst.co
+Jclear[0] => mux_simples:inst6.clear
+Jclear[1] => mux_simples:inst4.clear
+Jclear[2] => mux_simples:inst2.clear
+Jclear[3] => mux_simples:inst.clear
+JL[0] => mux_simples:inst6.L
+JL[1] => mux_simples:inst4.L
+JL[2] => mux_simples:inst2.L
+JL[3] => mux_simples:inst.L
+LD => mux_simples:inst6.LD
+LD => mux_simples:inst4.LD
+LD => mux_simples:inst2.LD
+LD => mux_simples:inst.LD
+LD => mux_simples:inst7.LD
+LD => mux_simples:inst5.LD
+LD => mux_simples:inst3.LD
+LD => mux_simples:inst1.LD
+CLR => mux_simples:inst6.CLR
+CLR => mux_simples:inst4.CLR
+CLR => mux_simples:inst2.CLR
+CLR => mux_simples:inst.CLR
+CLR => mux_simples:inst7.CLR
+CLR => mux_simples:inst5.CLR
+CLR => mux_simples:inst3.CLR
+CLR => mux_simples:inst1.CLR
+K[0] <= mux_simples:inst7.z
+K[1] <= mux_simples:inst5.z
+K[2] <= mux_simples:inst3.z
+K[3] <= mux_simples:inst1.z
+Kco[0] => mux_simples:inst7.co
+Kco[1] => mux_simples:inst5.co
+Kco[2] => mux_simples:inst3.co
+Kco[3] => mux_simples:inst1.co
+Kclear[0] => mux_simples:inst7.clear
+Kclear[1] => mux_simples:inst5.clear
+Kclear[2] => mux_simples:inst3.clear
+Kclear[3] => mux_simples:inst1.clear
+KL[0] => mux_simples:inst7.L
+KL[1] => mux_simples:inst5.L
+KL[2] => mux_simples:inst3.L
+KL[3] => mux_simples:inst1.L
+
+
+|teste_contador_m256|bus_contador_m256:inst|contador_m16:inst1|mux_contador:inst15|mux_simples:inst6
+z <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+clear => inst2.IN0
+CLR => inst2.IN1
+CLR => inst3.IN0
+E => inst2.IN2
+E => inst1.IN3
+E => inst.IN3
+L => inst1.IN0
+LD => inst1.IN1
+LD => inst4.IN0
+co => inst.IN0
+
+
+|teste_contador_m256|bus_contador_m256:inst|contador_m16:inst1|mux_contador:inst15|mux_simples:inst4
+z <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+clear => inst2.IN0
+CLR => inst2.IN1
+CLR => inst3.IN0
+E => inst2.IN2
+E => inst1.IN3
+E => inst.IN3
+L => inst1.IN0
+LD => inst1.IN1
+LD => inst4.IN0
+co => inst.IN0
+
+
+|teste_contador_m256|bus_contador_m256:inst|contador_m16:inst1|mux_contador:inst15|mux_simples:inst2
+z <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+clear => inst2.IN0
+CLR => inst2.IN1
+CLR => inst3.IN0
+E => inst2.IN2
+E => inst1.IN3
+E => inst.IN3
+L => inst1.IN0
+LD => inst1.IN1
+LD => inst4.IN0
+co => inst.IN0
+
+
+|teste_contador_m256|bus_contador_m256:inst|contador_m16:inst1|mux_contador:inst15|mux_simples:inst
+z <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+clear => inst2.IN0
+CLR => inst2.IN1
+CLR => inst3.IN0
+E => inst2.IN2
+E => inst1.IN3
+E => inst.IN3
+L => inst1.IN0
+LD => inst1.IN1
+LD => inst4.IN0
+co => inst.IN0
+
+
+|teste_contador_m256|bus_contador_m256:inst|contador_m16:inst1|mux_contador:inst15|mux_simples:inst7
+z <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+clear => inst2.IN0
+CLR => inst2.IN1
+CLR => inst3.IN0
+E => inst2.IN2
+E => inst1.IN3
+E => inst.IN3
+L => inst1.IN0
+LD => inst1.IN1
+LD => inst4.IN0
+co => inst.IN0
+
+
+|teste_contador_m256|bus_contador_m256:inst|contador_m16:inst1|mux_contador:inst15|mux_simples:inst5
+z <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+clear => inst2.IN0
+CLR => inst2.IN1
+CLR => inst3.IN0
+E => inst2.IN2
+E => inst1.IN3
+E => inst.IN3
+L => inst1.IN0
+LD => inst1.IN1
+LD => inst4.IN0
+co => inst.IN0
+
+
+|teste_contador_m256|bus_contador_m256:inst|contador_m16:inst1|mux_contador:inst15|mux_simples:inst3
+z <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+clear => inst2.IN0
+CLR => inst2.IN1
+CLR => inst3.IN0
+E => inst2.IN2
+E => inst1.IN3
+E => inst.IN3
+L => inst1.IN0
+LD => inst1.IN1
+LD => inst4.IN0
+co => inst.IN0
+
+
+|teste_contador_m256|bus_contador_m256:inst|contador_m16:inst1|mux_contador:inst15|mux_simples:inst1
+z <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+clear => inst2.IN0
+CLR => inst2.IN1
+CLR => inst3.IN0
+E => inst2.IN2
+E => inst1.IN3
+E => inst.IN3
+L => inst1.IN0
+LD => inst1.IN1
+LD => inst4.IN0
+co => inst.IN0
+
+
+|teste_contador_m256|bus_contador_m256:inst|contador_m16:inst1|clear:inst18
+Jcl[0] <= inst2[0].DB_MAX_OUTPUT_PORT_TYPE
+Jcl[1] <= inst2[1].DB_MAX_OUTPUT_PORT_TYPE
+Jcl[2] <= inst2[2].DB_MAX_OUTPUT_PORT_TYPE
+Jcl[3] <= inst2[3].DB_MAX_OUTPUT_PORT_TYPE
+Kcl[0] <= <VCC>
+Kcl[1] <= <VCC>
+Kcl[2] <= <VCC>
+Kcl[3] <= <VCC>
+
+
+|teste_contador_m256|bus_contador_m256:inst|contador_m16:inst1|contador_padrao:inst17
+Jc[0] <= <VCC>
+Jc[1] <= q[0].DB_MAX_OUTPUT_PORT_TYPE
+Jc[2] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+Jc[3] <= inst.DB_MAX_OUTPUT_PORT_TYPE
+q[0] => Jc[1].DATAIN
+q[0] => Kc[1].DATAIN
+q[0] => inst.IN2
+q[0] => inst1.IN1
+q[1] => inst.IN1
+q[1] => inst1.IN0
+q[2] => inst.IN0
+Kc[0] <= <VCC>
+Kc[1] <= q[0].DB_MAX_OUTPUT_PORT_TYPE
+Kc[2] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+Kc[3] <= inst.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|teste_contador_m256|bus_contador_m256:inst|contador_m16:inst1|load:inst16
+Jl[0] <= x[0].DB_MAX_OUTPUT_PORT_TYPE
+Jl[1] <= x[1].DB_MAX_OUTPUT_PORT_TYPE
+Jl[2] <= x[2].DB_MAX_OUTPUT_PORT_TYPE
+Jl[3] <= x[3].DB_MAX_OUTPUT_PORT_TYPE
+x[0] => Jl[0].DATAIN
+x[0] => inst[0].IN0
+x[1] => Jl[1].DATAIN
+x[1] => inst[1].IN0
+x[2] => Jl[2].DATAIN
+x[2] => inst[2].IN0
+x[3] => Jl[3].DATAIN
+x[3] => inst[3].IN0
+Kl[0] <= inst[0].DB_MAX_OUTPUT_PORT_TYPE
+Kl[1] <= inst[1].DB_MAX_OUTPUT_PORT_TYPE
+Kl[2] <= inst[2].DB_MAX_OUTPUT_PORT_TYPE
+Kl[3] <= inst[3].DB_MAX_OUTPUT_PORT_TYPE
+
+

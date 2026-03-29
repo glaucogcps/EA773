@@ -1,0 +1,21 @@
+|registrador_4bits
+q[0] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+q[1] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+q[2] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+q[3] <= inst.DB_MAX_OUTPUT_PORT_TYPE
+CLK => inst.CLK
+CLK => inst1.CLK
+CLK => inst2.CLK
+CLK => inst3.CLK
+x[0] => inst29.IN0
+x[1] => inst11.IN0
+x[2] => inst27.IN0
+x[3] => inst9.IN0
+LD => inst9.IN1
+LD => inst16.IN0
+LD => inst27.IN1
+LD => inst11.IN1
+LD => inst29.IN1
+CLR => inst17.IN0
+
+

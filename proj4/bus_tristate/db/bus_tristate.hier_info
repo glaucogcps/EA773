@@ -1,0 +1,15 @@
+|bus_tristate
+out[0] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+out[1] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+out[2] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+out[3] <= inst.DB_MAX_OUTPUT_PORT_TYPE
+in[0] => inst3.DATAIN
+in[1] => inst2.DATAIN
+in[2] => inst1.DATAIN
+in[3] => inst.DATAIN
+e => inst.OE
+e => inst1.OE
+e => inst2.OE
+e => inst3.OE
+
+

@@ -1,0 +1,81 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\User\Documents\EA773_PROJS\proj3\contador_m16\simulation\qsim
+vcontador_m16
+Z1 !s100 V1^P4<7dcVO<j_FdH?ieR0
+Z2 IJUa9g`W3K4=@hT1MBLRe[3
+Z3 V=2@@J`O9A[5keoV7Bm1aT1
+Z4 dC:\Users\User\Documents\EA773_PROJS\proj3\contador_m16\simulation\qsim
+Z5 w1714267368
+Z6 8contador_m16.vo
+Z7 Fcontador_m16.vo
+L0 31
+Z8 OV;L;10.1d;51
+r1
+31
+Z9 !s90 -work|work|contador_m16.vo|
+Z10 o-work work -O0
+!i10b 1
+!s85 0
+Z11 !s108 1714267369.977000
+Z12 !s107 contador_m16.vo|
+!s101 -O0
+vcontador_m16_vlg_check_tst
+!i10b 1
+Z13 !s100 30[cnA4ALim7FXWF?N?bF2
+Z14 IBgB>YaKP7f<PYXMdS8zHk0
+Z15 V79DL=e[FfnF6SKhflLloY3
+R4
+R5
+Z16 8contador_m16.vt
+Z17 Fcontador_m16.vt
+L0 65
+R8
+r1
+!s85 0
+31
+Z18 !s108 1714267370.230000
+Z19 !s107 contador_m16.vt|
+Z20 !s90 -work|work|contador_m16.vt|
+!s101 -O0
+R10
+vcontador_m16_vlg_sample_tst
+!i10b 1
+Z21 !s100 `FQ6WQ[]15;n=86jLO;V@3
+Z22 IVmIA;D1K6A3^=J>S7C<OA3
+Z23 VR<;onfZ`0DTRcjKIlBmb_2
+R4
+R5
+R16
+R17
+L0 29
+R8
+r1
+!s85 0
+31
+R18
+R19
+R20
+!s101 -O0
+R10
+vcontador_m16_vlg_vec_tst
+!i10b 1
+!s100 c?LNzIfRATfNno;ed;LfA0
+Ij[PeoR5oeYGS2Q_ZRe?8Z1
+Z24 V5a_K=FV3XcOD;lzP1::MN0
+R4
+R5
+R16
+R17
+Z25 L0 240
+R8
+r1
+!s85 0
+31
+R18
+R19
+R20
+!s101 -O0
+R10

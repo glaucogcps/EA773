@@ -1,0 +1,85 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\User\Documents\EA773_PROJS\projFinal\rom_16x8_B_mod0\simulation\qsim
+vrom_16x8_B_mod0
+Z1 IeDZ_42WPV7EEO[WTC;XFR1
+Z2 VPbcBSg@3fziX633c8d6<f2
+Z3 dC:\Users\User\Documents\EA773_PROJS\projFinal\rom_16x8_B_mod0\simulation\qsim
+Z4 w1717880323
+Z5 8rom_16x8_B_mod0.vo
+Z6 From_16x8_B_mod0.vo
+L0 31
+Z7 OV;L;10.1d;51
+r1
+31
+Z8 o-work work -O0
+Z9 nrom_16x8_@b_mod0
+!i10b 1
+Z10 !s100 zj:k2146^X1QIm[Rd;oOV3
+!s85 0
+Z11 !s108 1717880324.916000
+Z12 !s107 rom_16x8_B_mod0.vo|
+Z13 !s90 -work|work|rom_16x8_B_mod0.vo|
+!s101 -O0
+vrom_16x8_B_mod0_vlg_check_tst
+!i10b 1
+!s100 AEjP87c8IO`fk[]`JK?7i3
+IOk_PO5_3PGUC>nig9:Z2E2
+VfKF[bLJmV<Ufd_ch`_aE_2
+R3
+Z14 w1717880322
+Z15 8rom_16x8_B_mod0.vt
+Z16 From_16x8_B_mod0.vt
+L0 59
+R7
+r1
+!s85 0
+31
+Z17 !s108 1717880325.117000
+Z18 !s107 rom_16x8_B_mod0.vt|
+Z19 !s90 -work|work|rom_16x8_B_mod0.vt|
+!s101 -O0
+R8
+nrom_16x8_@b_mod0_vlg_check_tst
+vrom_16x8_B_mod0_vlg_sample_tst
+!i10b 1
+!s100 hA^ld3XP_iHWMIke3zaBT0
+I5N;EkE`7VnYU3LC09Y4<D1
+VBM329eS5`Dg;]GUIKKcoE2
+R3
+R14
+R15
+R16
+L0 29
+R7
+r1
+!s85 0
+31
+R17
+R18
+R19
+!s101 -O0
+R8
+nrom_16x8_@b_mod0_vlg_sample_tst
+vrom_16x8_B_mod0_vlg_vec_tst
+!i10b 1
+!s100 ijHFRFnDQ9PU7^N<jJ43U0
+I2L:@<k@<U3Dn?e;@Mm_UJ0
+VJ<1ch3GW6j5oP;5[L=UHA1
+R3
+R14
+R15
+R16
+L0 279
+R7
+r1
+!s85 0
+31
+R17
+R18
+R19
+!s101 -O0
+R8
+nrom_16x8_@b_mod0_vlg_vec_tst

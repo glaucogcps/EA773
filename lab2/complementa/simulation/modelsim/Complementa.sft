@@ -1,0 +1,5 @@
+set tool_name "ModelSim-Altera (Verilog)"
+set corner_file_list {
+	{{"Slow Model"} {Complementa.vo Complementa_v.sdo}}
+	{{"Fast Model"} {Complementa_fast.vo Complementa_v_fast.sdo}}
+}

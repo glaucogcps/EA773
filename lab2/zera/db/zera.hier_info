@@ -1,0 +1,12 @@
+|zera
+o[0] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+o[1] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+o[2] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+o[3] <= inst.DB_MAX_OUTPUT_PORT_TYPE
+i[0] => inst3.IN0
+i[1] => inst2.IN0
+i[2] => inst1.IN0
+i[3] => inst.IN0
+zera => inst4.IN0
+
+

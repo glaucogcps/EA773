@@ -1,0 +1,152 @@
+$comment
+	File created using the following command:
+		vcd file somador_completo.msim.vcd -direction
+$end
+$date
+	Tue Apr 09 22:52:13 2024
+$end
+$version
+	ModelSim Version 10.1d
+$end
+$timescale
+	1ps
+$end
+$scope module somador_completo_vlg_vec_tst $end
+$var reg 1 ! ci $end
+$var reg 1 " x $end
+$var reg 1 # y $end
+$var wire 1 $ co $end
+$var wire 1 % s $end
+$var wire 1 & sampler $end
+$scope module i1 $end
+$var wire 1 ' gnd $end
+$var wire 1 ( vcc $end
+$var wire 1 ) unknown $end
+$var tri1 1 * devclrn $end
+$var tri1 1 + devpor $end
+$var tri1 1 , devoe $end
+$var wire 1 - ci~combout $end
+$var wire 1 . y~combout $end
+$var wire 1 / x~combout $end
+$var wire 1 0 inst1|inst1~0_combout $end
+$var wire 1 1 inst2~0_combout $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+0!
+0"
+0#
+x$
+x%
+x&
+0'
+1(
+x)
+1*
+1+
+1,
+0-
+0.
+0/
+x0
+x1
+$end
+#5554
+01
+#6943
+00
+#9219
+0$
+#10637
+0%
+#50000
+1!
+0&
+#50863
+1-
+#56618
+10
+#60312
+1%
+#100000
+1#
+0!
+1&
+#100863
+0-
+#100864
+1.
+#106618
+00
+#107807
+10
+#150000
+1!
+0&
+#150863
+1-
+#156618
+00
+11
+#160283
+1$
+#160312
+0%
+#200000
+1"
+0#
+0!
+1&
+#200843
+1/
+#200863
+0-
+#200864
+0.
+#207806
+01
+#207807
+10
+#211471
+0$
+#211501
+1%
+#250000
+1!
+0&
+#250863
+1-
+#256618
+00
+11
+#260283
+1$
+#260312
+0%
+#300000
+1#
+0!
+1&
+#300863
+0-
+#300864
+1.
+#306618
+10
+01
+#307806
+11
+#307807
+00
+#350000
+1!
+0&
+#350863
+1-
+#356618
+10
+#360312
+1%
+#400000

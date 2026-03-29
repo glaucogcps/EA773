@@ -1,0 +1,45 @@
+Quartus II Archive log --	/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/teste_rom/output_files/teste_rom.qarlog
+
+Archive:	/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/teste_rom/output_files/teste_rom.qar
+Date:		Thu May 16 15:02:23 2024
+Quartus II 32-bit		13.0.1 Build 232 06/12/2013 SP 1 SJ Web Edition
+
+	=========== Files Selected: ===========
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj3/Contador_padrao/contador_padrao.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj3/clear/clear.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj3/contador_base/contador_base.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj3/contador_m16/contador_m16.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj3/contador_m256/bus_contador_m256.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj3/load/load.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj3/mux_contador/mux_contador.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj3/mux_simples/mux_simples.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/decodificador2x4/decodificador2x4.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/decodificador4x16/decodificador_4x16.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/rom_16x4_mod0/rom_16x4_mod0.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/rom_16x4_mod1/rom_16x4_mod1.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/rom_16x4_mod2_lsb/rom_16x4_mod2_lsb.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/rom_16x4_mod2_msb/rom_16x4_mod2_msb.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/rom_16x4_mod3_lsb/rom_16x4_mod3_lsb.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/rom_16x4_mod3_msb/rom_16x4_mod3_msb.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/rom_16x8_mod0/rom_16x8_mod0.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/rom_16x8_mod1/rom_16x8_mod1.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/rom_16x8_mod2/rom_16x8_mod2.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/rom_16x8_mod3/rom_16x8_mod3.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/rom_32x8_mod0/rom_32x8_mod0.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/rom_32x8_mod1/rom_32x8_mod1.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/rom_32x8_mod2/rom_32x8_mod2.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/rom_32x8_mod3/rom_32x8_mod3.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/rom_4blocks/rom_4blocks.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/rom_64x8_mod0/rom_64x8_mod0.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/rom_64x8_mod1/rom_64x8_mod1.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/rom_64x8_mod2/rom_64x8_mod2.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/rom_64x8_mod3/rom_64x8_mod3.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/teste_rom/incremental_db/compiled_partitions/teste_rom.db_info
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/teste_rom/teste_rom.bdf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/teste_rom/teste_rom.qpf
+/net/prod-nfs1-grad.fee.unicamp.br/feec/ra205404/Documentos/ea773/proj5/teste_rom/teste_rom.qsf
+/opt/altera/13.0sp1/quartus/linux/assignment_defaults.qdf
+	======= Total: 34 files to archive =======
+
+	================ Status: ===============
+All files archived successfully.

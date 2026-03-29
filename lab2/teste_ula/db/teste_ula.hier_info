@@ -1,0 +1,235 @@
+|teste_ula
+LEDR[0] <= ula:inst.s[0]
+LEDR[1] <= ula:inst.s[1]
+LEDR[2] <= ula:inst.s[2]
+LEDR[3] <= ula:inst.s[3]
+LEDR[4] <= ula:inst.C
+LEDR[5] <= ula:inst.N
+LEDR[6] <= ula:inst.V
+LEDR[7] <= ula:inst.Z
+SW[0] => ula:inst.x[0]
+SW[1] => ula:inst.x[1]
+SW[2] => ula:inst.x[2]
+SW[3] => ula:inst.x[3]
+SW[4] => ula:inst.y[0]
+SW[5] => ula:inst.y[1]
+SW[6] => ula:inst.y[2]
+SW[7] => ula:inst.y[3]
+SW[8] => ula:inst.ci
+KEY[0] => ula:inst.f[0]
+KEY[1] => ula:inst.f[1]
+KEY[2] => ula:inst.f[2]
+KEY[3] => ula:inst.f[3]
+
+
+|teste_ula|ula:inst
+C <= somador_4_bits:inst3.C
+ci => decodificador_ULA:inst2.ci
+f[0] => decodificador_ULA:inst2.f[0]
+f[1] => decodificador_ULA:inst2.f[1]
+f[2] => decodificador_ULA:inst2.f[2]
+f[3] => decodificador_ULA:inst2.f[3]
+x[0] => Complementa:inst.i[0]
+x[1] => Complementa:inst.i[1]
+x[2] => Complementa:inst.i[2]
+x[3] => Complementa:inst.i[3]
+y[0] => zera:inst4.i[0]
+y[1] => zera:inst4.i[1]
+y[2] => zera:inst4.i[2]
+y[3] => zera:inst4.i[3]
+Z <= somador_4_bits:inst3.Z
+N <= somador_4_bits:inst3.N
+V <= somador_4_bits:inst3.V
+s[0] <= somador_4_bits:inst3.s[0]
+s[1] <= somador_4_bits:inst3.s[1]
+s[2] <= somador_4_bits:inst3.s[2]
+s[3] <= somador_4_bits:inst3.s[3]
+
+
+|teste_ula|ula:inst|somador_4_bits:inst3
+C <= somador_completo:inst.co
+x[0] => somador_completo:inst3.x
+x[1] => somador_completo:inst2.x
+x[2] => somador_completo:inst1.x
+x[3] => somador_completo:inst.x
+y[0] => somador_completo:inst3.y
+y[1] => somador_completo:inst2.y
+y[2] => somador_completo:inst1.y
+y[3] => somador_completo:inst.y
+ci => somador_completo:inst3.ci
+V <= inst4.DB_MAX_OUTPUT_PORT_TYPE
+N <= somador_completo:inst.s
+s[0] <= somador_completo:inst3.s
+s[1] <= somador_completo:inst2.s
+s[2] <= somador_completo:inst1.s
+s[3] <= somador_completo:inst.s
+Z <= inst5.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|teste_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst
+s <= meio_somador:inst1.p
+x => meio_somador:inst.x
+y => meio_somador:inst.y
+ci => meio_somador:inst1.y
+co <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|teste_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst|meio_somador:inst1
+p <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+x => inst1.IN0
+x => inst.IN0
+y => inst1.IN1
+y => inst.IN1
+g <= inst.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|teste_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst|meio_somador:inst
+p <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+x => inst1.IN0
+x => inst.IN0
+y => inst1.IN1
+y => inst.IN1
+g <= inst.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|teste_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst1
+s <= meio_somador:inst1.p
+x => meio_somador:inst.x
+y => meio_somador:inst.y
+ci => meio_somador:inst1.y
+co <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|teste_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst1|meio_somador:inst1
+p <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+x => inst1.IN0
+x => inst.IN0
+y => inst1.IN1
+y => inst.IN1
+g <= inst.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|teste_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst1|meio_somador:inst
+p <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+x => inst1.IN0
+x => inst.IN0
+y => inst1.IN1
+y => inst.IN1
+g <= inst.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|teste_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst2
+s <= meio_somador:inst1.p
+x => meio_somador:inst.x
+y => meio_somador:inst.y
+ci => meio_somador:inst1.y
+co <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|teste_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst2|meio_somador:inst1
+p <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+x => inst1.IN0
+x => inst.IN0
+y => inst1.IN1
+y => inst.IN1
+g <= inst.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|teste_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst2|meio_somador:inst
+p <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+x => inst1.IN0
+x => inst.IN0
+y => inst1.IN1
+y => inst.IN1
+g <= inst.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|teste_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst3
+s <= meio_somador:inst1.p
+x => meio_somador:inst.x
+y => meio_somador:inst.y
+ci => meio_somador:inst1.y
+co <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|teste_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst3|meio_somador:inst1
+p <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+x => inst1.IN0
+x => inst.IN0
+y => inst1.IN1
+y => inst.IN1
+g <= inst.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|teste_ula|ula:inst|somador_4_bits:inst3|somador_completo:inst3|meio_somador:inst
+p <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+x => inst1.IN0
+x => inst.IN0
+y => inst1.IN1
+y => inst.IN1
+g <= inst.DB_MAX_OUTPUT_PORT_TYPE
+
+
+|teste_ula|ula:inst|decodificador_ULA:inst2
+cmpx <= f[3].DB_MAX_OUTPUT_PORT_TYPE
+f[0] => inst1.IN0
+f[0] => inst11.IN0
+f[1] => inst.IN1
+f[1] => inst9.IN0
+f[1] => inst5.IN1
+f[2] => inst.IN0
+f[2] => inst2.IN0
+f[2] => inst1.IN1
+f[2] => inst3.IN0
+f[2] => inst10.IN0
+f[3] => cmpx.DATAIN
+f[3] => inst6.IN0
+f[3] => inst4.IN1
+zry <= inst6.DB_MAX_OUTPUT_PORT_TYPE
+cmpy <= inst7.DB_MAX_OUTPUT_PORT_TYPE
+cci <= inst8.DB_MAX_OUTPUT_PORT_TYPE
+ci => inst5.IN2
+
+
+|teste_ula|ula:inst|Complementa:inst
+o[0] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+o[1] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+o[2] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+o[3] <= inst.DB_MAX_OUTPUT_PORT_TYPE
+i[0] => inst3.IN0
+i[1] => inst2.IN0
+i[2] => inst1.IN0
+i[3] => inst.IN0
+cmp => inst3.IN1
+cmp => inst2.IN1
+cmp => inst1.IN1
+cmp => inst.IN1
+
+
+|teste_ula|ula:inst|Complementa:inst1
+o[0] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+o[1] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+o[2] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+o[3] <= inst.DB_MAX_OUTPUT_PORT_TYPE
+i[0] => inst3.IN0
+i[1] => inst2.IN0
+i[2] => inst1.IN0
+i[3] => inst.IN0
+cmp => inst3.IN1
+cmp => inst2.IN1
+cmp => inst1.IN1
+cmp => inst.IN1
+
+
+|teste_ula|ula:inst|zera:inst4
+o[0] <= inst3.DB_MAX_OUTPUT_PORT_TYPE
+o[1] <= inst2.DB_MAX_OUTPUT_PORT_TYPE
+o[2] <= inst1.DB_MAX_OUTPUT_PORT_TYPE
+o[3] <= inst.DB_MAX_OUTPUT_PORT_TYPE
+i[0] => inst3.IN0
+i[1] => inst2.IN0
+i[2] => inst1.IN0
+i[3] => inst.IN0
+zera => inst4.IN0
+
+

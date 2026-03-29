@@ -1,0 +1,480 @@
+TimeQuest Timing Analyzer report for rom_16x8_C_mod0
+Fri May 31 11:11:24 2024
+Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. TimeQuest Timing Analyzer Summary
+  3. Parallel Compilation
+  4. Clocks
+  5. Slow Model Fmax Summary
+  6. Slow Model Setup Summary
+  7. Slow Model Hold Summary
+  8. Slow Model Recovery Summary
+  9. Slow Model Removal Summary
+ 10. Slow Model Minimum Pulse Width Summary
+ 11. Propagation Delay
+ 12. Minimum Propagation Delay
+ 13. Fast Model Setup Summary
+ 14. Fast Model Hold Summary
+ 15. Fast Model Recovery Summary
+ 16. Fast Model Removal Summary
+ 17. Fast Model Minimum Pulse Width Summary
+ 18. Propagation Delay
+ 19. Minimum Propagation Delay
+ 20. Multicorner Timing Analysis Summary
+ 21. Progagation Delay
+ 22. Minimum Progagation Delay
+ 23. Clock Transfers
+ 24. Report TCCS
+ 25. Report RSKM
+ 26. Unconstrained Paths
+ 27. TimeQuest Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++----------------------------------------------------------------------------------------+
+; TimeQuest Timing Analyzer Summary                                                      ;
++--------------------+-------------------------------------------------------------------+
+; Quartus II Version ; Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition ;
+; Revision Name      ; rom_16x8_C_mod0                                                   ;
+; Device Family      ; Cyclone II                                                        ;
+; Device Name        ; EP2C20F484C7                                                      ;
+; Timing Models      ; Final                                                             ;
+; Delay Model        ; Combined                                                          ;
+; Rise/Fall Delays   ; Unavailable                                                       ;
++--------------------+-------------------------------------------------------------------+
+
+
+Parallel compilation was disabled, but you have multiple processors available. Enable parallel compilation to reduce compilation time.
++-------------------------------------+
+; Parallel Compilation                ;
++----------------------------+--------+
+; Processors                 ; Number ;
++----------------------------+--------+
+; Number detected on machine ; 4      ;
+; Maximum allowed            ; 1      ;
++----------------------------+--------+
+
+
+----------
+; Clocks ;
+----------
+No clocks to report.
+
+
+---------------------------
+; Slow Model Fmax Summary ;
+---------------------------
+No paths to report.
+
+
+----------------------------
+; Slow Model Setup Summary ;
+----------------------------
+No paths to report.
+
+
+---------------------------
+; Slow Model Hold Summary ;
+---------------------------
+No paths to report.
+
+
+-------------------------------
+; Slow Model Recovery Summary ;
+-------------------------------
+No paths to report.
+
+
+------------------------------
+; Slow Model Removal Summary ;
+------------------------------
+No paths to report.
+
+
+------------------------------------------
+; Slow Model Minimum Pulse Width Summary ;
+------------------------------------------
+No paths to report.
+
+
++--------------------------------------------------------------+
+; Propagation Delay                                            ;
++------------+-------------+--------+--------+--------+--------+
+; Input Port ; Output Port ; RR     ; RF     ; FR     ; FF     ;
++------------+-------------+--------+--------+--------+--------+
+; SEL        ; d[0]        ; 8.514  ; 10.674 ; 10.674 ; 8.514  ;
+; SEL        ; d[1]        ; 8.885  ; 10.354 ; 10.354 ; 8.885  ;
+; SEL        ; d[2]        ; 8.813  ; 10.661 ; 10.661 ; 8.813  ;
+; SEL        ; d[3]        ; 8.823  ; 10.671 ; 10.671 ; 8.823  ;
+; SEL        ; d[4]        ; 8.793  ; 10.642 ; 10.642 ; 8.793  ;
+; SEL        ; d[5]        ;        ; 9.388  ; 9.388  ;        ;
+; SEL        ; d[6]        ;        ; 9.648  ; 9.648  ;        ;
+; SEL        ; d[7]        ; 9.680  ; 11.375 ; 11.375 ; 9.680  ;
+; addr[0]    ; d[0]        ; 12.068 ; 12.068 ; 12.068 ; 12.068 ;
+; addr[0]    ; d[1]        ; 11.754 ; 11.754 ; 11.754 ; 11.754 ;
+; addr[0]    ; d[2]        ; 12.055 ; 12.055 ; 12.055 ; 12.055 ;
+; addr[0]    ; d[3]        ; 12.412 ; 12.412 ; 12.412 ; 12.412 ;
+; addr[0]    ; d[4]        ; 12.427 ; 12.427 ; 12.427 ; 12.427 ;
+; addr[0]    ; d[7]        ; 13.116 ; 13.116 ; 13.116 ; 13.116 ;
+; addr[1]    ; d[0]        ; 11.093 ; 11.093 ; 11.093 ; 11.093 ;
+; addr[1]    ; d[1]        ; 10.772 ; 10.772 ; 10.772 ; 10.772 ;
+; addr[1]    ; d[2]        ; 11.082 ; 11.082 ; 11.082 ; 11.082 ;
+; addr[1]    ; d[3]        ; 11.440 ; 11.440 ; 11.440 ; 11.440 ;
+; addr[1]    ; d[4]        ; 11.441 ;        ;        ; 11.441 ;
+; addr[1]    ; d[7]        ; 12.140 ; 12.140 ; 12.140 ; 12.140 ;
+; addr[2]    ; d[0]        ; 11.783 ; 11.783 ; 11.783 ; 11.783 ;
+; addr[2]    ; d[1]        ; 11.464 ; 11.464 ; 11.464 ; 11.464 ;
+; addr[2]    ; d[2]        ; 11.775 ; 11.775 ; 11.775 ; 11.775 ;
+; addr[2]    ; d[3]        ;        ; 12.130 ; 12.130 ;        ;
+; addr[2]    ; d[4]        ; 12.132 ; 12.132 ; 12.132 ; 12.132 ;
+; addr[2]    ; d[7]        ; 12.832 ; 12.832 ; 12.832 ; 12.832 ;
+; addr[3]    ; d[0]        ; 11.754 ; 11.754 ; 11.754 ; 11.754 ;
+; addr[3]    ; d[1]        ; 11.444 ; 11.444 ; 11.444 ; 11.444 ;
+; addr[3]    ; d[2]        ; 11.745 ; 11.745 ; 11.745 ; 11.745 ;
+; addr[3]    ; d[3]        ; 12.099 ; 12.099 ; 12.099 ; 12.099 ;
+; addr[3]    ; d[4]        ; 12.116 ; 12.116 ; 12.116 ; 12.116 ;
+; addr[3]    ; d[7]        ; 12.806 ; 12.806 ; 12.806 ; 12.806 ;
++------------+-------------+--------+--------+--------+--------+
+
+
++--------------------------------------------------------------+
+; Minimum Propagation Delay                                    ;
++------------+-------------+--------+--------+--------+--------+
+; Input Port ; Output Port ; RR     ; RF     ; FR     ; FF     ;
++------------+-------------+--------+--------+--------+--------+
+; SEL        ; d[0]        ; 8.514  ; 8.514  ; 8.514  ; 8.514  ;
+; SEL        ; d[1]        ; 8.885  ; 8.885  ; 8.885  ; 8.885  ;
+; SEL        ; d[2]        ; 8.813  ; 8.813  ; 8.813  ; 8.813  ;
+; SEL        ; d[3]        ; 8.823  ; 8.823  ; 8.823  ; 8.823  ;
+; SEL        ; d[4]        ; 8.793  ; 8.793  ; 8.793  ; 8.793  ;
+; SEL        ; d[5]        ;        ; 9.388  ; 9.388  ;        ;
+; SEL        ; d[6]        ;        ; 9.648  ; 9.648  ;        ;
+; SEL        ; d[7]        ; 9.680  ; 9.680  ; 9.680  ; 9.680  ;
+; addr[0]    ; d[0]        ; 12.068 ; 12.068 ; 12.068 ; 12.068 ;
+; addr[0]    ; d[1]        ; 11.754 ; 11.754 ; 11.754 ; 11.754 ;
+; addr[0]    ; d[2]        ; 12.055 ; 12.055 ; 12.055 ; 12.055 ;
+; addr[0]    ; d[3]        ; 12.412 ; 12.412 ; 12.412 ; 12.412 ;
+; addr[0]    ; d[4]        ; 12.427 ; 12.427 ; 12.427 ; 12.427 ;
+; addr[0]    ; d[7]        ; 13.116 ; 13.116 ; 13.116 ; 13.116 ;
+; addr[1]    ; d[0]        ; 11.093 ; 11.093 ; 11.093 ; 11.093 ;
+; addr[1]    ; d[1]        ; 10.772 ; 10.772 ; 10.772 ; 10.772 ;
+; addr[1]    ; d[2]        ; 11.082 ; 11.082 ; 11.082 ; 11.082 ;
+; addr[1]    ; d[3]        ; 11.440 ; 11.440 ; 11.440 ; 11.440 ;
+; addr[1]    ; d[4]        ; 11.441 ;        ;        ; 11.441 ;
+; addr[1]    ; d[7]        ; 12.140 ; 12.140 ; 12.140 ; 12.140 ;
+; addr[2]    ; d[0]        ; 11.783 ; 11.783 ; 11.783 ; 11.783 ;
+; addr[2]    ; d[1]        ; 11.464 ; 11.464 ; 11.464 ; 11.464 ;
+; addr[2]    ; d[2]        ; 11.775 ; 11.775 ; 11.775 ; 11.775 ;
+; addr[2]    ; d[3]        ;        ; 12.130 ; 12.130 ;        ;
+; addr[2]    ; d[4]        ; 12.132 ; 12.132 ; 12.132 ; 12.132 ;
+; addr[2]    ; d[7]        ; 12.832 ; 12.832 ; 12.832 ; 12.832 ;
+; addr[3]    ; d[0]        ; 11.754 ; 11.754 ; 11.754 ; 11.754 ;
+; addr[3]    ; d[1]        ; 11.444 ; 11.444 ; 11.444 ; 11.444 ;
+; addr[3]    ; d[2]        ; 11.745 ; 11.745 ; 11.745 ; 11.745 ;
+; addr[3]    ; d[3]        ; 12.099 ; 12.099 ; 12.099 ; 12.099 ;
+; addr[3]    ; d[4]        ; 12.116 ; 12.116 ; 12.116 ; 12.116 ;
+; addr[3]    ; d[7]        ; 12.806 ; 12.806 ; 12.806 ; 12.806 ;
++------------+-------------+--------+--------+--------+--------+
+
+
+----------------------------
+; Fast Model Setup Summary ;
+----------------------------
+No paths to report.
+
+
+---------------------------
+; Fast Model Hold Summary ;
+---------------------------
+No paths to report.
+
+
+-------------------------------
+; Fast Model Recovery Summary ;
+-------------------------------
+No paths to report.
+
+
+------------------------------
+; Fast Model Removal Summary ;
+------------------------------
+No paths to report.
+
+
+------------------------------------------
+; Fast Model Minimum Pulse Width Summary ;
+------------------------------------------
+No paths to report.
+
+
++----------------------------------------------------------+
+; Propagation Delay                                        ;
++------------+-------------+-------+-------+-------+-------+
+; Input Port ; Output Port ; RR    ; RF    ; FR    ; FF    ;
++------------+-------------+-------+-------+-------+-------+
+; SEL        ; d[0]        ; 4.577 ; 5.396 ; 5.396 ; 4.577 ;
+; SEL        ; d[1]        ; 4.732 ; 5.287 ; 5.287 ; 4.732 ;
+; SEL        ; d[2]        ; 4.681 ; 5.392 ; 5.392 ; 4.681 ;
+; SEL        ; d[3]        ; 4.691 ; 5.400 ; 5.400 ; 4.691 ;
+; SEL        ; d[4]        ; 4.661 ; 5.370 ; 5.370 ; 4.661 ;
+; SEL        ; d[5]        ;       ; 5.027 ; 5.027 ;       ;
+; SEL        ; d[6]        ;       ; 5.112 ; 5.112 ;       ;
+; SEL        ; d[7]        ; 5.111 ; 5.726 ; 5.726 ; 5.111 ;
+; addr[0]    ; d[0]        ; 5.968 ; 5.968 ; 5.968 ; 5.968 ;
+; addr[0]    ; d[1]        ; 5.865 ; 5.865 ; 5.865 ; 5.865 ;
+; addr[0]    ; d[2]        ; 5.962 ; 5.962 ; 5.962 ; 5.962 ;
+; addr[0]    ; d[3]        ; 6.089 ; 6.089 ; 6.089 ; 6.089 ;
+; addr[0]    ; d[4]        ; 6.073 ; 6.073 ; 6.073 ; 6.073 ;
+; addr[0]    ; d[7]        ; 6.416 ; 6.416 ; 6.416 ; 6.416 ;
+; addr[1]    ; d[0]        ; 5.526 ; 5.526 ; 5.526 ; 5.526 ;
+; addr[1]    ; d[1]        ; 5.417 ; 5.417 ; 5.417 ; 5.417 ;
+; addr[1]    ; d[2]        ; 5.525 ; 5.525 ; 5.525 ; 5.525 ;
+; addr[1]    ; d[3]        ; 5.652 ; 5.652 ; 5.652 ; 5.652 ;
+; addr[1]    ; d[4]        ; 5.646 ;       ;       ; 5.646 ;
+; addr[1]    ; d[7]        ; 5.975 ; 5.975 ; 5.975 ; 5.975 ;
+; addr[2]    ; d[0]        ; 5.831 ; 5.831 ; 5.831 ; 5.831 ;
+; addr[2]    ; d[1]        ; 5.722 ; 5.722 ; 5.722 ; 5.722 ;
+; addr[2]    ; d[2]        ; 5.829 ; 5.829 ; 5.829 ; 5.829 ;
+; addr[2]    ; d[3]        ;       ; 5.956 ; 5.956 ;       ;
+; addr[2]    ; d[4]        ; 5.926 ; 5.926 ; 5.926 ; 5.926 ;
+; addr[2]    ; d[7]        ; 6.283 ; 6.283 ; 6.283 ; 6.283 ;
+; addr[3]    ; d[0]        ; 5.763 ; 5.763 ; 5.763 ; 5.763 ;
+; addr[3]    ; d[1]        ; 5.661 ; 5.661 ; 5.661 ; 5.661 ;
+; addr[3]    ; d[2]        ; 5.758 ; 5.758 ; 5.758 ; 5.758 ;
+; addr[3]    ; d[3]        ; 5.885 ; 5.885 ; 5.885 ; 5.885 ;
+; addr[3]    ; d[4]        ; 5.869 ; 5.869 ; 5.869 ; 5.869 ;
+; addr[3]    ; d[7]        ; 6.211 ; 6.211 ; 6.211 ; 6.211 ;
++------------+-------------+-------+-------+-------+-------+
+
+
++----------------------------------------------------------+
+; Minimum Propagation Delay                                ;
++------------+-------------+-------+-------+-------+-------+
+; Input Port ; Output Port ; RR    ; RF    ; FR    ; FF    ;
++------------+-------------+-------+-------+-------+-------+
+; SEL        ; d[0]        ; 4.577 ; 4.577 ; 4.577 ; 4.577 ;
+; SEL        ; d[1]        ; 4.732 ; 4.732 ; 4.732 ; 4.732 ;
+; SEL        ; d[2]        ; 4.681 ; 4.681 ; 4.681 ; 4.681 ;
+; SEL        ; d[3]        ; 4.691 ; 4.691 ; 4.691 ; 4.691 ;
+; SEL        ; d[4]        ; 4.661 ; 4.661 ; 4.661 ; 4.661 ;
+; SEL        ; d[5]        ;       ; 5.027 ; 5.027 ;       ;
+; SEL        ; d[6]        ;       ; 5.112 ; 5.112 ;       ;
+; SEL        ; d[7]        ; 5.111 ; 5.111 ; 5.111 ; 5.111 ;
+; addr[0]    ; d[0]        ; 5.968 ; 5.968 ; 5.968 ; 5.968 ;
+; addr[0]    ; d[1]        ; 5.865 ; 5.865 ; 5.865 ; 5.865 ;
+; addr[0]    ; d[2]        ; 5.962 ; 5.962 ; 5.962 ; 5.962 ;
+; addr[0]    ; d[3]        ; 6.089 ; 6.089 ; 6.089 ; 6.089 ;
+; addr[0]    ; d[4]        ; 6.073 ; 6.073 ; 6.073 ; 6.073 ;
+; addr[0]    ; d[7]        ; 6.416 ; 6.416 ; 6.416 ; 6.416 ;
+; addr[1]    ; d[0]        ; 5.526 ; 5.526 ; 5.526 ; 5.526 ;
+; addr[1]    ; d[1]        ; 5.417 ; 5.417 ; 5.417 ; 5.417 ;
+; addr[1]    ; d[2]        ; 5.525 ; 5.525 ; 5.525 ; 5.525 ;
+; addr[1]    ; d[3]        ; 5.652 ; 5.652 ; 5.652 ; 5.652 ;
+; addr[1]    ; d[4]        ; 5.646 ;       ;       ; 5.646 ;
+; addr[1]    ; d[7]        ; 5.975 ; 5.975 ; 5.975 ; 5.975 ;
+; addr[2]    ; d[0]        ; 5.831 ; 5.831 ; 5.831 ; 5.831 ;
+; addr[2]    ; d[1]        ; 5.722 ; 5.722 ; 5.722 ; 5.722 ;
+; addr[2]    ; d[2]        ; 5.829 ; 5.829 ; 5.829 ; 5.829 ;
+; addr[2]    ; d[3]        ;       ; 5.956 ; 5.956 ;       ;
+; addr[2]    ; d[4]        ; 5.926 ; 5.926 ; 5.926 ; 5.926 ;
+; addr[2]    ; d[7]        ; 6.283 ; 6.283 ; 6.283 ; 6.283 ;
+; addr[3]    ; d[0]        ; 5.763 ; 5.763 ; 5.763 ; 5.763 ;
+; addr[3]    ; d[1]        ; 5.661 ; 5.661 ; 5.661 ; 5.661 ;
+; addr[3]    ; d[2]        ; 5.758 ; 5.758 ; 5.758 ; 5.758 ;
+; addr[3]    ; d[3]        ; 5.885 ; 5.885 ; 5.885 ; 5.885 ;
+; addr[3]    ; d[4]        ; 5.869 ; 5.869 ; 5.869 ; 5.869 ;
+; addr[3]    ; d[7]        ; 6.211 ; 6.211 ; 6.211 ; 6.211 ;
++------------+-------------+-------+-------+-------+-------+
+
+
++----------------------------------------------------------------------------+
+; Multicorner Timing Analysis Summary                                        ;
++------------------+-------+------+----------+---------+---------------------+
+; Clock            ; Setup ; Hold ; Recovery ; Removal ; Minimum Pulse Width ;
++------------------+-------+------+----------+---------+---------------------+
+; Worst-case Slack ; N/A   ; N/A  ; N/A      ; N/A     ; N/A                 ;
+; Design-wide TNS  ; 0.0   ; 0.0  ; 0.0      ; 0.0     ; 0.0                 ;
++------------------+-------+------+----------+---------+---------------------+
+
+
++--------------------------------------------------------------+
+; Progagation Delay                                            ;
++------------+-------------+--------+--------+--------+--------+
+; Input Port ; Output Port ; RR     ; RF     ; FR     ; FF     ;
++------------+-------------+--------+--------+--------+--------+
+; SEL        ; d[0]        ; 8.514  ; 10.674 ; 10.674 ; 8.514  ;
+; SEL        ; d[1]        ; 8.885  ; 10.354 ; 10.354 ; 8.885  ;
+; SEL        ; d[2]        ; 8.813  ; 10.661 ; 10.661 ; 8.813  ;
+; SEL        ; d[3]        ; 8.823  ; 10.671 ; 10.671 ; 8.823  ;
+; SEL        ; d[4]        ; 8.793  ; 10.642 ; 10.642 ; 8.793  ;
+; SEL        ; d[5]        ;        ; 9.388  ; 9.388  ;        ;
+; SEL        ; d[6]        ;        ; 9.648  ; 9.648  ;        ;
+; SEL        ; d[7]        ; 9.680  ; 11.375 ; 11.375 ; 9.680  ;
+; addr[0]    ; d[0]        ; 12.068 ; 12.068 ; 12.068 ; 12.068 ;
+; addr[0]    ; d[1]        ; 11.754 ; 11.754 ; 11.754 ; 11.754 ;
+; addr[0]    ; d[2]        ; 12.055 ; 12.055 ; 12.055 ; 12.055 ;
+; addr[0]    ; d[3]        ; 12.412 ; 12.412 ; 12.412 ; 12.412 ;
+; addr[0]    ; d[4]        ; 12.427 ; 12.427 ; 12.427 ; 12.427 ;
+; addr[0]    ; d[7]        ; 13.116 ; 13.116 ; 13.116 ; 13.116 ;
+; addr[1]    ; d[0]        ; 11.093 ; 11.093 ; 11.093 ; 11.093 ;
+; addr[1]    ; d[1]        ; 10.772 ; 10.772 ; 10.772 ; 10.772 ;
+; addr[1]    ; d[2]        ; 11.082 ; 11.082 ; 11.082 ; 11.082 ;
+; addr[1]    ; d[3]        ; 11.440 ; 11.440 ; 11.440 ; 11.440 ;
+; addr[1]    ; d[4]        ; 11.441 ;        ;        ; 11.441 ;
+; addr[1]    ; d[7]        ; 12.140 ; 12.140 ; 12.140 ; 12.140 ;
+; addr[2]    ; d[0]        ; 11.783 ; 11.783 ; 11.783 ; 11.783 ;
+; addr[2]    ; d[1]        ; 11.464 ; 11.464 ; 11.464 ; 11.464 ;
+; addr[2]    ; d[2]        ; 11.775 ; 11.775 ; 11.775 ; 11.775 ;
+; addr[2]    ; d[3]        ;        ; 12.130 ; 12.130 ;        ;
+; addr[2]    ; d[4]        ; 12.132 ; 12.132 ; 12.132 ; 12.132 ;
+; addr[2]    ; d[7]        ; 12.832 ; 12.832 ; 12.832 ; 12.832 ;
+; addr[3]    ; d[0]        ; 11.754 ; 11.754 ; 11.754 ; 11.754 ;
+; addr[3]    ; d[1]        ; 11.444 ; 11.444 ; 11.444 ; 11.444 ;
+; addr[3]    ; d[2]        ; 11.745 ; 11.745 ; 11.745 ; 11.745 ;
+; addr[3]    ; d[3]        ; 12.099 ; 12.099 ; 12.099 ; 12.099 ;
+; addr[3]    ; d[4]        ; 12.116 ; 12.116 ; 12.116 ; 12.116 ;
+; addr[3]    ; d[7]        ; 12.806 ; 12.806 ; 12.806 ; 12.806 ;
++------------+-------------+--------+--------+--------+--------+
+
+
++----------------------------------------------------------+
+; Minimum Progagation Delay                                ;
++------------+-------------+-------+-------+-------+-------+
+; Input Port ; Output Port ; RR    ; RF    ; FR    ; FF    ;
++------------+-------------+-------+-------+-------+-------+
+; SEL        ; d[0]        ; 4.577 ; 4.577 ; 4.577 ; 4.577 ;
+; SEL        ; d[1]        ; 4.732 ; 4.732 ; 4.732 ; 4.732 ;
+; SEL        ; d[2]        ; 4.681 ; 4.681 ; 4.681 ; 4.681 ;
+; SEL        ; d[3]        ; 4.691 ; 4.691 ; 4.691 ; 4.691 ;
+; SEL        ; d[4]        ; 4.661 ; 4.661 ; 4.661 ; 4.661 ;
+; SEL        ; d[5]        ;       ; 5.027 ; 5.027 ;       ;
+; SEL        ; d[6]        ;       ; 5.112 ; 5.112 ;       ;
+; SEL        ; d[7]        ; 5.111 ; 5.111 ; 5.111 ; 5.111 ;
+; addr[0]    ; d[0]        ; 5.968 ; 5.968 ; 5.968 ; 5.968 ;
+; addr[0]    ; d[1]        ; 5.865 ; 5.865 ; 5.865 ; 5.865 ;
+; addr[0]    ; d[2]        ; 5.962 ; 5.962 ; 5.962 ; 5.962 ;
+; addr[0]    ; d[3]        ; 6.089 ; 6.089 ; 6.089 ; 6.089 ;
+; addr[0]    ; d[4]        ; 6.073 ; 6.073 ; 6.073 ; 6.073 ;
+; addr[0]    ; d[7]        ; 6.416 ; 6.416 ; 6.416 ; 6.416 ;
+; addr[1]    ; d[0]        ; 5.526 ; 5.526 ; 5.526 ; 5.526 ;
+; addr[1]    ; d[1]        ; 5.417 ; 5.417 ; 5.417 ; 5.417 ;
+; addr[1]    ; d[2]        ; 5.525 ; 5.525 ; 5.525 ; 5.525 ;
+; addr[1]    ; d[3]        ; 5.652 ; 5.652 ; 5.652 ; 5.652 ;
+; addr[1]    ; d[4]        ; 5.646 ;       ;       ; 5.646 ;
+; addr[1]    ; d[7]        ; 5.975 ; 5.975 ; 5.975 ; 5.975 ;
+; addr[2]    ; d[0]        ; 5.831 ; 5.831 ; 5.831 ; 5.831 ;
+; addr[2]    ; d[1]        ; 5.722 ; 5.722 ; 5.722 ; 5.722 ;
+; addr[2]    ; d[2]        ; 5.829 ; 5.829 ; 5.829 ; 5.829 ;
+; addr[2]    ; d[3]        ;       ; 5.956 ; 5.956 ;       ;
+; addr[2]    ; d[4]        ; 5.926 ; 5.926 ; 5.926 ; 5.926 ;
+; addr[2]    ; d[7]        ; 6.283 ; 6.283 ; 6.283 ; 6.283 ;
+; addr[3]    ; d[0]        ; 5.763 ; 5.763 ; 5.763 ; 5.763 ;
+; addr[3]    ; d[1]        ; 5.661 ; 5.661 ; 5.661 ; 5.661 ;
+; addr[3]    ; d[2]        ; 5.758 ; 5.758 ; 5.758 ; 5.758 ;
+; addr[3]    ; d[3]        ; 5.885 ; 5.885 ; 5.885 ; 5.885 ;
+; addr[3]    ; d[4]        ; 5.869 ; 5.869 ; 5.869 ; 5.869 ;
+; addr[3]    ; d[7]        ; 6.211 ; 6.211 ; 6.211 ; 6.211 ;
++------------+-------------+-------+-------+-------+-------+
+
+
+-------------------
+; Clock Transfers ;
+-------------------
+Nothing to report.
+
+
+---------------
+; Report TCCS ;
+---------------
+No dedicated SERDES Transmitter circuitry present in device or used in design
+
+
+---------------
+; Report RSKM ;
+---------------
+No dedicated SERDES Receiver circuitry present in device or used in design
+
+
++------------------------------------------------+
+; Unconstrained Paths                            ;
++---------------------------------+-------+------+
+; Property                        ; Setup ; Hold ;
++---------------------------------+-------+------+
+; Illegal Clocks                  ; 0     ; 0    ;
+; Unconstrained Clocks            ; 0     ; 0    ;
+; Unconstrained Input Ports       ; 5     ; 5    ;
+; Unconstrained Input Port Paths  ; 32    ; 32   ;
+; Unconstrained Output Ports      ; 8     ; 8    ;
+; Unconstrained Output Port Paths ; 32    ; 32   ;
++---------------------------------+-------+------+
+
+
++------------------------------------+
+; TimeQuest Timing Analyzer Messages ;
++------------------------------------+
+Info: *******************************************************************
+Info: Running Quartus II 64-Bit TimeQuest Timing Analyzer
+    Info: Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+    Info: Processing started: Fri May 31 11:11:23 2024
+Info: Command: quartus_sta rom_16x8_C_mod0 -c rom_16x8_C_mod0
+Info: qsta_default_script.tcl version: #1
+Warning (20028): Parallel compilation is not licensed and has been disabled
+Info (21077): Low junction temperature is 0 degrees C
+Info (21077): High junction temperature is 85 degrees C
+Critical Warning (332012): Synopsys Design Constraints File file not found: 'rom_16x8_C_mod0.sdc'. A Synopsys Design Constraints File is required by the TimeQuest Timing Analyzer to get proper timing constraints. Without it, the Compiler will not properly optimize the design.
+Info (332142): No user constrained base clocks found in the design. Calling "derive_clocks -period 1.0"
+Info (332096): The command derive_clocks did not find any clocks to derive.  No clocks were created or changed.
+Warning (332068): No clocks defined in design.
+Info: Found TIMEQUEST_REPORT_SCRIPT_INCLUDE_DEFAULT_ANALYSIS = ON
+Info (332159): No clocks to report
+Info: Analyzing Slow Model
+Info (332140): No fmax paths to report
+Info (332140): No Setup paths to report
+Info (332140): No Hold paths to report
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332140): No Minimum Pulse Width paths to report
+Info (332001): The selected device family is not supported by the report_metastability command.
+Info: Analyzing Fast Model
+Info (332142): No user constrained base clocks found in the design. Calling "derive_clocks -period 1.0"
+Info (332096): The command derive_clocks did not find any clocks to derive.  No clocks were created or changed.
+Warning (332068): No clocks defined in design.
+Info (332140): No Setup paths to report
+Info (332140): No Hold paths to report
+Info (332140): No Recovery paths to report
+Info (332140): No Removal paths to report
+Info (332140): No Minimum Pulse Width paths to report
+Info (332001): The selected device family is not supported by the report_metastability command.
+Info (332102): Design is not fully constrained for setup requirements
+Info (332102): Design is not fully constrained for hold requirements
+Info: Quartus II 64-Bit TimeQuest Timing Analyzer was successful. 0 errors, 4 warnings
+    Info: Peak virtual memory: 4539 megabytes
+    Info: Processing ended: Fri May 31 11:11:24 2024
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:01
+
+

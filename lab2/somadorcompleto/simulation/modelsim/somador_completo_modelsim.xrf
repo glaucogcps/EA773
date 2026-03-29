@@ -1,0 +1,13 @@
+vendor_name = ModelSim
+source_file = 1, C:/Users/User/Documents/EA773_PROJS/Proj2/somadorcompleto/somador_completo.bdf
+source_file = 1, C:/Users/User/Documents/EA773_PROJS/Proj2/somadorcompleto/Waveform.vwf
+source_file = 1, C:/Users/User/Documents/EA773_PROJS/Proj2/somadorcompleto/db/somador_completo.cbx.xml
+source_file = 1, c:/users/user/documents/ea773_projs/proj2/meiosomador/meio_somador.bdf
+design_name = somador_completo
+instance = comp, \ci~I , ci, somador_completo, 1
+instance = comp, \y~I , y, somador_completo, 1
+instance = comp, \x~I , x, somador_completo, 1
+instance = comp, \inst1|inst1~0 , inst1|inst1~0, somador_completo, 1
+instance = comp, \inst2~0 , inst2~0, somador_completo, 1
+instance = comp, \s~I , s, somador_completo, 1
+instance = comp, \co~I , co, somador_completo, 1

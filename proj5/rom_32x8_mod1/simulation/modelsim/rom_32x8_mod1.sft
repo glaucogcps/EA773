@@ -1,0 +1,5 @@
+set tool_name "ModelSim-Altera (VHDL)"
+set corner_file_list {
+	{{"Slow Model"} {rom_32x8_mod1.vho rom_32x8_mod1_vhd.sdo}}
+	{{"Fast Model"} {rom_32x8_mod1_fast.vho rom_32x8_mod1_vhd_fast.sdo}}
+}

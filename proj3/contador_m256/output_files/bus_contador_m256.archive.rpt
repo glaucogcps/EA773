@@ -1,0 +1,83 @@
+Archive Project report for bus_contador_m256
+Sat Apr 27 15:43:11 2024
+Quartus II 64-Bit Version 13.0.1 Build 232 06/12/2013 Service Pack 1 SJ Web Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Archive Project Summary
+  3. Archive Project Messages
+  4. Files Archived
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2013 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++----------------------------------------------------------------+
+; Archive Project Summary                                        ;
++------------------------+---------------------------------------+
+; Archive Project Status ; Successful - Sat Apr 27 15:43:11 2024 ;
+; Revision Name          ; bus_contador_m256                     ;
+; Top-level Entity Name  ; bus_contador_m256                     ;
+; Family                 ; Cyclone II                            ;
++------------------------+---------------------------------------+
+
+
++--------------------------+
+; Archive Project Messages ;
++--------------------------+
+Info: File Set 'Source control' contains:
+    Info: Project source and settings files
+    Info: Automatically detected source files
+Critical Warning: Analysis & Elaboration was not run successfully
+    Critical Warning: The 'Automatically detected source files' file subset will attempt to guess which files are needed. The archive file will likely be larger than required and may still be incomplete.
+Info: Parsing: bus_contador_m256.bdf
+Info: ----------------------------------------------------------
+Info: ----------------------------------------------------------
+Info: Generated archive 'C:/Users/User/Documents/EA773_PROJS/proj3/contador_m256/bus_contador_m256.qar'
+Info: ----------------------------------------------------------
+Info: ----------------------------------------------------------
+Info: Generated report 'bus_contador_m256.archive.rpt'
+Error (23031): Evaluation of Tcl script c:/altera/13.0sp1/quartus/common/tcl/apps/qpm/qar.tcl unsuccessful
+Error: Quartus II 64-Bit Shell was unsuccessful. 5 errors, 3 warnings
+    Error: Peak virtual memory: 4475 megabytes
+    Error: Processing ended: Sat Apr 27 15:43:11 2024
+    Error: Elapsed time: 00:00:05
+    Error: Total CPU time (on all processors): 00:00:02
+
+
++---------------------------------------------------------+
+; Files Archived                                          ;
++---------------------------------------------------------+
+; File Name                                               ;
++---------------------------------------------------------+
+; bus_contador_m256.bdf                                   ;
+; bus_contador_m256.qpf                                   ;
+; bus_contador_m256.qsf                                   ;
+; C:/altera/13.0sp1/quartus/bin64/assignment_defaults.qdf ;
+; c:/altera/13.0sp1/quartus/bin64/assignment_defaults.qdf ;
+; output_files/bus_contador_m256.flow.rpt                 ;
+; output_files/bus_contador_m256.map.rpt                  ;
+; output_files/bus_contador_m256.map.summary              ;
++---------------------------------------------------------+
+
+

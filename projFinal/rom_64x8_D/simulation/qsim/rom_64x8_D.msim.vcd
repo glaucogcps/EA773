@@ -1,0 +1,1304 @@
+$comment
+	File created using the following command:
+		vcd file rom_64x8_D.msim.vcd -direction
+$end
+$date
+	Sun Jun 09 21:00:43 2024
+$end
+$version
+	ModelSim Version 10.1d
+$end
+$timescale
+	1ps
+$end
+$scope module rom_64x8_D_vlg_vec_tst $end
+$var reg 6 ! addr [5:0] $end
+$var reg 1 " SEL $end
+$var wire 1 # d [7] $end
+$var wire 1 $ d [6] $end
+$var wire 1 % d [5] $end
+$var wire 1 & d [4] $end
+$var wire 1 ' d [3] $end
+$var wire 1 ( d [2] $end
+$var wire 1 ) d [1] $end
+$var wire 1 * d [0] $end
+$var wire 1 + sampler $end
+$scope module i1 $end
+$var wire 1 , gnd $end
+$var wire 1 - vcc $end
+$var wire 1 . unknown $end
+$var tri1 1 / devclrn $end
+$var tri1 1 0 devpor $end
+$var tri1 1 1 devoe $end
+$var wire 1 2 inst2|inst1|inst|inst9~0_combout $end
+$var wire 1 3 inst2|inst1|inst33~4_combout $end
+$var wire 1 4 inst2|inst1|inst5~7_combout $end
+$var wire 1 5 inst2|inst|inst33~15_combout $end
+$var wire 1 6 inst2|inst1|inst5~15_combout $end
+$var wire 1 7 inst2|inst1|inst2~5_combout $end
+$var wire 1 8 SEL~combout $end
+$var wire 1 9 inst2|inst1|inst2~3_combout $end
+$var wire 1 : inst2|inst1|inst2~4_combout $end
+$var wire 1 ; inst2|inst1|inst2~6_combout $end
+$var wire 1 < inst2|inst1|inst33~5_combout $end
+$var wire 1 = inst2|inst1|inst33~3_combout $end
+$var wire 1 > inst2|inst1|inst33~7_combout $end
+$var wire 1 ? inst2|inst1|inst33~8_combout $end
+$var wire 1 @ inst2|inst1|inst33~6_combout $end
+$var wire 1 A inst2|inst1|inst33~12_combout $end
+$var wire 1 B inst2|inst1|inst4~3_combout $end
+$var wire 1 C inst2|inst1|inst4~4_combout $end
+$var wire 1 D inst3|inst1|inst|inst7~0_combout $end
+$var wire 1 E inst2|inst1|inst4~5_combout $end
+$var wire 1 F inst2|inst1|inst5~16_combout $end
+$var wire 1 G inst2|inst1|inst5~6_combout $end
+$var wire 1 H inst2|inst1|inst5~5_combout $end
+$var wire 1 I inst2|inst1|inst5~14_combout $end
+$var wire 1 J inst2|inst|inst2~13_combout $end
+$var wire 1 K inst2|inst|inst2~14_combout $end
+$var wire 1 L inst2|inst|inst2~15_combout $end
+$var wire 1 M inst2|inst|inst2~16_combout $end
+$var wire 1 N inst2|inst|inst2~12_combout $end
+$var wire 1 O inst2|inst|inst33~6_combout $end
+$var wire 1 P inst2|inst|inst33~7_combout $end
+$var wire 1 Q inst2|inst|inst33~5_combout $end
+$var wire 1 R inst2|inst|inst33~16_combout $end
+$var wire 1 S inst2|inst|inst33~14_combout $end
+$var wire 1 T inst2|inst|inst4~15_combout $end
+$var wire 1 U inst2|inst|inst4~16_combout $end
+$var wire 1 V inst2|inst|inst4~13_combout $end
+$var wire 1 W inst2|inst|inst4~14_combout $end
+$var wire 1 X inst2|inst|inst4~12_combout $end
+$var wire 1 Y inst2|inst|inst5~15_combout $end
+$var wire 1 Z inst2|inst|inst5~16_combout $end
+$var wire 1 [ inst2|inst|inst5~13_combout $end
+$var wire 1 \ inst2|inst|inst5~14_combout $end
+$var wire 1 ] inst2|inst|inst5~12_combout $end
+$var wire 1 ^ addr~combout [5] $end
+$var wire 1 _ addr~combout [4] $end
+$var wire 1 ` addr~combout [3] $end
+$var wire 1 a addr~combout [2] $end
+$var wire 1 b addr~combout [1] $end
+$var wire 1 c addr~combout [0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+b0 !
+0"
+z*
+z)
+z(
+z'
+z&
+z%
+z$
+z#
+x+
+0,
+1-
+x.
+1/
+10
+11
+02
+03
+04
+05
+16
+07
+08
+09
+1:
+1;
+1<
+0=
+0>
+0?
+0@
+1A
+0B
+0C
+0D
+1E
+1F
+1G
+1H
+1I
+1J
+1K
+1L
+1M
+1N
+1O
+1P
+1Q
+0R
+1S
+0T
+0U
+0V
+0W
+1X
+0Y
+0Z
+0[
+0\
+1]
+0c
+0b
+0a
+0`
+0_
+0^
+$end
+#20000
+b1 !
+1c
+0+
+1[
+1Y
+0P
+15
+1Z
+1R
+#40000
+b11 !
+b10 !
+0c
+1b
+1+
+1\
+0Y
+1P
+1B
+05
+0Z
+1V
+0R
+0M
+0L
+0K
+0H
+1=
+06
+1W
+0F
+#60000
+b11 !
+1c
+0+
+0\
+1Y
+0P
+0O
+15
+0Q
+#80000
+b111 !
+b101 !
+b100 !
+0c
+0b
+1a
+1+
+1\
+0Y
+1P
+1O
+05
+1Z
+1R
+1K
+1H
+0=
+0J
+0G
+13
+0Z
+1Q
+0R
+0K
+0H
+1=
+#100000
+b101 !
+1c
+0+
+0[
+1Y
+0P
+15
+0\
+1Z
+0Q
+1R
+#120000
+b111 !
+b110 !
+0c
+1b
+1+
+0Y
+1P
+0B
+05
+0Z
+0V
+1T
+0R
+16
+1Z
+1Q
+1R
+0W
+1U
+1F
+#140000
+b111 !
+1c
+0+
+1[
+1Y
+0P
+0O
+1D
+15
+1\
+0Z
+0Q
+0R
+#160000
+b1111 !
+b1011 !
+b1001 !
+b1000 !
+0c
+0b
+0a
+1`
+1+
+0\
+0[
+0D
+19
+05
+1Z
+1V
+0T
+1R
+1J
+0F
+03
+0R
+1W
+0U
+1K
+0=
+#170000
+1"
+18
+0+
+0X
+0S
+0N
+0I
+0E
+0A
+1*
+1)
+1(
+1'
+1&
+1%
+1$
+1#
+0)
+0(
+0'
+0&
+0%
+0$
+#180000
+b1001 !
+1c
+1+
+1[
+0Y
+1X
+1N
+1B
+09
+12
+1\
+0Z
+1C
+0:
+1)
+1'
+0]
+1E
+0;
+0*
+1%
+0#
+#200000
+b1011 !
+b1010 !
+0c
+1b
+0+
+0\
+1Y
+0X
+1O
+0N
+19
+02
+0V
+0K
+1=
+06
+1Q
+0C
+0W
+1A
+0)
+0'
+1S
+0E
+1$
+1(
+0%
+#220000
+b1011 !
+1c
+1+
+1\
+0Y
+1P
+0O
+0A
+09
+0Q
+0$
+0S
+0(
+#240000
+b1111 !
+b1101 !
+b1100 !
+0c
+0b
+1a
+0+
+0P
+1A
+19
+1V
+1T
+1L
+1K
+0=
+1Q
+1G
+1?
+1>
+0<
+14
+0Q
+1U
+1M
+0A
+1S
+1H
+1@
+1$
+0S
+1X
+1N
+1I
+0$
+1(
+0(
+1)
+1'
+1&
+#260000
+b1101 !
+1c
+1+
+0[
+0X
+0I
+1A
+09
+0\
+0)
+0&
+1$
+#280000
+0"
+b1111 !
+b1110 !
+08
+0c
+1b
+0+
+1]
+1X
+1S
+1I
+1E
+1:
+1O
+0B
+19
+0V
+0T
+1R
+0M
+0L
+0K
+16
+z*
+z)
+z(
+z'
+z&
+z%
+z$
+z#
+1;
+0U
+#300000
+b1111 !
+1c
+1+
+1[
+1P
+0O
+09
+1\
+1Q
+#320000
+b11111 !
+b10111 !
+b10011 !
+b10001 !
+b10000 !
+0c
+0b
+0a
+0`
+1_
+0+
+1Y
+0P
+17
+15
+0R
+1L
+06
+0Q
+0J
+0G
+1F
+04
+1Z
+1R
+0F
+0H
+#340000
+b10001 !
+1c
+1+
+0\
+0Y
+1P
+1O
+07
+0Z
+1Q
+#360000
+b10011 !
+b10010 !
+0c
+1b
+0+
+1\
+1Y
+0P
+0O
+1B
+17
+1V
+1U
+0R
+0L
+0Q
+1W
+#380000
+b10011 !
+1c
+1+
+0\
+0Y
+07
+#400000
+b10111 !
+b10101 !
+b10100 !
+0c
+0b
+1a
+0+
+1\
+17
+05
+0U
+1R
+16
+1J
+0?
+0>
+0R
+1F
+0@
+#420000
+1"
+b10101 !
+18
+1c
+1+
+0]
+0S
+0N
+0E
+0A
+0:
+0[
+1Y
+1P
+1O
+07
+15
+1*
+1)
+1(
+1'
+1&
+1%
+1$
+1#
+0;
+0\
+1Z
+1Q
+1R
+0*
+0(
+0'
+0%
+0$
+1]
+1S
+0#
+1*
+1(
+#440000
+b10111 !
+b10110 !
+0c
+1b
+0+
+0Y
+0X
+0P
+0O
+0I
+0B
+17
+05
+0Z
+1T
+0R
+1K
+06
+1Z
+0Q
+1;
+1R
+0]
+0F
+0)
+0&
+1]
+0S
+1#
+0*
+1*
+0(
+#460000
+b10111 !
+1c
+1+
+1[
+1Y
+1X
+1N
+1D
+07
+15
+1\
+0Z
+1E
+0;
+0R
+1)
+1'
+0]
+1%
+0#
+0*
+#480000
+b11111 !
+b11011 !
+0"
+b11001 !
+b11000 !
+0c
+0b
+0a
+1`
+08
+0+
+0\
+0Y
+1O
+1I
+0D
+1A
+05
+1Z
+0V
+1U
+0T
+1R
+0K
+1:
+16
+0J
+1<
+13
+1]
+1S
+z*
+z)
+z(
+z'
+z&
+z%
+z$
+z#
+0Z
+1Q
+0R
+0W
+0U
+1;
+1=
+#500000
+b11001 !
+1c
+1+
+1\
+0O
+1B
+12
+0Q
+#520000
+b11011 !
+b11010 !
+0c
+1b
+0+
+0\
+02
+1V
+1U
+1W
+#540000
+b11011 !
+1c
+1+
+1\
+1P
+#560000
+b11111 !
+b11101 !
+b11100 !
+0c
+0b
+1a
+0+
+1Y
+0P
+1O
+0U
+1T
+1L
+06
+0W
+1Q
+1?
+0<
+14
+1Z
+0Q
+1U
+#580000
+1"
+b11101 !
+18
+1c
+1+
+0X
+0S
+0N
+0I
+0E
+0A
+0:
+0[
+0O
+1*
+1)
+1(
+1'
+1&
+1%
+1$
+1#
+0;
+0\
+0)
+0(
+0'
+0&
+0%
+0$
+0#
+#600000
+b11111 !
+b11110 !
+0c
+1b
+0+
+1X
+0B
+1A
+0Z
+0V
+0U
+0T
+1R
+0L
+1H
+1@
+0=
+16
+0]
+0X
+1I
+0A
+1)
+1$
+0*
+0)
+1&
+0$
+#620000
+0"
+b11111 !
+08
+1c
+1+
+1]
+1X
+1S
+1N
+1E
+1A
+1:
+1[
+1P
+z*
+z)
+z(
+z'
+z&
+z%
+z$
+z#
+1;
+1\
+1Q
+#640000
+b111111 !
+b101111 !
+b100111 !
+b100011 !
+b100001 !
+b100000 !
+0c
+0b
+0a
+0`
+0_
+1^
+0+
+0[
+0Y
+1O
+1Z
+1T
+0R
+1L
+0H
+0@
+1=
+0Q
+03
+0\
+0Z
+1Q
+1U
+0=
+#660000
+b100001 !
+1c
+1+
+1[
+1Y
+0P
+19
+15
+1Z
+1R
+#670000
+1"
+18
+0+
+0]
+0X
+0N
+0I
+0E
+0A
+1*
+1)
+1(
+1'
+1&
+1%
+1$
+1#
+0*
+0)
+0'
+0&
+0%
+0$
+#680000
+b100011 !
+b100010 !
+0c
+1b
+1+
+1\
+0Y
+1X
+1P
+1B
+09
+05
+0Z
+1V
+0R
+1M
+0L
+1H
+1@
+0:
+06
+1]
+1W
+0S
+1N
+0M
+1I
+0;
+1)
+0N
+1*
+0(
+1'
+1&
+0#
+0'
+#700000
+b100011 !
+1c
+0+
+0\
+1Y
+0P
+0O
+0I
+1A
+19
+15
+0]
+0Q
+0&
+1$
+0*
+#720000
+b100111 !
+b100101 !
+b100100 !
+0c
+0b
+1a
+1+
+1\
+0Y
+1P
+1O
+1I
+0A
+09
+05
+1Z
+1R
+0H
+0@
+1F
+0?
+1<
+04
+1]
+0Z
+1Q
+0R
+1S
+0I
+1&
+0$
+0S
+1*
+1(
+0&
+0(
+#740000
+b100101 !
+1c
+0+
+0[
+1Y
+0P
+1I
+19
+15
+0\
+1Z
+0Q
+1R
+1&
+0]
+1S
+0*
+1(
+#760000
+b100111 !
+b100110 !
+0c
+1b
+1+
+0Y
+1P
+0I
+0B
+09
+05
+0Z
+0V
+0T
+0R
+1=
+16
+1Z
+1Q
+1R
+0U
+0S
+1A
+0F
+0&
+1S
+0X
+0(
+1$
+1(
+0)
+#780000
+0"
+b100111 !
+08
+1c
+0+
+1]
+1X
+1N
+1I
+1E
+1:
+1[
+1Y
+0P
+0O
+1D
+19
+15
+z*
+z)
+z(
+z'
+z&
+z%
+z$
+z#
+1;
+1\
+0Z
+0Q
+0R
+#800000
+b101111 !
+b101011 !
+b101001 !
+b101000 !
+0c
+0b
+0a
+1`
+1+
+0\
+0[
+0D
+05
+1Z
+1V
+1R
+0=
+1F
+0R
+#820000
+b101001 !
+1c
+0+
+1[
+0Y
+1B
+09
+12
+1\
+0Z
+#840000
+b101011 !
+b101010 !
+0c
+1b
+1+
+0\
+1Y
+1O
+19
+02
+0V
+1T
+1=
+06
+1Q
+1U
+0F
+#860000
+b101011 !
+1c
+0+
+1\
+0Y
+1P
+0O
+09
+0Q
+#880000
+b101111 !
+b101101 !
+b101100 !
+0c
+0b
+1a
+1+
+0P
+19
+1V
+0=
+0W
+1Q
+1J
+0<
+14
+13
+0Q
+1W
+1=
+#900000
+b101101 !
+1c
+0+
+0[
+09
+0\
+#910000
+1"
+18
+1+
+0]
+0S
+0N
+0I
+0E
+0A
+0:
+1*
+1)
+1(
+1'
+1&
+1%
+1$
+1#
+0;
+0*
+0(
+0'
+0&
+0%
+0$
+0#
+#920000
+b101111 !
+b101110 !
+0c
+1b
+0+
+1O
+0B
+1A
+19
+0V
+0T
+1R
+1L
+1K
+1H
+0=
+16
+0W
+0U
+1S
+1M
+1I
+0A
+1F
+1$
+0X
+1N
+1(
+1&
+0$
+0)
+1'
+#940000
+0"
+b101111 !
+08
+1c
+1+
+1]
+1X
+1E
+1A
+1:
+1[
+1P
+0O
+09
+z*
+z)
+z(
+z'
+z&
+z%
+z$
+z#
+1;
+1\
+1Q
+#960000
+b111111 !
+b110111 !
+b110011 !
+b110001 !
+b110000 !
+0c
+0b
+0a
+0`
+1_
+0+
+1Y
+0P
+19
+15
+1T
+0R
+0K
+0H
+1=
+06
+0Q
+0J
+0F
+1>
+03
+1Z
+1R
+1U
+1@
+0=
+#980000
+b110001 !
+1c
+1+
+0\
+0Y
+1P
+1O
+09
+0Z
+1Q
+#1000000

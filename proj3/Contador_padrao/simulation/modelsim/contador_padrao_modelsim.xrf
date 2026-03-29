@@ -1,0 +1,17 @@
+vendor_name = ModelSim
+source_file = 1, C:/Users/User/Documents/EA773_PROJS/proj3/Contador_padrao/contador_padrao.bdf
+source_file = 1, C:/Users/User/Documents/EA773_PROJS/proj3/Contador_padrao/Waveform.vwf
+source_file = 1, C:/Users/User/Documents/EA773_PROJS/proj3/Contador_padrao/db/contador_padrao.cbx.xml
+design_name = contador_padrao
+instance = comp, \q[2]~I , q[2], contador_padrao, 1
+instance = comp, \q[0]~I , q[0], contador_padrao, 1
+instance = comp, \q[1]~I , q[1], contador_padrao, 1
+instance = comp, \inst~0 , inst~0, contador_padrao, 1
+instance = comp, \Jc[3]~I , Jc[3], contador_padrao, 1
+instance = comp, \Jc[2]~I , Jc[2], contador_padrao, 1
+instance = comp, \Jc[1]~I , Jc[1], contador_padrao, 1
+instance = comp, \Jc[0]~I , Jc[0], contador_padrao, 1
+instance = comp, \Kc[3]~I , Kc[3], contador_padrao, 1
+instance = comp, \Kc[2]~I , Kc[2], contador_padrao, 1
+instance = comp, \Kc[1]~I , Kc[1], contador_padrao, 1
+instance = comp, \Kc[0]~I , Kc[0], contador_padrao, 1

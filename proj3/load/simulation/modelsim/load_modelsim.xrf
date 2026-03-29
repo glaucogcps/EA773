@@ -1,0 +1,17 @@
+vendor_name = ModelSim
+source_file = 1, C:/Users/User/Documents/EA773_PROJS/proj3/load/load.bdf
+source_file = 1, C:/Users/User/Documents/EA773_PROJS/proj3/load/Waveform.vwf
+source_file = 1, C:/Users/User/Documents/EA773_PROJS/proj3/load/db/load.cbx.xml
+design_name = load
+instance = comp, \x[3]~I , x[3], load, 1
+instance = comp, \x[2]~I , x[2], load, 1
+instance = comp, \x[1]~I , x[1], load, 1
+instance = comp, \x[0]~I , x[0], load, 1
+instance = comp, \Jl[3]~I , Jl[3], load, 1
+instance = comp, \Jl[2]~I , Jl[2], load, 1
+instance = comp, \Jl[1]~I , Jl[1], load, 1
+instance = comp, \Jl[0]~I , Jl[0], load, 1
+instance = comp, \Kl[3]~I , Kl[3], load, 1
+instance = comp, \Kl[2]~I , Kl[2], load, 1
+instance = comp, \Kl[1]~I , Kl[1], load, 1
+instance = comp, \Kl[0]~I , Kl[0], load, 1
